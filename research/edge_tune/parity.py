@@ -44,3 +44,14 @@ print(f"backtest P&L at 1 contract: {sum(v[3] for v in bt.values()):+.2f}  (shar
 print(f"live P&L per contract on shared bets: {sum(shared):+.2f} over {len(shared)}")
 print(f"same side {sum(1 for k in both if (1 if lv[k]['side'] == 'yes' else -1) == bt[k][1])}/{len(both)}, "
       f"same minute {sum(1 for k in both if lv[k]['minute'] == bt[k][0])}/{len(both)}")
+
+# per coin (Nov 29): where does live lose against the backtest on the same markets?
+print("per coin: backtest bets / P&L per contract (c)  |  live bets / P&L per contract (c)  |  shared bets: backtest vs live (c)")
+for c in sorted(set(k[0] for k in bt) | set(k[0] for k in lv)):
+    bk = [k for k in bt if k[0] == c]
+    lk = [k for k in lv if k[0] == c]
+    lp = [x for x in (lpl(k) for k in lk) if x is not None]
+    sh = [k for k in both if k[0] == c]
+    shl = [x for x in (lpl(k) for k in sh) if x is not None]
+    print(f"{c[2:-3]:5} backtest {len(bk):3d} bets {100 * sum(bt[k][3] for k in bk) / max(len(bk), 1):+6.1f}c | live {len(lp):3d} bets {100 * sum(lp) / max(len(lp), 1):+6.1f}c | "
+          f"shared {len(sh):3d}: backtest {100 * sum(bt[k][3] for k in sh) / max(len(sh), 1):+6.1f}c vs live {100 * sum(shl) / max(len(shl), 1):+6.1f}c")
