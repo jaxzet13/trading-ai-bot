@@ -103,6 +103,7 @@ def run(log=print, dry=False):
     if not dry:
         notify.post("⚽ La Liga bettor started", [f"Buy the 20-30¢ market ~40 min before kickoff · {CONTRACTS} contracts a bet · stops at −${MAX_LOSS:.0f}"], notify.GREEN)
     done = {e["ticker"] for e in _events() if e.get("event") in ("order", "skip_limit", "skip", "would_order")}
+    retry_at = {}                                    # ticker -> earliest retry after 'insufficient balance'
     while True:
         now = time.time()
         if STOP.exists():
@@ -114,7 +115,7 @@ def run(log=print, dry=False):
             log(f"  market list failed: {e!r}"); time.sleep(30); continue
         for m in ms:
             t = m["ticker"]
-            if t in done or not in_window(kickoff_of(m), now):
+            if t in done or not in_window(kickoff_of(m), now) or now < retry_at.get(t, 0):
                 continue
             try:
                 top = tapi.orderbook_top(t)
@@ -138,7 +139,10 @@ def run(log=print, dry=False):
             try:
                 resp = client.create_order(KR.order_body(t, "yes", limit, CONTRACTS, cid))
             except Exception as e:
-                _log({"event": "error", "ticker": t, "why": f"order: {e!r}"}); log(f"  order failed {t}: {e!r}"); continue
+                _log({"event": "error", "ticker": t, "why": f"order: {e!r}"}); log(f"  order failed {t}: {e!r}")
+                if "insufficient" in repr(e):                # no cash right now: try again in a minute while the window is open
+                    done.discard(t); retry_at[t] = now + 60
+                continue
             n = float(resp.get("fill_count") or resp.get("fill_count_fp") or 0)
             avg = resp.get("average_fill_price")
             px = float(avg) if avg is not None else limit

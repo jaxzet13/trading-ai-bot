@@ -163,6 +163,7 @@ def run(log=print, auto=False):
             markets = paper.live_markets(starts, now)
         except Exception as e:
             log(f"  market data failed: {e!r}"); time.sleep(30); continue
+        cash, reserve_logged = None, False
         for m in markets:
             # auto mode bets Challenger matches only: in the Nov 24 pooled test of 28,590 markets the one persistent
             # bias was Challenger favourites (80-95c winning 2-3c more often than priced); ITF favourites at the
@@ -176,6 +177,15 @@ def run(log=print, auto=False):
                 side = decide_now(m, s, now)
                 if not side:
                     continue
+                if auto:
+                    if cash is None:
+                        cash = sports_cash(client)
+                    est = (AUTO_CONTRACTS * 0.97) + 0.1
+                    if cash is not None and cash - est < RESERVE_USD:
+                        if not reserve_logged:
+                            _log({"event": "skip_reserve", "why": f"sports cash {cash:.2f} would fall under the ${RESERVE_USD:.2f} kept for La Liga"})
+                            reserve_logged = True
+                        continue
                 done.add(key)
                 try:
                     top = tapi.orderbook_top(m["ticker"])
@@ -217,12 +227,27 @@ def run(log=print, auto=False):
                             "price": px, "cost": round(px * n, 4), "fee": round(fee, 4), "order_id": resp.get("order_id"),
                             "raw": {k: resp.get(k) for k in ("fill_count", "remaining_count", "average_fill_price", "average_fee_paid")}})
                 if n > 0:
+                    if cash is not None:
+                        cash -= px * n + fee
                     held.add(m["ticker"])
                     open_cost += rec["cost"] + rec["fee"]
                     notify.post("🎾 Auto bet" if auto else "🎾 Real test bet", [f"{m['ticker']}", f"Buy {side.upper()} · {n:g} @ {px * 100:.0f}¢ · {lab_desc(s)}"])
                 log(f"  {m['ticker']} {side} limit {limit}: filled {n:g} @ {px}")
         time.sleep(15)
 
+
+
+SPORTS_SHARD = 3                 # tennis and La Liga both trade from this exchange shard
+RESERVE_USD = 1.60               # the auto-better leaves this much cash for the La Liga bettor (2 bets of ~$0.70 per game)
+
+
+def sports_cash(client):
+    """Cash on the sports shard, or None when the balance call fails."""
+    try:
+        bd = {int(x["exchange_index"]): float(x["balance"]) for x in client.get("/portfolio/balance").get("balance_breakdown") or []}
+        return bd.get(SPORTS_SHARD)
+    except Exception:
+        return None
 
 def lab_desc(s):
     from .learn import describe
