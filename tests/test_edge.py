@@ -204,3 +204,10 @@ def test_edge_orders_may_pay_a_little_more_but_keep_their_edge():
     assert real.walk_limit(0.93, 0.99, 2, 0.01, 0.95) == 0.95
     # the old rules' walk (5c, keep 8c) is unchanged
     assert real.walk_limit(0.33, 0.50, 5, 0.08, 0.95) == 0.38
+
+
+def test_paused_coin_never_goes_live():
+    from kalshi15m import edge as E
+    pc = {"KXZEC15M": {"t": 5.0}, "KXNEAR15M": {"t": 4.0}}
+    assert E.live_coins(pc, paused=[]) == ["KXNEAR15M", "KXZEC15M"]
+    assert E.live_coins(pc, ["KXZEC15M"], paused=["KXZEC15M"]) == ["KXNEAR15M"]

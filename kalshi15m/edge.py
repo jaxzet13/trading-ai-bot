@@ -264,10 +264,22 @@ def walk_predict(R, log=print):
     return p, days[WARM_DAYS:]
 
 
-def live_coins(per_coin, current=()):
-    """Coins that trade live: walk-forward t >= LIVE_ON to start, kept while t >= LIVE_OFF."""
+PAUSED = ROOT / "kalshi15m" / "edge_paused.json"      # coins paused by hand after a clear live underperformance
+
+
+def paused_coins():
+    """Coins listed in kalshi15m/edge_paused.json ({"paused": {"KXZEC15M": "why"}}); they never go live while listed."""
+    try:
+        return set(json.loads(PAUSED.read_text()).get("paused", {}))
+    except (OSError, ValueError):
+        return set()
+
+
+def live_coins(per_coin, current=(), paused=None):
+    """Coins that trade live: walk-forward t >= LIVE_ON to start, kept while t >= LIVE_OFF; never a paused coin."""
     cur = set(current)
-    return sorted(c for c, s in per_coin.items() if s["t"] >= LIVE_ON or (c in cur and s["t"] >= LIVE_OFF))
+    pz = paused_coins() if paused is None else set(paused)
+    return sorted(c for c, s in per_coin.items() if c not in pz and (s["t"] >= LIVE_ON or (c in cur and s["t"] >= LIVE_OFF)))
 
 
 def walk(R=None, log=print):
