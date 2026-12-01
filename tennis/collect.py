@@ -83,7 +83,7 @@ def record_results(seen, log=print):
                 d = api.get("/markets", {"series_ticker": s, "status": "settled", "limit": 1000})
             except Exception:
                 continue
-            for m in d.get("markets", []):
+            for m in (d or {}).get("markets", []):
                 if m["ticker"] in seen:
                     continue
                 seen.add(m["ticker"])
