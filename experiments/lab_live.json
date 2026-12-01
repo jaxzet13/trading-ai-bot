@@ -1,21 +1,21 @@
 {
  "start": "2026-11-02",
  "live_from": "2026-11-25",
- "last_session": "2026-11-25",
- "sessions": 18,
- "live_sessions": 1,
- "looks": 72,
- "trades": 34,
- "expectancy_r": 0.4055569592786598,
- "sum_r": 13.788936615474434,
- "win_rate": 0.35294117647058826,
- "pf": 1.751449133442855,
+ "last_session": "2026-11-30",
+ "sessions": 19,
+ "live_sessions": 2,
+ "looks": 76,
+ "trades": 36,
+ "expectancy_r": 0.5025809249087589,
+ "sum_r": 18.092913296715324,
+ "win_rate": 0.3888888888888889,
+ "pf": 1.9860009076418292,
  "strategies": {
   "tod-1": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=ema200, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 18,
-   "trades": 11,
-   "sum_r": 3.9473121337099704,
+   "looks": 19,
+   "trades": 12,
+   "sum_r": 6.099300474330416,
    "backtest_r": {
     "train": 0.29060999931128495,
     "valid": 0.4526804277763301,
@@ -24,9 +24,9 @@
   },
   "tod-2": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=none, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 18,
-   "trades": 12,
-   "sum_r": 2.9332784132653833,
+   "looks": 19,
+   "trades": 13,
+   "sum_r": 5.085266753885829,
    "backtest_r": {
     "train": 0.2752071938852315,
     "valid": 0.46241689607301034,
@@ -35,7 +35,7 @@
   },
   "open_candle-1": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=body_gap, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 18,
+   "looks": 19,
    "trades": 4,
    "sum_r": 3.9669531814185515,
    "backtest_r": {
@@ -46,7 +46,7 @@
   },
   "open_candle-2": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=ema12, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 18,
+   "looks": 19,
    "trades": 7,
    "sum_r": 2.941392887080528,
    "backtest_r": {
@@ -73,7 +73,7 @@
     "funded_risk": 0.2
    },
    "status": "funded",
-   "balance": 90474.78,
+   "balance": 92046.17,
    "floor": 90000.0,
    "target": null,
    "attempts": 2,
@@ -82,7 +82,7 @@
    "fees": 1080.0,
    "payouts": 0.0,
    "net": -1080.0,
-   "win_days": 0,
+   "win_days": 1,
    "curve": [
     {
      "day": "2026-11-02",
@@ -242,6 +242,15 @@
      "bal": 90474.78,
      "floor": 90000.0,
      "pnl": -1472.26,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-11-30",
+     "bal": 92046.17,
+     "floor": 90000.0,
+     "pnl": 1571.39,
      "attempt": 2,
      "phase": "funded",
      "live": true
@@ -784,6 +793,36 @@
      "attempt": 2,
      "phase": "funded",
      "live": true
+    },
+    {
+     "day": "2026-11-30",
+     "time": "10:30",
+     "exit": "15:55",
+     "strategy": "tod-1",
+     "side": "long",
+     "entry": 26925.8,
+     "size": "2.43 units",
+     "risk": 237,
+     "r": 2.15,
+     "pnl": 511,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-11-30",
+     "time": "10:30",
+     "exit": "15:55",
+     "strategy": "tod-2",
+     "side": "long",
+     "entry": 26925.8,
+     "size": "5.05 units",
+     "risk": 493,
+     "r": 2.15,
+     "pnl": 1061,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
     }
    ]
   },
@@ -802,7 +841,7 @@
     "funded_risk": 0.2
    },
    "status": "evaluation phase 1",
-   "balance": 49643.59,
+   "balance": 50483.89,
    "floor": 48622.26,
    "target": 53000,
    "attempts": 1,
@@ -971,6 +1010,15 @@
      "bal": 49643.59,
      "floor": 48622.26,
      "pnl": 0.0,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-11-30",
+     "bal": 50483.89,
+     "floor": 48622.26,
+     "pnl": 840.3,
      "attempt": 1,
      "phase": "eval 1",
      "live": true
@@ -1178,6 +1226,36 @@
      "attempt": 1,
      "phase": "eval 1",
      "live": false
+    },
+    {
+     "day": "2026-11-30",
+     "time": "10:30",
+     "exit": "15:55",
+     "strategy": "tod-1",
+     "side": "long",
+     "entry": 26925.8,
+     "size": "1 MNQ",
+     "risk": 195,
+     "r": 2.15,
+     "pnl": 420,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-11-30",
+     "time": "10:30",
+     "exit": "15:55",
+     "strategy": "tod-2",
+     "side": "long",
+     "entry": 26925.8,
+     "size": "1 MNQ",
+     "risk": 195,
+     "r": 2.15,
+     "pnl": 420,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
     }
    ]
   }
@@ -1308,6 +1386,13 @@
    "looks": 4,
    "trades": 2,
    "r": -2.02
+  },
+  {
+   "day": "2026-11-30",
+   "live": true,
+   "looks": 4,
+   "trades": 2,
+   "r": 4.3
   }
  ]
 }
