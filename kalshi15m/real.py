@@ -649,6 +649,15 @@ class Runner:
     def account_day_pnl(self):
         return sum(r.day_pnl() for r in self.account_peers())
 
+    def _pct_cap(self, key, fixed):
+        """Dec 1, account holder: "the more money in the account the more you're putting in". With limits.<key> set,
+        the cap is that share of the crypto (shard 2) balance, so it grows and shrinks with the account; the fixed
+        USD cap is the fallback while the balance is unknown."""
+        pct = self.L.get(key)
+        if pct and self.crypto_balance is not None:
+            return round(pct * self.crypto_balance, 2)
+        return fixed
+
     def window_block(self, close_ts, side, new_cost):
         """Account-wide per-15-minute-window limits (optional): coins move together, so several bets in one window
         are close to one big bet. max_entries_per_window_side: entries on the same side (YES or NO) across all
@@ -661,6 +670,7 @@ class Runner:
         spent = sum(v[2] for v in ent)
         if k is not None and same >= k:
             return f"window cap: already {same} {side.upper()} bets in this 15-minute window (max {k})"
+        cap = self._pct_cap("max_window_cost_pct_of_balance", cap)
         if cap is not None and spent + new_cost > cap + 1e-9:
             return f"window cost cap: ${spent:.2f} spent in this window + ${new_cost:.2f} > ${cap:.2f}"
         return None
@@ -670,6 +680,7 @@ class Runner:
         if self.stop_path.exists():
             raise Stop(f"kill switch: {self.stop_path} exists")
         tot_risk, tot_loss = self.L.get("max_total_open_risk_usd"), self.L.get("max_total_daily_loss_usd")
+        tot_risk = self._pct_cap("max_open_risk_pct_of_balance", tot_risk)
         if tot_loss is not None and self.account_day_pnl() - self.account_open_risk() - new_cost <= -tot_loss:
             return (f"account daily loss cap: all coins settled ${self.account_day_pnl():+.2f}, at risk "
                     f"${self.account_open_risk():.2f} (+${new_cost:.2f}), cap ${tot_loss:.2f} (stopped until 00:00 UTC)")
