@@ -94,7 +94,11 @@ def gbm(R, use_micro, per_coin=False):
 
 def main():
     R = C.build()
-    todo = sys.argv[1:] or ["ridge_micro", "gbm_base", "gbm_micro", "gbm_coin"]
+    todo = sys.argv[1:] or ["ridge", "ridge_micro", "gbm_base", "gbm_micro", "gbm_coin"]
+    if not (C.OUT / "_tdays.npy").exists() or not (C.OUT / "_p_ridge.npy").exists():
+        p, td = E.walk_predict(R, log=lambda *a: None)          # the live model, unchanged
+        np.save(C.OUT / "_p_ridge.npy", p)
+        np.save(C.OUT / "_tdays.npy", np.array([d for d in td if d in set(R["full_days"])]))
     for name in todo:
         f = C.OUT / f"_p_{name}.npy"
         if f.exists():
