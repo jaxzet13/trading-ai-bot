@@ -1,0 +1,62 @@
+[     0s] 5755 aligned windows; 60 complete days 2026-10-03..2026-12-01; OOS 2026-10-17..; 114,048 configs
+[     6s]   signal dz_mid done
+[    10s]   signal dret done
+[    15s]   signal bret done
+[    19s]   signal bz done
+[    24s]   signal lag1 done
+[    28s]   signal lag3 done
+[    34s]   signal bdm1 done
+[    40s]   signal bdm3 done
+[    45s]   signal agree done
+[    50s]   signal prevres done
+[    54s]   signal prevb done
+[    57s]   signal leadgap done
+[    60s] 86,382 configs with >= 100 bets over all days; luck benchmark sqrt(2lnS) = 4.77
+[    60s] full-period (in-sample) t range -13.08 .. 4.59
+[    60s]   a-priori H1 alts catch up to basket 3-min move: 8954 bets -4.94c/bet t -9.57 halves -9.305/-5.434
+[    60s]   a-priori H2 fade the implied outlier: 21172 bets -4.01c/bet t -8.27 halves -17.470/-10.857
+[    60s]   a-priori H3 majority agreement: bet coins with the majority: 36982 bets -3.81c/bet t -8.06 halves -24.558/-22.432
+[    60s]   a-priori H4 previous-window basket result continues: 18898 bets -2.18c/bet t -2.89 halves -6.209/-7.529
+[    60s]   a-priori H5 alts catch up to BTC/ETH move since open: 7775 bets -6.44c/bet t -9.47 halves -8.699/-7.993
+[    62s]   top1: 3.87 bets/day -2.15c t -0.65 halves +0.068/-0.234 last10 -4.99 maxDD 7.13
+[    64s]   top3: 5.53 bets/day -0.30c t -0.15 halves -0.023/-0.010 last10 0.71 maxDD 5.43
+[    65s]   top5: 6.21 bets/day -0.95c t -0.55 halves +0.020/-0.139 last10 -2.56 maxDD 4.64
+[    67s]   top10: 7.28 bets/day +2.39c t 1.52 halves +0.054/+0.294 last10 2.03 maxDD 1.99
+[    67s] FORWARD pass test: 5 configs pass; 59 chosen on > half the OOS days
+[    67s]   PASS {'signal': 'leadgap', 'cut': 1.0, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 13), 'group': 'KXNEAR15M'} chosen 31 bets 111 +14.83c t 3.03 halves +0.238/+0.478 last10 10.17 1c +13.83c | first14 85b +7.54c
+[    67s]   PASS {'signal': 'bz', 'cut': 1.0, 'kind': 'pN', 'band_c': (5, 96), 'minutes': (1, 3), 'group': 'KXNEAR15M'} chosen 27 bets 395 +5.89c t 2.97 halves +0.032/+0.980 last10 8.75 1c +4.89c | first14 221b +3.60c
+[    67s]   PASS {'signal': 'leadgap', 'cut': 0.5, 'kind': 'fad', 'band_c': (5, 30), 'minutes': (12, 14), 'group': 'KXSOL15M'} chosen 29 bets 145 +9.72c t 2.93 halves +0.061/+0.551 last10 4.27 1c +8.72c | first14 71b +11.54c
+[    67s]   PASS {'signal': 'leadgap', 'cut': 0.5, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 13), 'group': 'ALTS'} chosen 30 bets 2368 +4.42c t 2.88 halves +0.471/+4.078 last10 17.96 1c +3.42c | first14 1309b +3.37c
+[    67s]   PASS {'signal': 'leadgap', 'cut': 1.0, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 7), 'group': 'ALTS'} chosen 30 bets 459 +8.09c t 2.71 halves +0.089/+1.525 last10 13.83 1c +7.09c | first14 330b +6.25c
+[    67s]   fail {'signal': 'dret', 'cut': 1.5, 'kind': 'pY', 'band_c': (70, 96), 'minutes': (8, 11), 'group': 'KXHYPE15M'} chosen 26 bets 19 +10.36c t 3.14 halves +0.006/+0.079 last10 0.75 1c +9.36c | first14 25b +4.98c
+[    67s]   fail {'signal': 'leadgap', 'cut': 1.5, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 13), 'group': 'KXNEAR15M'} chosen 41 bets 49 +21.34c t 2.87 halves +0.232/+0.223 last10 2.97 1c +20.34c | first14 33b +22.11c
+[    67s]   fail {'signal': 'leadgap', 'cut': 1.0, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 7), 'group': 'KXNEAR15M'} chosen 25 bets 65 +19.65c t 2.73 halves +0.003/+0.552 last10 8.07 1c +18.65c | first14 61b +11.21c
+[    67s]   fail {'signal': 'leadgap', 'cut': 1.0, 'kind': 'pN', 'band_c': (50, 70), 'minutes': (12, 14), 'group': 'ALL'} chosen 44 bets 125 +10.64c t 2.52 halves +0.433/+0.145 last10 -0.44 1c +9.64c | first14 79b +15.03c
+[    67s]   fail {'signal': 'leadgap', 'cut': 0.5, 'kind': 'pN', 'band_c': (30, 50), 'minutes': (4, 13), 'group': 'ALL'} chosen 24 bets 2160 +4.50c t 2.52 halves -0.254/+4.482 last10 17.66 1c +3.50c | first14 1591b +2.31c
+[    67s]   fail {'signal': 'leadgap', 'cut': 0.5, 'kind': 'fad', 'band_c': (5, 96), 'minutes': (12, 14), 'group': 'KXSOL15M'} chosen 43 bets 624 +4.15c t 2.44 halves +0.427/+0.699 last10 -0.15 1c +3.15c | first14 218b +8.44c
+[    67s]   fail {'signal': 'leadgap', 'cut': 1.0, 'kind': 'pN', 'band_c': (50, 70), 'minutes': (12, 14), 'group': 'ALTS'} chosen 44 bets 119 +10.82c t 2.44 halves +0.426/+0.134 last10 -0.91 1c +9.82c | first14 70b +15.72c
+[    67s]   fail {'signal': 'bz', 'cut': 2.0, 'kind': 'fad', 'band_c': (30, 50), 'minutes': (4, 13), 'group': 'KXSOL15M'} chosen 37 bets 190 +8.34c t 2.38 halves +0.171/+0.518 last10 1.54 1c +7.34c | first14 47b +9.36c
+[    67s]   fail {'signal': 'leadgap', 'cut': 1.5, 'kind': 'pN', 'band_c': (20, 80), 'minutes': (4, 13), 'group': 'KXNEAR15M'} chosen 33 bets 100 +10.61c t 2.26 halves +0.074/+0.387 last10 6.11 1c +9.61c | first14 108b +9.68c
+[    67s]   fail {'signal': 'dret', 'cut': 1.0, 'kind': 'nN', 'band_c': (5, 96), 'minutes': (12, 14), 'group': 'KXNEAR15M'} chosen 34 bets 58 +8.87c t 2.25 halves +0.134/+0.090 last10 2.51 1c +7.87c | first14 52b +8.80c
+[    67s] REVERSED-time pass test (select on later days, score earlier): 9; in both: 5
+[    68s]   null 1/20: sign-flip 4 (reversed 2), demeaned bootstrap 3
+[    68s]   null 2/20: sign-flip 10 (reversed 7), demeaned bootstrap 2
+[    69s]   null 3/20: sign-flip 7 (reversed 11), demeaned bootstrap 11
+[    69s]   null 4/20: sign-flip 1 (reversed 0), demeaned bootstrap 3
+[    70s]   null 5/20: sign-flip 7 (reversed 18), demeaned bootstrap 7
+[    70s]   null 6/20: sign-flip 2 (reversed 0), demeaned bootstrap 3
+[    71s]   null 7/20: sign-flip 4 (reversed 4), demeaned bootstrap 9
+[    71s]   null 8/20: sign-flip 0 (reversed 0), demeaned bootstrap 0
+[    72s]   null 9/20: sign-flip 0 (reversed 0), demeaned bootstrap 35
+[    73s]   null 10/20: sign-flip 5 (reversed 3), demeaned bootstrap 27
+[    73s]   null 11/20: sign-flip 6 (reversed 1), demeaned bootstrap 0
+[    74s]   null 12/20: sign-flip 3 (reversed 0), demeaned bootstrap 1
+[    74s]   null 13/20: sign-flip 5 (reversed 3), demeaned bootstrap 2
+[    75s]   null 14/20: sign-flip 0 (reversed 0), demeaned bootstrap 0
+[    75s]   null 15/20: sign-flip 0 (reversed 0), demeaned bootstrap 31
+[    76s]   null 16/20: sign-flip 0 (reversed 0), demeaned bootstrap 0
+[    76s]   null 17/20: sign-flip 1 (reversed 1), demeaned bootstrap 12
+[    77s]   null 18/20: sign-flip 14 (reversed 16), demeaned bootstrap 0
+[    77s]   null 19/20: sign-flip 3 (reversed 1), demeaned bootstrap 0
+[    78s]   null 20/20: sign-flip 0 (reversed 0), demeaned bootstrap 0
+[    78s] wrote results.json
