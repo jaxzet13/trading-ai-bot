@@ -1,0 +1,75 @@
+[    12s] panels loaded
+[    19s] dropping partial last day 2026-12-02
+[    19s]   KXBTC15M: 3136 test-day markets, 0 in live-set markets
+[    19s]   KXETH15M: 3136 test-day markets, 0 in live-set markets
+[    19s]   KXSOL15M: 3136 test-day markets, 589 in live-set markets
+[    19s]   KXXRP15M: 3136 test-day markets, 365 in live-set markets
+[    19s]   KXHYPE15M: 3136 test-day markets, 0 in live-set markets
+[    19s]   KXBNB15M: 3136 test-day markets, 0 in live-set markets
+[    19s]   KXNEAR15M: 3136 test-day markets, 636 in live-set markets
+[    19s]   KXDOGE15M: 3136 test-day markets, 0 in live-set markets
+[    19s]   KXZEC15M: 3136 test-day markets, 229 in live-set markets
+[    19s] 33 test days 2026-10-30..2026-12-01; 1,453,464 configs (161,496/coin: 116,952 singles, 44,544 pairs); luck benchmark 5.33
+[    19s] live model N/S/X: 44.4/day +4.17c $+1.85/day t 3.16
+[    32s]   scored KXETH15M
+[    32s]   scored KXBTC15M
+[    42s]   scored KXSOL15M
+[    43s]   scored KXXRP15M
+[    53s]   scored KXHYPE15M
+[    55s]   scored KXBNB15M
+[    64s]   scored KXNEAR15M
+[    67s]   scored KXDOGE15M
+[    76s]   scored KXZEC15M
+[    76s] 1,352,861 configs place at least one add-on bet
+[    76s] sanity check passed (single-config evaluation == batch matrix)
+[    77s]   WF day 1/19: t>=3 picks 1637; top1 t 14.80; cache 1642
+[    79s]   WF day 11/19: t>=3 picks 1349; top1 t 10.02; cache 4381
+[    80s]   WF top1                3.0/day  +7.10c $+0.217/day t  2.57 halves +0.451/+0.006 last10 $+0.06 maxDD $0.79 (3 configs used)
+[    80s]   WF top3                7.5/day  +1.94c $+0.146/day t  0.84 halves +0.326/-0.016 last10 $-0.16 maxDD $1.61 (19 configs used)
+[    80s]   WF top5               10.4/day  +2.64c $+0.275/day t  1.57 halves +0.353/+0.205 last10 $+2.05 maxDD $1.61 (26 configs used)
+[    80s]   WF top10              15.9/day  +0.31c $+0.049/day t  0.25 halves +0.101/+0.002 last10 $+0.02 maxDD $2.83 (57 configs used)
+[    80s]   WF t>=3              678.3/day  -1.40c $-9.523/day t -3.70 halves -9.924/-9.162 last10 $-91.62 maxDD $180.94 (5674 configs used)
+[    80s]   WF fam:base:top5      70.3/day  -0.57c $-0.404/day t -0.49 halves -0.666/-0.167 last10 $-1.67 maxDD $12.71 (23 configs used)
+[    80s]   WF fam:momentum:top5    5.8/day  +2.36c $+0.136/day t  1.10 halves +0.200/+0.079 last10 $+0.79 maxDD $0.72 (33 configs used)
+[    80s]   WF fam:leadlag:top5    8.6/day  +0.18c $+0.016/day t  0.10 halves +0.173/-0.126 last10 $-1.26 maxDD $2.85 (26 configs used)
+[    80s]   WF fam:distance:top5    3.5/day  +2.08c $+0.073/day t  0.56 halves +0.090/+0.059 last10 $+0.59 maxDD $2.35 (19 configs used)
+[    80s]   WF fam:micro:top5     13.8/day  -3.78c $-0.523/day t -1.54 halves -0.688/-0.375 last10 $-3.75 maxDD $12.12 (23 configs used)
+[    80s]   WF fam:volreg:top5     8.0/day  -2.82c $-0.224/day t -1.15 halves -0.244/-0.207 last10 $-2.07 maxDD $5.13 (24 configs used)
+[    80s]   WF fam:time:top5       6.2/day  -0.71c $-0.044/day t -0.21 halves -0.185/+0.082 last10 $+0.82 maxDD $4.24 (28 configs used)
+[    80s]   WF fam:edge:top5       7.5/day  +6.42c $+0.483/day t  1.87 halves +0.849/+0.154 last10 $+1.54 maxDD $3.08 (17 configs used)
+[    80s]   WF fam:pair:top5       7.9/day  +2.43c $+0.192/day t  1.18 halves +0.288/+0.106 last10 $+1.06 maxDD $1.78 (21 configs used)
+[    82s] 5674 configs ever chosen (top10 or t>=3); 826 on > half the OOS days; 10 pass every test (10 distinct bet streams)
+[    82s]   PASS NEAR NO min 1-14 ask 70-95c if btc3<-1 & edge>=0.00                chosen 19/19 bets  114  +6.91c t  3.82 halves +0.585/+0.261 last10 +2.61 ovl 0.29 1c t 3.26 | n/a (needs edge-model predictions)
+[    82s]   PASS SOL NO min 1-14 ask 70-84c if edge>=0.01                           chosen 19/19 bets  140  +6.56c t  2.83 halves +0.488/+0.479 last10 +4.79 ovl 0.37 1c t 2.39 | n/a (needs edge-model predictions)
+[    82s]   PASS SOL YES min 8-14 ask 50-69c if edge>=0.00                          chosen 19/19 bets  114  +6.73c t  2.57 halves +0.681/+0.154 last10 +1.54 ovl 0.34 1c t 2.2 | n/a (needs edge-model predictions)
+[    82s]   PASS NEAR NO min 7-9 ask 85-95c if fvlag1<-0.02                         chosen 19/19 bets  122  +4.54c t  2.56 halves +0.465/+0.135 last10 +1.35 ovl 0.12 1c t 1.98 | early 172b -3.34c t -1.48
+[    82s]   PASS NEAR NO min 1-7 ask 70-95c if kl3>=-0.02                           chosen 17/19 bets  259  +5.08c t  2.88 halves +0.379/+0.975 last10 +9.75 ovl 0.17 1c t 2.35 | early 542b -2.57c t -1.60
+[    82s]   PASS NEAR NO min 4-6 ask 70-95c if kl3>=-0.02                           chosen 17/19 bets  199  +6.48c t  2.84 halves +0.346/+0.979 last10 +9.79 ovl 0.18 1c t 2.43 | early 430b -3.24c t -1.82
+[    82s]   PASS NEAR NO min 4-6 ask 70-95c if kl3>=-0.05                           chosen 17/19 bets  249  +4.95c t  2.56 halves +0.310/+0.953 last10 +9.53 ovl 0.18 1c t 2.09 | early 538b -2.34c t -1.31
+[    82s]   PASS NEAR NO min 1-14 ask 70-95c if eth3<-1 & edge>=0.00                chosen 16/19 bets  113  +6.36c t  2.96 halves +0.582/+0.195 last10 +1.95 ovl 0.3 1c t 2.58 | n/a (needs edge-model predictions)
+[    82s]   PASS NEAR NO min 1-7 ask 70-95c if kl3>=-0.05                           chosen 15/19 bets  276  +4.33c t  2.54 halves +0.207/+1.010 last10 +10.10 ovl 0.17 1c t 2.01 | early 652b -1.86c t -1.18
+[    82s]   PASS NEAR NO min 1-7 ask 70-95c if kl1[-0.05,-0.02)                     chosen 13/19 bets  193  +6.76c t  3.31 halves +0.350/+0.989 last10 +9.89 ovl 0.12 1c t 2.93 | early 486b -0.75c t -0.43
+[    82s]   fail NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25              chosen 19/19 bets   54  +8.25c t  5.65 halves +0.291/+0.184 last10 +1.84 ovl 0.1 1c t - | None
+[    82s]   fail NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25               chosen 19/19 bets   54  +8.25c t  5.65 halves +0.291/+0.184 last10 +1.84 ovl 0.1 1c t - | None
+[    82s]   fail NEAR NO min 2-5 ask 50-69c if edge>=0.03                           chosen 19/19 bets   68 +24.93c t  4.73 halves +0.662/+1.100 last10 +11.00 ovl 0.62 1c t - | None
+[    82s]   fail ZEC NO min 1-7 ask 70-95c if lag1>=2                               chosen 19/19 bets   54 +13.61c t  4.37 halves +0.231/+0.527 last10 +5.27 ovl 0.03 1c t - | None
+[    82s]   fail ZEC NO min 1-7 ask 70-95c if lag1[2,inf)                           chosen 19/19 bets   54 +13.61c t  4.37 halves +0.231/+0.527 last10 +5.27 ovl 0.03 1c t - | None
+[    82s]   fail DOGE NO min 4-13 ask 70-95c if own3<-1 & btc1>=1                   chosen 19/19 bets   38 +10.52c t  3.88 halves +0.222/+0.200 last10 +2.00 ovl 0.0 1c t - | None
+[    82s]   fail NEAR NO min 4-6 ask 85-95c if dmid3>=-0.05                         chosen 19/19 bets   56  +6.93c t  3.61 halves +0.209/+0.199 last10 +1.99 ovl 0.08 1c t - | None
+[    82s]   fail XRP NO min 4-13 ask 70-95c if fvlag1<-0.02 & hour12-15             chosen 19/19 bets   62  +8.97c t  3.35 halves +0.376/+0.218 last10 +2.18 ovl 0.13 1c t - | None
+[    82s]   fail ZEC NO min 1-14 ask 70-95c if lag1>=2                              chosen 19/19 bets   73 +10.23c t  3.16 halves +0.120/+0.638 last10 +6.38 ovl 0.05 1c t - | None
+[    82s]   fail ZEC NO min 1-14 ask 70-95c if lag1[2,inf)                          chosen 19/19 bets   73 +10.23c t  3.16 halves +0.120/+0.638 last10 +6.38 ovl 0.05 1c t - | None
+[    82s]   fail BNB NO min 8-14 ask 70-95c if own5<-1 & kl3>=0.05                  chosen 19/19 bets   14 +11.54c t  3.08 halves +0.087/+0.083 last10 +0.83 ovl 0.0 1c t - | None
+[    82s]   fail XRP YES min 8-14 ask 70-95c if own1>=1 & hour8-11                  chosen 19/19 bets   39  +8.26c t  2.83 halves +0.227/+0.118 last10 +1.18 ovl 0.21 1c t - | None
+[    82s]   fail SOL NO min 8-14 ask 70-84c if edge>=0.01                           chosen 19/19 bets   48 +12.22c t  2.70 halves +0.411/+0.217 last10 +2.17 ovl 0.5 1c t - | None
+[    87s]   null 1/10: sign-flip 60 pass, demeaned+bootstrap 125 pass
+[    90s]   null 2/10: sign-flip 26 pass, demeaned+bootstrap 334 pass
+[    94s]   null 3/10: sign-flip 24 pass, demeaned+bootstrap 51 pass
+[    97s]   null 4/10: sign-flip 2 pass, demeaned+bootstrap 43 pass
+[   100s]   null 5/10: sign-flip 10 pass, demeaned+bootstrap 11 pass
+[   104s]   null 6/10: sign-flip 49 pass, demeaned+bootstrap 6 pass
+[   107s]   null 7/10: sign-flip 46 pass, demeaned+bootstrap 4 pass
+[   111s]   null 8/10: sign-flip 39 pass, demeaned+bootstrap 12 pass
+[   113s]   null 9/10: sign-flip 4 pass, demeaned+bootstrap 9 pass
+[   118s]   null 10/10: sign-flip 27 pass, demeaned+bootstrap 1022 pass
+[   118s] written results.json
