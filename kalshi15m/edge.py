@@ -323,8 +323,42 @@ def walk(R=None, log=print):
     return out
 
 
+PREV_MODEL = Path(__file__).resolve().parent / "edge_model_prev.json"   # the model replaced by the last refit
+TRIP_LOG = LABDIR / "edge_tripwire.json"
+TRIP_WINDOW, TRIP_MIN_BETS, TRIP_Z = 25, 12, -1.8   # Dec 2 test: catches the Dec 1-2 bad model at bet 16, ~0.8 false trips a week on 34 walk-forward days
+
+
+def data_guard(now=None):
+    """Reasons the training data cannot be trusted (empty list = OK). Added Dec 2 after a refit on rebuilt data
+    lost $14.71: the thin coins' live spot is built from Coinbase trades, so their training spot must be too
+    (data/kalshi15m/tradebars/<product>_bars.csv covering the last ROLL_DAYS days); every coin needs a forward
+    spot file that is current."""
+    from . import data as D
+    from .fwdscore import FWD_DIR, THIN, TB_DIR
+    import csv
+    now = now or time.time()
+    bad = []
+    for s in sorted(THIN):
+        f = TB_DIR / f"{D.SERIES[s]}_bars.csv"
+        if not f.exists():
+            bad.append(f"{s}: no trade-built spot history ({f.name})")
+            continue
+        with open(f) as fh:
+            r = csv.DictReader(fh)
+            first = next(r, None)
+        if first is None or now - float(first["ts"]) < ROLL_DAYS * 86400:
+            bad.append(f"{s}: trade-built spot history shorter than {ROLL_DAYS} days")
+    import os
+    for s in (D.SERIES if hasattr(D, "SERIES") else {}):
+        f = FWD_DIR / f"{s}_spot.csv"
+        if f.exists() and now - os.path.getmtime(f) > 2 * 86400:
+            bad.append(f"{s}: forward spot file older than 2 days")
+    return bad
+
+
 def train(R=None, live=None, log=print):
-    """Fit on the newest ROLL_DAYS days and write kalshi15m/edge_model.json (what the live bot loads)."""
+    """Fit on the newest ROLL_DAYS days and write kalshi15m/edge_model.json (what the live bot loads). The model it
+    replaces is kept in edge_model_prev.json so the tripwire (or a person) can put it back."""
     if R is None:
         R = rows(load_panels(log=log))
     last = int(R["day"].max())
@@ -338,6 +372,8 @@ def train(R=None, live=None, log=print):
          "pooled": [round(float(x), 6) for x in bp],
          "coins": {c: [round(float(x), 6) for x in b] for c, b in bc.items()},
          "live_coins": sorted(live) if live is not None else old.get("live_coins", [])}
+    if MODEL.exists():
+        PREV_MODEL.write_text(MODEL.read_text())
     MODEL.write_text(json.dumps(m, indent=1))
     log(f"edge model trained on {m['rows']:,} price rows over {m['days']} days (to {m['data_to']}); "
         f"live coins {[c[2:-3] for c in m['live_coins']]}")
@@ -635,10 +671,79 @@ def report(log=print):
     return data
 
 
+# ----------------------------------------------------------------------------- tripwire
+def tripwire(log=print, act=True, log_path=REAL_LOG):
+    """Added Dec 2 (account holder: "Don't ever let that shit happen again"). Since the current model was written,
+    compare the model's last TRIP_WINDOW settled real bets with what their own prices implied: wins vs sum(price), z = (wins -
+    implied) / sqrt(sum p(1-p)). With >= TRIP_MIN_BETS bets and z <= TRIP_Z (and money lost) the model is
+    treated as broken: edge_model_prev.json is put back (if it is older), STOP_EDGE is touched so no refit
+    replaces it, and the event is written to data/lab/edge_tripwire.json. Bet size and coins are not touched."""
+    m = _load_model() if MODEL.exists() else None
+    if not m:
+        return None
+    since = m.get("trained_ts") or 0
+    if not since:
+        try:
+            since = time.mktime(time.strptime(m["trained"], "%Y-%m-%d %H:%M UTC")) - time.timezone
+        except (KeyError, ValueError):
+            since = 0
+    since = max(since, m.get("live_since", 0))
+    ev = [json.loads(ln) for ln in open(log_path) if ln.strip()] if Path(log_path).exists() else []
+    intent, out = {}, []
+    for e in ev:
+        if e.get("event") == "order_intent" and str(e.get("rule", "")).startswith("edge") and e.get("ts", 0) >= since:
+            intent[e.get("ticker")] = e
+        elif e.get("event") == "settle" and e.get("ticker") in intent:
+            i = intent.pop(e["ticker"])
+            out.append((float(i["price"]), e.get("result") == i.get("side"), float(e.get("pnl") or 0)))
+    out = out[-TRIP_WINDOW:]
+    n = len(out)
+    implied = sum(p for p, _, _ in out)
+    wins = sum(w for _, w, _ in out)
+    var = sum(p * (1 - p) for p, _, _ in out) or 1e-9
+    z = (wins - implied) / math.sqrt(var)
+    pnl = sum(x for *_, x in out)
+    res = {"checked": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "model_trained": m.get("trained"),
+           "bets": n, "wins": int(wins), "implied_wins": round(implied, 2), "z": round(z, 2), "pnl": round(pnl, 2),
+           "tripped": False}
+    if n >= TRIP_MIN_BETS and z <= TRIP_Z and pnl < 0:
+        res["tripped"] = True
+        if act:
+            prev = json.loads(PREV_MODEL.read_text()) if PREV_MODEL.exists() else None
+            if prev and prev.get("trained") != m.get("trained"):
+                prev["live_since"] = int(time.time())
+                PREV_MODEL.write_text(json.dumps(m, indent=1))
+                MODEL.write_text(json.dumps(prev, indent=1))
+                res["action"] = f"restored the model trained {prev.get('trained')}"
+            else:
+                res["action"] = "no older model to restore; STOP_EDGE touched"
+            STOP.touch()
+            log(f"EDGE TRIPWIRE: {n} bets won {int(wins)} vs {implied:.1f} implied (z {z:.2f}, ${pnl:+.2f}): {res['action']}")
+        hist = json.loads(TRIP_LOG.read_text()) if TRIP_LOG.exists() else []
+        hist.append(res)
+        LABDIR.mkdir(parents=True, exist_ok=True)
+        TRIP_LOG.write_text(json.dumps(hist[-50:], indent=1))
+    return res
+
+
+def guard_loop(gap_s=300, log=print):
+    """24/7 tripwire check every gap_s seconds (runs even while STOP_EDGE pauses refits)."""
+    while True:
+        try:
+            tripwire(log)
+        except Exception as e:
+            log(f"tripwire failed: {e!r}")
+        time.sleep(gap_s)
+
+
 # ----------------------------------------------------------------------------- loop / CLI
 def cycle(log=print, download=True):
     if download:
         refresh(log)
+    bad = data_guard()
+    if bad:
+        log("edge REFIT BLOCKED, keeping the current model: " + "; ".join(bad))
+        return _load_model(), None
     R = rows(load_panels(log=log))
     w = walk(R, log)
     return train(R, live=w["live_coins"], log=log), w
@@ -666,6 +771,10 @@ def main(args):
         walk()
     elif cmd == "loop":
         loop()
+    elif cmd == "tripwire":
+        print(json.dumps(tripwire(act="--dry" not in args), indent=1))
+    elif cmd == "guard":
+        guard_loop()
     elif cmd == "report":
         report()
     elif cmd == "status":

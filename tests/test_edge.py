@@ -211,3 +211,40 @@ def test_paused_coin_never_goes_live():
     pc = {"KXZEC15M": {"t": 5.0}, "KXNEAR15M": {"t": 4.0}}
     assert E.live_coins(pc, paused=[]) == ["KXNEAR15M", "KXZEC15M"]
     assert E.live_coins(pc, ["KXZEC15M"], paused=["KXZEC15M"]) == ["KXNEAR15M"]
+
+
+def test_tripwire_restores_previous_model(tmp_path, monkeypatch):
+    import json, time
+    from kalshi15m import edge
+    model, prev, stop = tmp_path / "m.json", tmp_path / "p.json", tmp_path / "STOP_EDGE"
+    now = time.time()
+    model.write_text(json.dumps({"trained": "new", "trained_ts": now - 3600}))
+    prev.write_text(json.dumps({"trained": "old", "trained_ts": now - 9 * 3600}))
+    log = tmp_path / "log.jsonl"
+    with open(log, "w") as f:
+        for i in range(16):                       # 16 bets at 50c, all lost
+            tk = f"T{i}"
+            f.write(json.dumps({"event": "order_intent", "rule": "edge:X", "ticker": tk, "price": 0.5, "side": "yes", "ts": now - 3000 + i}) + "\n")
+            f.write(json.dumps({"event": "settle", "ticker": tk, "result": "no", "pnl": -0.5, "ts": now - 2000 + i}) + "\n")
+    monkeypatch.setattr(edge, "MODEL", model); monkeypatch.setattr(edge, "PREV_MODEL", prev)
+    monkeypatch.setattr(edge, "STOP", stop); monkeypatch.setattr(edge, "TRIP_LOG", tmp_path / "trip.json")
+    monkeypatch.setattr(edge, "_M", {"mtime": None, "model": None})
+    r = edge.tripwire(log=lambda *a: None, log_path=log)
+    assert r["tripped"] and stop.exists()
+    assert json.loads(model.read_text())["trained"] == "old"
+
+
+def test_tripwire_quiet_on_normal_results(tmp_path, monkeypatch):
+    import json, time
+    from kalshi15m import edge
+    model = tmp_path / "m.json"; now = time.time()
+    model.write_text(json.dumps({"trained": "new", "trained_ts": now - 3600}))
+    log = tmp_path / "log.jsonl"
+    with open(log, "w") as f:
+        for i in range(20):                       # 20 bets at 50c, half won
+            tk = f"T{i}"
+            f.write(json.dumps({"event": "order_intent", "rule": "edge:X", "ticker": tk, "price": 0.5, "side": "yes", "ts": now - 3000 + i}) + "\n")
+            f.write(json.dumps({"event": "settle", "ticker": tk, "result": "yes" if i % 2 else "no", "pnl": 0.5 if i % 2 else -0.5, "ts": now - 2000 + i}) + "\n")
+    monkeypatch.setattr(edge, "MODEL", model); monkeypatch.setattr(edge, "_M", {"mtime": None, "model": None})
+    monkeypatch.setattr(edge, "STOP", tmp_path / "STOP_EDGE")
+    assert not edge.tripwire(log=lambda *a: None, log_path=log)["tripped"]
