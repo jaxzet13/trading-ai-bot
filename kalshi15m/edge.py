@@ -719,6 +719,7 @@ def tripwire(log=print, act=True, log_path=REAL_LOG):
                 res["action"] = "no older model to restore; STOP_EDGE touched"
             STOP.touch()
             log(f"EDGE TRIPWIRE: {n} bets won {int(wins)} vs {implied:.1f} implied (z {z:.2f}, ${pnl:+.2f}): {res['action']}")
+    if res["tripped"] and act:
         hist = json.loads(TRIP_LOG.read_text()) if TRIP_LOG.exists() else []
         hist.append(res)
         LABDIR.mkdir(parents=True, exist_ok=True)
