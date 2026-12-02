@@ -237,8 +237,8 @@ def run(log=print, auto=False):
 
 
 
-SPORTS_SHARD = 3                 # tennis and La Liga both trade from this exchange shard
-RESERVE_USD = 1.60               # the auto-better leaves this much cash for the La Liga bettor (2 bets of ~$0.70 per game)
+SPORTS_SHARD = 3                 # tennis trades from this exchange shard
+RESERVE_USD = 0.0                # Dec 2: La Liga markets settle on shard 0 with their own $4, so nothing is held back here (was 1.60)
 
 
 def sports_cash(client):
