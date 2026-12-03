@@ -218,7 +218,7 @@ def test_tripwire_restores_previous_model(tmp_path, monkeypatch):
     from kalshi15m import edge
     model, prev, stop = tmp_path / "m.json", tmp_path / "p.json", tmp_path / "STOP_EDGE"
     now = time.time()
-    model.write_text(json.dumps({"trained": "new", "trained_ts": now - 3600}))
+    model.write_text(json.dumps({"trained": "new", "trained_ts": now - 3600, "live_coins": ["KXNEAR15M"]}))
     prev.write_text(json.dumps({"trained": "old", "trained_ts": now - 9 * 3600}))
     log = tmp_path / "log.jsonl"
     with open(log, "w") as f:
@@ -248,3 +248,23 @@ def test_tripwire_quiet_on_normal_results(tmp_path, monkeypatch):
     monkeypatch.setattr(edge, "MODEL", model); monkeypatch.setattr(edge, "_M", {"mtime": None, "model": None})
     monkeypatch.setattr(edge, "STOP", tmp_path / "STOP_EDGE")
     assert not edge.tripwire(log=lambda *a: None, log_path=log)["tripped"]
+
+
+def test_tripwire_pauses_model_when_no_older_model(tmp_path, monkeypatch):
+    import json, time
+    from kalshi15m import edge
+    model, prev = tmp_path / "m.json", tmp_path / "p.json"
+    now = time.time()
+    model.write_text(json.dumps({"trained": "only", "trained_ts": now - 3600, "live_coins": ["KXNEAR15M"]}))
+    log = tmp_path / "log.jsonl"
+    with open(log, "w") as f:
+        for i in range(16):
+            tk = f"T{i}"
+            f.write(json.dumps({"event": "order_intent", "rule": "edge:X", "ticker": tk, "price": 0.5, "side": "yes", "ts": now - 3000 + i}) + "\n")
+            f.write(json.dumps({"event": "settle", "ticker": tk, "result": "no", "pnl": -0.5, "ts": now - 2000 + i}) + "\n")
+    monkeypatch.setattr(edge, "MODEL", model); monkeypatch.setattr(edge, "PREV_MODEL", prev)
+    monkeypatch.setattr(edge, "STOP", tmp_path / "STOP_EDGE"); monkeypatch.setattr(edge, "TRIP_LOG", tmp_path / "trip.json")
+    monkeypatch.setattr(edge, "_M", {"mtime": None, "model": None})
+    assert edge.tripwire(log=lambda *a: None, log_path=log)["tripped"]
+    m = json.loads(model.read_text())
+    assert m["live_coins"] == [] and m["paused_live_coins"] == ["KXNEAR15M"]

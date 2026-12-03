@@ -706,7 +706,7 @@ def tripwire(log=print, act=True, log_path=REAL_LOG):
     res = {"checked": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "model_trained": m.get("trained"),
            "bets": n, "wins": int(wins), "implied_wins": round(implied, 2), "z": round(z, 2), "pnl": round(pnl, 2),
            "tripped": False}
-    if n >= TRIP_MIN_BETS and z <= TRIP_Z and pnl < 0:
+    if n >= TRIP_MIN_BETS and z <= TRIP_Z and pnl < 0 and m.get("live_coins"):
         res["tripped"] = True
         if act:
             prev = json.loads(PREV_MODEL.read_text()) if PREV_MODEL.exists() else None
@@ -716,7 +716,12 @@ def tripwire(log=print, act=True, log_path=REAL_LOG):
                 MODEL.write_text(json.dumps(prev, indent=1))
                 res["action"] = f"restored the model trained {prev.get('trained')}"
             else:
-                res["action"] = "no older model to restore; STOP_EDGE touched"
+                # nothing older to fall back to: pause the model's bets (the two old rules keep running)
+                m["paused_live_coins"] = m.get("live_coins", [])
+                m["live_coins"] = []
+                m["paused_at"] = int(time.time())
+                MODEL.write_text(json.dumps(m, indent=1))
+                res["action"] = f"no older model to restore; model bets paused (was {m['paused_live_coins']}); STOP_EDGE touched"
             STOP.touch()
             log(f"EDGE TRIPWIRE: {n} bets won {int(wins)} vs {implied:.1f} implied (z {z:.2f}, ${pnl:+.2f}): {res['action']}")
     if res["tripped"] and act:
