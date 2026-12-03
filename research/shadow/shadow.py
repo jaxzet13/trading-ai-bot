@@ -10,6 +10,8 @@ from kalshi15m.edge import fee
 
 ROOT = Path(__file__).resolve().parents[2]
 thr = float(sys.argv[1]) if len(sys.argv) > 1 else 0.04
+_m = json.load(open(ROOT / "kalshi15m/edge_model.json"))
+START, END = _m["start"], _m["end"]   # the live model only bets in these minutes
 L = open(ROOT / "data/kalshi15m/real_top5_live_console.log").read().splitlines()
 head = re.compile(r"^\d\d:\d\d:\d\d (KX\w+15M-\w+-\d+) m(\d+) .*bid/ask=([\d.]+)/([\d.]+)")
 edg = re.compile(r"net edge YES ([+-][\d.]+)c / NO ([+-][\d.]+)c \(coin not live\)")
@@ -26,6 +28,8 @@ for ln in L:
     if e and cur and cur[0] not in bets:
         ey, en = float(e.group(1)) / 100, float(e.group(2)) / 100
         tk, mn, bid, ask = cur[0], int(cur[1]), float(cur[2]), float(cur[3])
+        if not START <= mn <= END:
+            continue
         if ey >= thr and ey >= en:
             bets[tk] = ("yes", ask, ey, mn)
         elif en >= thr:
