@@ -1,19 +1,19 @@
 {
  "start": "2026-11-02",
  "live_from": "2026-11-25",
- "last_session": "2026-12-08",
- "sessions": 25,
- "live_sessions": 8,
- "looks": 100,
- "trades": 41,
- "expectancy_r": 0.3543677253147066,
- "sum_r": 14.529076737902972,
- "win_rate": 0.36585365853658536,
- "pf": 1.6486373219977046,
+ "last_session": "2026-12-09",
+ "sessions": 26,
+ "live_sessions": 9,
+ "looks": 104,
+ "trades": 42,
+ "expectancy_r": 0.32186745254757404,
+ "sum_r": 13.51843300699811,
+ "win_rate": 0.35714285714285715,
+ "pf": 1.5774633378482197,
  "strategies": {
   "tod-1": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=ema200, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 25,
+   "looks": 26,
    "trades": 13,
    "sum_r": 5.085852768374663,
    "backtest_r": {
@@ -24,7 +24,7 @@
   },
   "tod-2": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=none, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 25,
+   "looks": 26,
    "trades": 14,
    "sum_r": 4.0718190479300755,
    "backtest_r": {
@@ -35,7 +35,7 @@
   },
   "open_candle-1": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=body_gap, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 25,
+   "looks": 26,
    "trades": 5,
    "sum_r": 2.955605544226006,
    "backtest_r": {
@@ -46,9 +46,9 @@
   },
   "open_candle-2": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=ema12, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 25,
-   "trades": 9,
-   "sum_r": 2.415799377372227,
+   "looks": 26,
+   "trades": 10,
+   "sum_r": 1.4051556464673645,
    "backtest_r": {
     "train": 0.16746641221342765,
     "valid": 0.31236234076565655,
@@ -73,7 +73,7 @@
     "funded_risk": 0.2
    },
    "status": "funded",
-   "balance": 90151.21,
+   "balance": 90074.8,
    "floor": 90000.0,
    "target": null,
    "attempts": 2,
@@ -305,6 +305,15 @@
      "bal": 90151.21,
      "floor": 90000.0,
      "pnl": 0.0,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-09",
+     "bal": 90074.8,
+     "floor": 90000.0,
+     "pnl": -76.41,
      "attempt": 2,
      "phase": "funded",
      "live": true
@@ -952,6 +961,21 @@
      "attempt": 2,
      "phase": "funded",
      "live": true
+    },
+    {
+     "day": "2026-12-09",
+     "time": "10:00",
+     "exit": "14:00",
+     "strategy": "open_candle-2",
+     "side": "long",
+     "entry": 26836.5,
+     "size": "0.43 units",
+     "risk": 76,
+     "r": -1.01,
+     "pnl": -76,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
     }
    ]
   },
@@ -1199,6 +1223,15 @@
     },
     {
      "day": "2026-12-08",
+     "bal": 49918.68,
+     "floor": 48622.26,
+     "pnl": 0.0,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-09",
      "bal": 49918.68,
      "floor": 48622.26,
      "pnl": 0.0,
@@ -1648,6 +1681,13 @@
    "looks": 4,
    "trades": 0,
    "r": 0
+  },
+  {
+   "day": "2026-12-09",
+   "live": true,
+   "looks": 4,
+   "trades": 1,
+   "r": -1.01
   }
  ]
 }
