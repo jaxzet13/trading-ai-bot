@@ -1,19 +1,19 @@
 {
  "start": "2026-11-02",
  "live_from": "2026-11-25",
- "last_session": "2026-12-11",
- "sessions": 28,
- "live_sessions": 11,
- "looks": 112,
- "trades": 43,
- "expectancy_r": 0.2909676251992485,
- "sum_r": 12.511607883567686,
- "win_rate": 0.3488372093023256,
- "pf": 1.5124168840461671,
+ "last_session": "2026-12-14",
+ "sessions": 29,
+ "live_sessions": 12,
+ "looks": 116,
+ "trades": 45,
+ "expectancy_r": 0.2329952415517274,
+ "sum_r": 10.484785869827734,
+ "win_rate": 0.3333333333333333,
+ "pf": 1.3964950313247673,
  "strategies": {
   "tod-1": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=ema200, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 28,
+   "looks": 29,
    "trades": 13,
    "sum_r": 5.085852768374663,
    "backtest_r": {
@@ -24,7 +24,7 @@
   },
   "tod-2": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=none, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 28,
+   "looks": 29,
    "trades": 14,
    "sum_r": 4.0718190479300755,
    "backtest_r": {
@@ -35,9 +35,9 @@
   },
   "open_candle-1": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=body_gap, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 28,
-   "trades": 5,
-   "sum_r": 2.955605544226006,
+   "looks": 29,
+   "trades": 6,
+   "sum_r": 1.9421945373560299,
    "backtest_r": {
     "train": 0.2590797080814687,
     "valid": 0.37048187406098043,
@@ -46,9 +46,9 @@
   },
   "open_candle-2": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=ema12, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 28,
-   "trades": 11,
-   "sum_r": 0.3983305230369403,
+   "looks": 29,
+   "trades": 12,
+   "sum_r": -0.6150804838330357,
    "backtest_r": {
     "train": 0.16746641221342765,
     "valid": 0.31236234076565655,
@@ -73,7 +73,7 @@
     "funded_risk": 0.2
    },
    "status": "funded",
-   "balance": 90037.14,
+   "balance": 90009.04,
    "floor": 90000.0,
    "target": null,
    "attempts": 2,
@@ -332,6 +332,15 @@
      "bal": 90037.14,
      "floor": 90000.0,
      "pnl": 0.0,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "bal": 90009.04,
+     "floor": 90000.0,
+     "pnl": -28.11,
      "attempt": 2,
      "phase": "funded",
      "live": true
@@ -1009,6 +1018,36 @@
      "attempt": 2,
      "phase": "funded",
      "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "time": "10:00",
+     "exit": "11:32",
+     "strategy": "open_candle-1",
+     "side": "long",
+     "entry": 26569.8,
+     "size": "0.13 units",
+     "risk": 19,
+     "r": -1.01,
+     "pnl": -19,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "time": "10:00",
+     "exit": "11:32",
+     "strategy": "open_candle-2",
+     "side": "long",
+     "entry": 26569.8,
+     "size": "0.07 units",
+     "risk": 9,
+     "r": -1.01,
+     "pnl": -9,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
     }
    ]
   },
@@ -1027,7 +1066,7 @@
     "funded_risk": 0.2
    },
    "status": "evaluation phase 1",
-   "balance": 49918.68,
+   "balance": 49351.93,
    "floor": 48622.26,
    "target": 53000,
    "attempts": 1,
@@ -1286,6 +1325,15 @@
      "bal": 49918.68,
      "floor": 48622.26,
      "pnl": 0.0,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "bal": 49351.93,
+     "floor": 48622.26,
+     "pnl": -566.74,
      "attempt": 1,
      "phase": "eval 1",
      "live": true
@@ -1553,6 +1601,36 @@
      "attempt": 1,
      "phase": "eval 1",
      "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "time": "10:00",
+     "exit": "11:32",
+     "strategy": "open_candle-1",
+     "side": "long",
+     "entry": 26569.8,
+     "size": "1 MNQ",
+     "risk": 280,
+     "r": -1.01,
+     "pnl": -283,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-14",
+     "time": "10:00",
+     "exit": "11:32",
+     "strategy": "open_candle-2",
+     "side": "long",
+     "entry": 26569.8,
+     "size": "1 MNQ",
+     "risk": 280,
+     "r": -1.01,
+     "pnl": -283,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
     }
    ]
   }
@@ -1753,6 +1831,13 @@
    "looks": 4,
    "trades": 0,
    "r": 0
+  },
+  {
+   "day": "2026-12-14",
+   "live": true,
+   "looks": 4,
+   "trades": 2,
+   "r": -2.03
   }
  ]
 }
