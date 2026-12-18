@@ -1,21 +1,21 @@
 {
  "start": "2026-11-02",
  "live_from": "2026-11-25",
- "last_session": "2026-12-16",
- "sessions": 31,
- "live_sessions": 14,
- "looks": 124,
- "trades": 47,
- "expectancy_r": 0.22033144066591928,
- "sum_r": 10.355577711298206,
- "win_rate": 0.3404255319148936,
- "pf": 1.377167598166272,
+ "last_session": "2026-12-17",
+ "sessions": 32,
+ "live_sessions": 15,
+ "looks": 128,
+ "trades": 51,
+ "expectancy_r": 0.40264634011583583,
+ "sum_r": 20.534963345907627,
+ "win_rate": 0.39215686274509803,
+ "pf": 1.7479179838666343,
  "strategies": {
   "tod-1": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=ema200, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 31,
-   "trades": 13,
-   "sum_r": 5.085852768374663,
+   "looks": 32,
+   "trades": 14,
+   "sum_r": 8.065889221181479,
    "backtest_r": {
     "train": 0.29060999931128495,
     "valid": 0.4526804277763301,
@@ -24,9 +24,9 @@
   },
   "tod-2": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=none, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 31,
-   "trades": 14,
-   "sum_r": 4.0718190479300755,
+   "looks": 32,
+   "trades": 15,
+   "sum_r": 7.051855500736891,
    "backtest_r": {
     "train": 0.2752071938852315,
     "valid": 0.46241689607301034,
@@ -35,9 +35,9 @@
   },
   "open_candle-1": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=body_gap, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 31,
-   "trades": 6,
-   "sum_r": 1.9421945373560299,
+   "looks": 32,
+   "trades": 7,
+   "sum_r": 4.051850901853925,
    "backtest_r": {
     "train": 0.2590797080814687,
     "valid": 0.37048187406098043,
@@ -46,9 +46,9 @@
   },
   "open_candle-2": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=ema12, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 31,
-   "trades": 14,
-   "sum_r": -0.7442886423625634,
+   "looks": 32,
+   "trades": 15,
+   "sum_r": 1.3653677221353313,
    "backtest_r": {
     "train": 0.16746641221342765,
     "valid": 0.31236234076565655,
@@ -73,7 +73,7 @@
     "funded_risk": 0.2
    },
    "status": "funded",
-   "balance": 90006.43,
+   "balance": 90168.43,
    "floor": 90000.0,
    "target": null,
    "attempts": 2,
@@ -82,7 +82,7 @@
    "fees": 1080.0,
    "payouts": 0.0,
    "net": -1080.0,
-   "win_days": 3,
+   "win_days": 4,
    "curve": [
     {
      "day": "2026-11-02",
@@ -359,6 +359,15 @@
      "bal": 90006.43,
      "floor": 90000.0,
      "pnl": -6.6,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "bal": 90168.43,
+     "floor": 90000.0,
+     "pnl": 162.0,
      "attempt": 2,
      "phase": "funded",
      "live": true
@@ -1096,6 +1105,66 @@
      "attempt": 2,
      "phase": "funded",
      "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:00",
+     "exit": "15:55",
+     "strategy": "open_candle-1",
+     "side": "long",
+     "entry": 27002.4,
+     "size": "0.02 units",
+     "risk": 3,
+     "r": 2.11,
+     "pnl": 7,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:00",
+     "exit": "15:55",
+     "strategy": "open_candle-2",
+     "side": "long",
+     "entry": 27002.4,
+     "size": "0.04 units",
+     "risk": 7,
+     "r": 2.11,
+     "pnl": 14,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:30",
+     "exit": "12:05",
+     "strategy": "tod-1",
+     "side": "long",
+     "entry": 27050.7,
+     "size": "0.18 units",
+     "risk": 14,
+     "r": 2.98,
+     "pnl": 40,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:30",
+     "exit": "12:05",
+     "strategy": "tod-2",
+     "side": "long",
+     "entry": 27050.7,
+     "size": "0.45 units",
+     "risk": 34,
+     "r": 2.98,
+     "pnl": 101,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
     }
    ]
   },
@@ -1114,8 +1183,8 @@
     "funded_risk": 0.2
    },
    "status": "evaluation phase 1",
-   "balance": 49351.93,
-   "floor": 48622.26,
+   "balance": 51501.67,
+   "floor": 49501.67,
    "target": 53000,
    "attempts": 1,
    "passed": 0,
@@ -1400,6 +1469,15 @@
      "bal": 49351.93,
      "floor": 48622.26,
      "pnl": 0.0,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "bal": 51501.67,
+     "floor": 49501.67,
+     "pnl": 2149.74,
      "attempt": 1,
      "phase": "eval 1",
      "live": true
@@ -1697,6 +1775,66 @@
      "attempt": 1,
      "phase": "eval 1",
      "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:00",
+     "exit": "15:55",
+     "strategy": "open_candle-1",
+     "side": "long",
+     "entry": 27002.4,
+     "size": "1 MNQ",
+     "risk": 297,
+     "r": 2.11,
+     "pnl": 627,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:00",
+     "exit": "15:55",
+     "strategy": "open_candle-2",
+     "side": "long",
+     "entry": 27002.4,
+     "size": "1 MNQ",
+     "risk": 297,
+     "r": 2.11,
+     "pnl": 627,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:30",
+     "exit": "12:05",
+     "strategy": "tod-1",
+     "side": "long",
+     "entry": 27050.7,
+     "size": "1 MNQ",
+     "risk": 150,
+     "r": 2.98,
+     "pnl": 448,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
+    },
+    {
+     "day": "2026-12-17",
+     "time": "10:30",
+     "exit": "12:05",
+     "strategy": "tod-2",
+     "side": "long",
+     "entry": 27050.7,
+     "size": "1 MNQ",
+     "risk": 150,
+     "r": 2.98,
+     "pnl": 448,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
     }
    ]
   }
@@ -1918,6 +2056,13 @@
    "looks": 4,
    "trades": 1,
    "r": -1.01
+  },
+  {
+   "day": "2026-12-17",
+   "live": true,
+   "looks": 4,
+   "trades": 4,
+   "r": 10.18
   }
  ]
 }
