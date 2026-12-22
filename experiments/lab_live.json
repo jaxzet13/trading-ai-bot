@@ -1,10 +1,10 @@
 {
  "start": "2026-11-02",
  "live_from": "2026-11-25",
- "last_session": "2026-12-18",
- "sessions": 33,
- "live_sessions": 16,
- "looks": 132,
+ "last_session": "2026-12-21",
+ "sessions": 34,
+ "live_sessions": 17,
+ "looks": 136,
  "trades": 51,
  "expectancy_r": 0.40264634011583583,
  "sum_r": 20.534963345907627,
@@ -13,7 +13,7 @@
  "strategies": {
   "tod-1": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=ema200, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 33,
+   "looks": 34,
    "trades": 14,
    "sum_r": 8.065889221181479,
    "backtest_r": {
@@ -24,7 +24,7 @@
   },
   "tod-2": {
    "desc": "NAS100 ny \u00b7 tod (offset_min=60, anchor=prev_close, min_move_adr=0.6, mode=go, trend=none, stop_atr=1.5) \u00b7 stop x1, target 3R, hold to session end",
-   "looks": 33,
+   "looks": 34,
    "trades": 15,
    "sum_r": 7.051855500736891,
    "backtest_r": {
@@ -35,7 +35,7 @@
   },
   "open_candle-1": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=body_gap, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 33,
+   "looks": 34,
    "trades": 7,
    "sum_r": 4.051850901853925,
    "backtest_r": {
@@ -46,7 +46,7 @@
   },
   "open_candle-2": {
    "desc": "NAS100 ny \u00b7 open_candle (candle_min=30, rule=ema12, trend=ema300, min_body_atr=1.0, stop=atr) \u00b7 stop x1, no target, breakeven at 1R, hold to session end",
-   "looks": 33,
+   "looks": 34,
    "trades": 15,
    "sum_r": 1.3653677221353313,
    "backtest_r": {
@@ -374,6 +374,15 @@
     },
     {
      "day": "2026-12-18",
+     "bal": 90168.43,
+     "floor": 90000.0,
+     "pnl": 0.0,
+     "attempt": 2,
+     "phase": "funded",
+     "live": true
+    },
+    {
+     "day": "2026-12-21",
      "bal": 90168.43,
      "floor": 90000.0,
      "pnl": 0.0,
@@ -1499,6 +1508,15 @@
      "attempt": 1,
      "phase": "eval 1",
      "live": true
+    },
+    {
+     "day": "2026-12-21",
+     "bal": 51501.67,
+     "floor": 49501.67,
+     "pnl": 0.0,
+     "attempt": 1,
+     "phase": "eval 1",
+     "live": true
     }
    ],
    "events": [
@@ -2084,6 +2102,13 @@
   },
   {
    "day": "2026-12-18",
+   "live": true,
+   "looks": 4,
+   "trades": 0,
+   "r": 0
+  },
+  {
+   "day": "2026-12-21",
    "live": true,
    "looks": 4,
    "trades": 0,
