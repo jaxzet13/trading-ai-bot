@@ -407,13 +407,13 @@
  },
  "test_days": [
   "2026-10-30",
-  "2026-12-08",
-  40
+  "2026-12-23",
+  55
  ],
  "oos_days": [
   "2026-11-13",
-  "2026-12-08",
-  26
+  "2026-12-23",
+  41
  ],
  "configs_evaluated": 1453464,
  "configs_per_coin": 161496,
@@ -421,44 +421,44 @@
  "pairs_per_coin": 44544,
  "luck_benchmark_sqrt_2lnS": 5.33,
  "edge_model_live_coins": {
-  "bets": 1696,
-  "per_day": 42.4,
-  "cents_per_bet": 3.18,
-  "pnl": 53.86,
-  "usd_per_day": 1.346,
-  "t": 2.41,
-  "days_up": 28,
-  "days": 40,
-  "win_rate": 0.472,
-  "avg_price": 0.425,
+  "bets": 2061,
+  "per_day": 37.5,
+  "cents_per_bet": 2.08,
+  "pnl": 42.86,
+  "usd_per_day": 0.779,
+  "t": 1.69,
+  "days_up": 33,
+  "days": 55,
+  "win_rate": 0.46,
+  "avg_price": 0.424,
   "worst_day": -7.75,
-  "max_drawdown": 11.42
+  "max_drawdown": 19.27
  },
- "configs_with_any_bet": 1357212,
+ "configs_with_any_bet": 1370054,
  "walk_forward": {
   "top1": {
-   "days": 26,
-   "bets": 65,
-   "bets_per_day": 2.5,
-   "cents_per_bet": 5.64,
-   "usd_per_day": 0.141,
-   "pnl": 3.66,
-   "t": 1.91,
-   "days_up": 21,
-   "first_half_usd_day": 0.322,
-   "second_half_usd_day": -0.04,
-   "first_half_t": 3.6,
-   "second_half_t": -0.42,
-   "last10_usd": -0.02,
-   "last10_bets": 11,
-   "max_drawdown": 0.84,
+   "days": 41,
+   "bets": 83,
+   "bets_per_day": 2.02,
+   "cents_per_bet": 4.63,
+   "usd_per_day": 0.094,
+   "pnl": 3.84,
+   "t": 1.74,
+   "days_up": 33,
+   "first_half_usd_day": 0.212,
+   "second_half_usd_day": -0.019,
+   "first_half_t": 2.65,
+   "second_half_t": -0.29,
+   "last10_usd": -0.16,
+   "last10_bets": 12,
+   "max_drawdown": 1.02,
    "with_1c_extra_cost": {
-    "cents_per_bet": 4.64,
-    "usd_per_day": 0.116,
-    "t": 1.62,
-    "first_half_usd_day": 0.284,
-    "second_half_usd_day": -0.052,
-    "last10_usd": -0.13
+    "cents_per_bet": 3.63,
+    "usd_per_day": 0.073,
+    "t": 1.4,
+    "first_half_usd_day": 0.183,
+    "second_half_usd_day": -0.03,
+    "last10_usd": -0.28
    },
    "most_chosen": [
     [
@@ -468,47 +468,63 @@
     [
      "ETH NO min 8-14 ask 85-95c if hour=22",
      9
+    ],
+    [
+     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
+     9
+    ],
+    [
+     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
+     5
     ],
     [
      "BTC NO min 8-14 ask 85-95c if hour=22",
      4
     ],
     [
-     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
-     2
-    ],
-    [
-     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
-     1
+     "XRP YES min 8-14 ask 85-95c if hour=23",
+     4
     ]
    ],
-   "distinct_configs_chosen": 5
+   "distinct_configs_chosen": 6
   },
   "top3": {
-   "days": 26,
-   "bets": 162,
-   "bets_per_day": 6.23,
-   "cents_per_bet": 1.85,
-   "usd_per_day": 0.115,
-   "pnl": 3.0,
-   "t": 0.88,
-   "days_up": 17,
-   "first_half_usd_day": 0.29,
-   "second_half_usd_day": -0.06,
-   "first_half_t": 1.26,
-   "second_half_t": -0.5,
-   "last10_usd": 0.29,
-   "last10_bets": 32,
-   "max_drawdown": 1.61,
+   "days": 41,
+   "bets": 194,
+   "bets_per_day": 4.73,
+   "cents_per_bet": 1.27,
+   "usd_per_day": 0.06,
+   "pnl": 2.46,
+   "t": 0.66,
+   "days_up": 27,
+   "first_half_usd_day": 0.15,
+   "second_half_usd_day": -0.026,
+   "first_half_t": 0.91,
+   "second_half_t": -0.32,
+   "last10_usd": -0.33,
+   "last10_bets": 22,
+   "max_drawdown": 1.89,
    "with_1c_extra_cost": {
-    "cents_per_bet": 0.85,
-    "usd_per_day": 0.053,
-    "t": 0.41,
-    "first_half_usd_day": 0.199,
-    "second_half_usd_day": -0.093,
-    "last10_usd": -0.03
+    "cents_per_bet": 0.27,
+    "usd_per_day": 0.013,
+    "t": 0.14,
+    "first_half_usd_day": 0.077,
+    "second_half_usd_day": -0.049,
+    "last10_usd": -0.55
    },
    "most_chosen": [
+    [
+     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
+     18
+    ],
+    [
+     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
+     17
+    ],
+    [
+     "XRP YES min 8-14 ask 85-95c if hour=23",
+     12
+    ],
     [
      "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
      10
@@ -526,241 +542,241 @@
      7
     ],
     [
-     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
-     7
-    ],
-    [
      "SOL YES min 7-9 ask 85-95c if prevz[-2,-1)",
      6
+    ]
+   ],
+   "distinct_configs_chosen": 25
+  },
+  "top5": {
+   "days": 41,
+   "bets": 285,
+   "bets_per_day": 6.95,
+   "cents_per_bet": 2.42,
+   "usd_per_day": 0.168,
+   "pnl": 6.91,
+   "t": 1.77,
+   "days_up": 29,
+   "first_half_usd_day": 0.284,
+   "second_half_usd_day": 0.058,
+   "first_half_t": 1.7,
+   "second_half_t": 0.62,
+   "last10_usd": 0.14,
+   "last10_bets": 39,
+   "max_drawdown": 1.61,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 1.42,
+    "usd_per_day": 0.099,
+    "t": 1.06,
+    "first_half_usd_day": 0.182,
+    "second_half_usd_day": 0.02,
+    "last10_usd": -0.25
+   },
+   "most_chosen": [
+    [
+     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
+     22
     ],
     [
      "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
-     6
+     22
     ],
     [
-     "BTC NO min 1-14 ask 85-95c if hour=22",
-     3
-    ]
-   ],
-   "distinct_configs_chosen": 22
-  },
-  "top5": {
-   "days": 26,
-   "bets": 227,
-   "bets_per_day": 8.73,
-   "cents_per_bet": 2.74,
-   "usd_per_day": 0.24,
-   "pnl": 6.23,
-   "t": 1.79,
-   "days_up": 18,
-   "first_half_usd_day": 0.418,
-   "second_half_usd_day": 0.061,
-   "first_half_t": 1.8,
-   "second_half_t": 0.49,
-   "last10_usd": 1.44,
-   "last10_bets": 49,
-   "max_drawdown": 1.61,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 1.74,
-    "usd_per_day": 0.152,
-    "t": 1.16,
-    "first_half_usd_day": 0.294,
-    "second_half_usd_day": 0.011,
-    "last10_usd": 0.95
-   },
-   "most_chosen": [
+     "XRP YES min 8-14 ask 85-95c if hour=23",
+     18
+    ],
+    [
+     "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
+     15
+    ],
     [
      "ETH NO min 8-14 ask 85-95c if hour=22",
      13
     ],
     [
-     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
-     11
-    ],
-    [
-     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
-     11
-    ],
-    [
      "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
      10
     ],
     [
-     "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
+     "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
      10
     ],
     [
-     "SOL YES min 7-9 ask 85-95c if prevz[-2,-1)",
-     9
-    ],
-    [
-     "ETH NO min 10-14 ask 85-95c if hour=22",
-     9
-    ],
-    [
-     "BTC NO min 8-14 ask 85-95c if hour=22",
-     7
+     "XRP YES min 6-10 ask 85-95c if hour=23",
+     10
     ]
    ],
-   "distinct_configs_chosen": 28
+   "distinct_configs_chosen": 35
   },
   "top10": {
-   "days": 26,
-   "bets": 358,
-   "bets_per_day": 13.77,
-   "cents_per_bet": 0.62,
-   "usd_per_day": 0.086,
-   "pnl": 2.23,
-   "t": 0.53,
-   "days_up": 16,
-   "first_half_usd_day": 0.208,
-   "second_half_usd_day": -0.037,
-   "first_half_t": 0.82,
-   "second_half_t": -0.18,
-   "last10_usd": 0.85,
-   "last10_bets": 89,
+   "days": 41,
+   "bets": 467,
+   "bets_per_day": 11.39,
+   "cents_per_bet": 0.87,
+   "usd_per_day": 0.099,
+   "pnl": 4.07,
+   "t": 0.9,
+   "days_up": 25,
+   "first_half_usd_day": 0.077,
+   "second_half_usd_day": 0.12,
+   "first_half_t": 0.41,
+   "second_half_t": 0.99,
+   "last10_usd": 0.81,
+   "last10_bets": 73,
    "max_drawdown": 2.83,
    "with_1c_extra_cost": {
-    "cents_per_bet": -0.38,
-    "usd_per_day": -0.052,
-    "t": -0.33,
-    "first_half_usd_day": 0.027,
-    "second_half_usd_day": -0.131,
-    "last10_usd": -0.04
+    "cents_per_bet": -0.13,
+    "usd_per_day": -0.015,
+    "t": -0.14,
+    "first_half_usd_day": -0.078,
+    "second_half_usd_day": 0.046,
+    "last10_usd": 0.08
    },
    "most_chosen": [
     [
+     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
+     24
+    ],
+    [
      "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
-     17
+     23
     ],
     [
      "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
+     23
+    ],
+    [
+     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
+     23
+    ],
+    [
+     "XRP YES min 8-14 ask 85-95c if hour=23",
+     23
+    ],
+    [
+     "XRP YES min 6-10 ask 85-95c if hour=23",
+     19
+    ],
+    [
+     "ZEC NO min 4-6 ask 85-95c if own1>=1",
      17
     ],
     [
      "ETH NO min 8-14 ask 85-95c if hour=22",
      14
-    ],
-    [
-     "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
-     13
-    ],
-    [
-     "ETH NO min 10-14 ask 85-95c if hour=22",
-     13
-    ],
-    [
-     "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
-     13
-    ],
-    [
-     "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
-     12
-    ],
-    [
-     "SOL YES min 7-9 ask 85-95c if prevz[-2,-1)",
-     11
     ]
    ],
-   "distinct_configs_chosen": 67
+   "distinct_configs_chosen": 78
   },
   "t>=3": {
-   "days": 26,
-   "bets": 16800,
-   "bets_per_day": 646.15,
-   "cents_per_bet": -1.39,
-   "usd_per_day": -9.007,
-   "pnl": -234.19,
-   "t": -3.99,
-   "days_up": 7,
-   "first_half_usd_day": -9.803,
-   "second_half_usd_day": -8.211,
-   "first_half_t": -3.11,
-   "second_half_t": -2.46,
-   "last10_usd": -86.7,
-   "last10_bets": 5824,
-   "max_drawdown": 234.45,
+   "days": 41,
+   "bets": 24820,
+   "bets_per_day": 605.37,
+   "cents_per_bet": -0.89,
+   "usd_per_day": -5.36,
+   "pnl": -219.75,
+   "t": -2.53,
+   "days_up": 14,
+   "first_half_usd_day": -9.107,
+   "second_half_usd_day": -1.791,
+   "first_half_t": -3.68,
+   "second_half_t": -0.55,
+   "last10_usd": 7.09,
+   "last10_bets": 5407,
+   "max_drawdown": 240.11,
    "with_1c_extra_cost": {
-    "cents_per_bet": -2.39,
-    "usd_per_day": -15.469,
-    "t": -6.79,
-    "first_half_usd_day": -16.753,
-    "second_half_usd_day": -14.185,
-    "last10_usd": -144.94
+    "cents_per_bet": -1.89,
+    "usd_per_day": -11.413,
+    "t": -5.28,
+    "first_half_usd_day": -15.84,
+    "second_half_usd_day": -7.197,
+    "last10_usd": -46.98
    },
    "most_chosen": [
     [
      "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
-     26
+     41
     ],
     [
      "ZEC NO min 1-14 ask 70-95c if lag1[2,inf)",
-     26
+     41
     ],
     [
      "ZEC NO min 1-14 ask 70-95c if lag1>=2",
-     26
+     41
     ],
     [
      "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
-     26
+     41
     ],
     [
      "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
-     26
+     41
     ],
     [
-     "XRP YES min 8-14 ask 70-95c if own3[2,inf)",
-     26
+     "SOL NO min 7-9 ask 85-95c if own1>=1",
+     41
     ],
     [
-     "XRP YES min 8-14 ask 70-95c if own3>=2",
-     26
+     "SOL YES min 8-14 ask 50-69c if edge>=0.01",
+     41
     ],
     [
-     "XRP YES min 7-9 ask 85-95c if edge>=0.00",
-     26
+     "ZEC NO min 1-7 ask 70-95c if lag1>=2",
+     41
     ]
    ],
-   "distinct_configs_chosen": 6465,
+   "distinct_configs_chosen": 7809,
    "configs_chosen_per_day_min_mean_max": [
-    1223,
+    1207,
     1409.4,
     1637
    ]
   },
   "fam:base:top5": {
-   "days": 26,
-   "bets": 1725,
-   "bets_per_day": 66.35,
-   "cents_per_bet": -0.14,
-   "usd_per_day": -0.091,
-   "pnl": -2.36,
-   "t": -0.13,
-   "days_up": 11,
-   "first_half_usd_day": -0.769,
-   "second_half_usd_day": 0.587,
-   "first_half_t": -0.8,
-   "second_half_t": 0.58,
-   "last10_usd": 9.64,
-   "last10_bets": 628,
-   "max_drawdown": 12.71,
+   "days": 41,
+   "bets": 2274,
+   "bets_per_day": 55.46,
+   "cents_per_bet": 0.09,
+   "usd_per_day": 0.049,
+   "pnl": 1.99,
+   "t": 0.09,
+   "days_up": 19,
+   "first_half_usd_day": -0.433,
+   "second_half_usd_day": 0.507,
+   "first_half_t": -0.55,
+   "second_half_t": 0.74,
+   "last10_usd": -7.72,
+   "last10_bets": 375,
+   "max_drawdown": 13.84,
    "with_1c_extra_cost": {
-    "cents_per_bet": -1.14,
-    "usd_per_day": -0.754,
-    "t": -1.09,
-    "first_half_usd_day": -1.466,
-    "second_half_usd_day": -0.042,
-    "last10_usd": 3.36
+    "cents_per_bet": -0.91,
+    "usd_per_day": -0.506,
+    "t": -0.98,
+    "first_half_usd_day": -1.13,
+    "second_half_usd_day": 0.088,
+    "last10_usd": -11.47
    },
    "most_chosen": [
     [
+     "DOGE NO min 1-3 ask 15-29c if always",
+     29
+    ],
+    [
      "DOGE NO min 4-6 ask 5-29c if always",
+     22
+    ],
+    [
+     "DOGE NO min 4-6 ask 15-29c if always",
+     18
+    ],
+    [
+     "DOGE NO min 1-3 ask 5-29c if always",
      17
     ],
     [
-     "DOGE NO min 1-3 ask 15-29c if always",
-     14
+     "DOGE NO min 2-5 ask 5-29c if always",
+     15
     ],
     [
      "XRP NO min 1-3 ask 85-95c if always",
@@ -771,109 +787,113 @@
      12
     ],
     [
-     "DOGE NO min 4-6 ask 15-29c if always",
-     11
-    ],
-    [
      "HYPE NO min 2-5 ask 15-29c if always",
      11
-    ],
-    [
-     "HYPE NO min 2-5 ask 5-29c if always",
-     7
-    ],
-    [
-     "BNB YES min 13-14 ask 85-95c if always",
-     5
     ]
    ],
-   "distinct_configs_chosen": 26
+   "distinct_configs_chosen": 31
   },
   "fam:momentum:top5": {
-   "days": 26,
-   "bets": 139,
-   "bets_per_day": 5.35,
-   "cents_per_bet": 2.94,
-   "usd_per_day": 0.157,
-   "pnl": 4.09,
-   "t": 1.63,
-   "days_up": 19,
-   "first_half_usd_day": 0.164,
-   "second_half_usd_day": 0.151,
-   "first_half_t": 1.05,
-   "second_half_t": 1.25,
-   "last10_usd": 1.71,
-   "last10_bets": 43,
+   "days": 41,
+   "bets": 180,
+   "bets_per_day": 4.39,
+   "cents_per_bet": 3.43,
+   "usd_per_day": 0.151,
+   "pnl": 6.17,
+   "t": 2.21,
+   "days_up": 31,
+   "first_half_usd_day": 0.101,
+   "second_half_usd_day": 0.198,
+   "first_half_t": 0.82,
+   "second_half_t": 3.07,
+   "last10_usd": 1.25,
+   "last10_bets": 29,
    "max_drawdown": 1.08,
    "with_1c_extra_cost": {
-    "cents_per_bet": 1.94,
-    "usd_per_day": 0.104,
-    "t": 1.09,
-    "first_half_usd_day": 0.102,
-    "second_half_usd_day": 0.106,
-    "last10_usd": 1.28
+    "cents_per_bet": 2.43,
+    "usd_per_day": 0.107,
+    "t": 1.59,
+    "first_half_usd_day": 0.043,
+    "second_half_usd_day": 0.167,
+    "last10_usd": 0.96
    },
    "most_chosen": [
+    [
+     "XRP NO min 6-10 ask 85-95c if zown<-2",
+     23
+    ],
+    [
+     "XRP NO min 6-10 ask 85-95c if zown[-inf,-2)",
+     23
+    ],
+    [
+     "ZEC NO min 4-6 ask 85-95c if own1>=1",
+     20
+    ],
+    [
+     "NEAR NO min 4-6 ask 85-95c if dmid3[-0.05,-0.02)",
+     14
+    ],
     [
      "SOL YES min 7-9 ask 85-95c if prevz[-2,-1)",
      12
     ],
     [
-     "XRP NO min 6-10 ask 85-95c if zown<-2",
-     8
+     "XRP NO min 6-10 ask 70-95c if zown[-inf,-2)",
+     9
     ],
     [
-     "XRP NO min 6-10 ask 85-95c if zown[-inf,-2)",
-     8
+     "XRP NO min 6-10 ask 70-95c if zown<-2",
+     9
     ],
     [
      "SOL YES min 10-14 ask 85-95c if prevz[-2,-1)",
      6
-    ],
-    [
-     "SOL YES min 1-14 ask 85-95c if prevz[-2,-1)",
-     5
-    ],
-    [
-     "NEAR NO min 4-6 ask 85-95c if dmid3[-0.05,-0.02)",
-     5
-    ],
-    [
-     "ZEC NO min 4-6 ask 85-95c if own1>=1",
-     5
-    ],
-    [
-     "DOGE YES min 13-14 ask 85-95c if own3<-0.5",
-     4
     ]
    ],
    "distinct_configs_chosen": 37
   },
   "fam:leadlag:top5": {
-   "days": 26,
-   "bets": 196,
-   "bets_per_day": 7.54,
-   "cents_per_bet": 0.08,
-   "usd_per_day": 0.006,
-   "pnl": 0.16,
-   "t": 0.05,
-   "days_up": 16,
-   "first_half_usd_day": 0.091,
-   "second_half_usd_day": -0.079,
-   "first_half_t": 0.42,
-   "second_half_t": -0.61,
-   "last10_usd": -0.01,
-   "last10_bets": 57,
-   "max_drawdown": 2.97,
+   "days": 41,
+   "bets": 250,
+   "bets_per_day": 6.1,
+   "cents_per_bet": -0.68,
+   "usd_per_day": -0.042,
+   "pnl": -1.7,
+   "t": -0.39,
+   "days_up": 25,
+   "first_half_usd_day": 0.021,
+   "second_half_usd_day": -0.101,
+   "first_half_t": 0.14,
+   "second_half_t": -0.68,
+   "last10_usd": -3.45,
+   "last10_bets": 36,
+   "max_drawdown": 4.7,
    "with_1c_extra_cost": {
-    "cents_per_bet": -0.92,
-    "usd_per_day": -0.069,
-    "t": -0.56,
-    "first_half_usd_day": -0.007,
-    "second_half_usd_day": -0.131,
-    "last10_usd": -0.58
+    "cents_per_bet": -1.68,
+    "usd_per_day": -0.103,
+    "t": -0.99,
+    "first_half_usd_day": -0.061,
+    "second_half_usd_day": -0.142,
+    "last10_usd": -3.81
    },
    "most_chosen": [
+    [
+     "SOL YES min 7-9 ask 85-95c if btc3<-1",
+     18
+    ],
+    [
+     "SOL YES min 7-9 ask 85-95c if btc3[-2,-1)",
+     17
+    ],
+    [
+     "ZEC NO min 2-5 ask 85-95c if lag1>=2",
+     12
+    ],
+    [
+     "ZEC NO min 2-5 ask 85-95c if lag1[2,inf)",
+     12
+    ],
     [
      "XRP YES min 8-14 ask 85-95c if btc3>=2",
      10
@@ -883,55 +903,39 @@
      9
     ],
     [
-     "ZEC YES min 2-5 ask 85-95c if eth1>=2",
-     8
-    ],
-    [
-     "ZEC YES min 2-5 ask 85-95c if eth1[2,inf)",
-     8
-    ],
-    [
-     "ZEC YES min 4-6 ask 85-95c if eth1[2,inf)",
-     8
-    ],
-    [
      "XRP YES min 8-14 ask 85-95c if btc3[2,inf)",
-     8
+     9
     ],
     [
-     "SOL YES min 7-9 ask 85-95c if btc3<-1",
-     8
-    ],
-    [
-     "XRP YES min 6-10 ask 85-95c if eth3>=2",
-     7
+     "BTC YES min 13-14 ask 85-95c if klag1[-0.05,-0.02)",
+     9
     ]
    ],
-   "distinct_configs_chosen": 30
+   "distinct_configs_chosen": 42
   },
   "fam:distance:top5": {
-   "days": 26,
-   "bets": 72,
-   "bets_per_day": 2.77,
-   "cents_per_bet": 1.0,
-   "usd_per_day": 0.028,
-   "pnl": 0.72,
-   "t": 0.27,
-   "days_up": 14,
-   "first_half_usd_day": 0.085,
-   "second_half_usd_day": -0.03,
-   "first_half_t": 0.44,
-   "second_half_t": -0.41,
-   "last10_usd": -0.67,
-   "last10_bets": 5,
+   "days": 41,
+   "bets": 111,
+   "bets_per_day": 2.71,
+   "cents_per_bet": 1.82,
+   "usd_per_day": 0.049,
+   "pnl": 2.02,
+   "t": 0.72,
+   "days_up": 22,
+   "first_half_usd_day": 0.073,
+   "second_half_usd_day": 0.027,
+   "first_half_t": 0.59,
+   "second_half_t": 0.4,
+   "last10_usd": 0.65,
+   "last10_bets": 28,
    "max_drawdown": 2.35,
    "with_1c_extra_cost": {
-    "cents_per_bet": 0.0,
-    "usd_per_day": 0.0,
-    "t": 0.0,
-    "first_half_usd_day": 0.037,
-    "second_half_usd_day": -0.037,
-    "last10_usd": -0.72
+    "cents_per_bet": 0.82,
+    "usd_per_day": 0.022,
+    "t": 0.33,
+    "first_half_usd_day": 0.039,
+    "second_half_usd_day": 0.006,
+    "last10_usd": 0.37
    },
    "most_chosen": [
     [
@@ -959,104 +963,112 @@
      13
     ],
     [
-     "BNB YES min 13-14 ask 85-95c if fvlag1>=0.02",
-     8
+     "XRP NO min 1-7 ask 85-95c if dist<-2",
+     10
     ],
     [
-     "BNB YES min 13-14 ask 85-95c if fvlag1>=-0.05",
-     7
+     "XRP NO min 1-7 ask 70-95c if dist<-2",
+     9
     ]
    ],
-   "distinct_configs_chosen": 19
+   "distinct_configs_chosen": 32
   },
   "fam:micro:top5": {
-   "days": 26,
-   "bets": 312,
-   "bets_per_day": 12.0,
-   "cents_per_bet": -3.7,
-   "usd_per_day": -0.444,
-   "pnl": -11.55,
-   "t": -1.67,
-   "days_up": 9,
-   "first_half_usd_day": -0.898,
-   "second_half_usd_day": 0.01,
-   "first_half_t": -3.81,
-   "second_half_t": 0.02,
-   "last10_usd": 0.57,
-   "last10_bets": 81,
-   "max_drawdown": 12.12,
+   "days": 41,
+   "bets": 455,
+   "bets_per_day": 11.1,
+   "cents_per_bet": -3.61,
+   "usd_per_day": -0.401,
+   "pnl": -16.44,
+   "t": -2.01,
+   "days_up": 14,
+   "first_half_usd_day": -0.456,
+   "second_half_usd_day": -0.349,
+   "first_half_t": -1.39,
+   "second_half_t": -1.46,
+   "last10_usd": -4.06,
+   "last10_bets": 69,
+   "max_drawdown": 16.88,
    "with_1c_extra_cost": {
-    "cents_per_bet": -4.7,
-    "usd_per_day": -0.564,
-    "t": -2.09,
-    "first_half_usd_day": -0.981,
-    "second_half_usd_day": -0.147,
-    "last10_usd": -0.24
+    "cents_per_bet": -4.61,
+    "usd_per_day": -0.512,
+    "t": -2.5,
+    "first_half_usd_day": -0.593,
+    "second_half_usd_day": -0.435,
+    "last10_usd": -4.75
    },
    "most_chosen": [
     [
      "BNB YES min 13-14 ask 85-95c if spread[0.025,0.035)",
-     18
-    ],
-    [
-     "ETH NO min 6-10 ask 85-95c if stale>=0.5",
-     15
+     33
     ],
     [
      "BNB YES min 13-14 ask 70-95c if spread[0.025,0.035)",
-     13
+     28
+    ],
+    [
+     "ETH NO min 6-10 ask 85-95c if stale>=0.5",
+     16
+    ],
+    [
+     "ETH YES min 7-9 ask 85-95c if stale>=0.5",
+     14
+    ],
+    [
+     "ETH YES min 7-9 ask 85-95c if stale[0.5,1.5)",
+     14
     ],
     [
      "ETH NO min 6-10 ask 85-95c if stale[0.5,1.5)",
      11
     ],
     [
-     "ETH YES min 7-9 ask 85-95c if stale>=0.5",
-     10
-    ],
-    [
-     "ETH YES min 7-9 ask 85-95c if stale[0.5,1.5)",
-     10
-    ],
-    [
      "ZEC YES min 10-14 ask 15-29c if spread[0.015,0.025)",
      8
     ],
     [
-     "NEAR NO min 1-3 ask 85-95c if spread[0.015,0.025)",
-     6
+     "XRP NO min 1-3 ask 70-95c if stale[0.5,1.5)",
+     8
     ]
    ],
-   "distinct_configs_chosen": 24
+   "distinct_configs_chosen": 34
   },
   "fam:volreg:top5": {
-   "days": 26,
-   "bets": 163,
-   "bets_per_day": 6.27,
-   "cents_per_bet": -3.08,
-   "usd_per_day": -0.193,
-   "pnl": -5.02,
-   "t": -1.29,
-   "days_up": 11,
-   "first_half_usd_day": -0.274,
-   "second_half_usd_day": -0.112,
-   "first_half_t": -1.04,
-   "second_half_t": -0.73,
-   "last10_usd": -1.24,
-   "last10_bets": 28,
-   "max_drawdown": 5.76,
+   "days": 41,
+   "bets": 212,
+   "bets_per_day": 5.17,
+   "cents_per_bet": -3.18,
+   "usd_per_day": -0.165,
+   "pnl": -6.75,
+   "t": -1.37,
+   "days_up": 17,
+   "first_half_usd_day": -0.213,
+   "second_half_usd_day": -0.119,
+   "first_half_t": -1.15,
+   "second_half_t": -0.74,
+   "last10_usd": 1.06,
+   "last10_bets": 39,
+   "max_drawdown": 8.55,
    "with_1c_extra_cost": {
-    "cents_per_bet": -4.08,
-    "usd_per_day": -0.256,
-    "t": -1.69,
-    "first_half_usd_day": -0.363,
+    "cents_per_bet": -4.18,
+    "usd_per_day": -0.216,
+    "t": -1.78,
+    "first_half_usd_day": -0.288,
     "second_half_usd_day": -0.148,
-    "last10_usd": -1.52
+    "last10_usd": 0.67
    },
    "most_chosen": [
     [
      "BTC YES min 13-14 ask 85-95c if volreg[0.6,0.8)",
      18
+    ],
+    [
+     "XRP NO min 8-14 ask 85-95c if volreg>=1.6",
+     15
+    ],
+    [
+     "XRP NO min 8-14 ask 85-95c if volreg[1.6,inf)",
+     15
     ],
     [
      "BTC YES min 13-14 ask 85-95c if volreg<0.8",
@@ -1077,46 +1089,50 @@
     [
      "BTC NO min 4-13 ask 85-95c if volreg>=1.6",
      8
-    ],
-    [
-     "BNB YES min 13-14 ask 85-95c if volreg<0.8",
-     6
-    ],
-    [
-     "BNB YES min 13-14 ask 85-95c if volreg[0.6,0.8)",
-     6
     ]
    ],
-   "distinct_configs_chosen": 32
+   "distinct_configs_chosen": 49
   },
   "fam:time:top5": {
-   "days": 26,
-   "bets": 145,
-   "bets_per_day": 5.58,
-   "cents_per_bet": -0.21,
-   "usd_per_day": -0.011,
-   "pnl": -0.3,
-   "t": -0.07,
-   "days_up": 16,
-   "first_half_usd_day": 0.013,
-   "second_half_usd_day": -0.036,
-   "first_half_t": 0.04,
-   "second_half_t": -0.3,
-   "last10_usd": 0.44,
-   "last10_bets": 37,
+   "days": 41,
+   "bets": 199,
+   "bets_per_day": 4.85,
+   "cents_per_bet": 0.52,
+   "usd_per_day": 0.025,
+   "pnl": 1.04,
+   "t": 0.24,
+   "days_up": 27,
+   "first_half_usd_day": -0.028,
+   "second_half_usd_day": 0.076,
+   "first_half_t": -0.14,
+   "second_half_t": 0.8,
+   "last10_usd": 1.77,
+   "last10_bets": 38,
    "max_drawdown": 4.24,
    "with_1c_extra_cost": {
-    "cents_per_bet": -1.21,
-    "usd_per_day": -0.067,
-    "t": -0.44,
-    "first_half_usd_day": -0.061,
-    "second_half_usd_day": -0.074,
-    "last10_usd": 0.07
+    "cents_per_bet": -0.48,
+    "usd_per_day": -0.023,
+    "t": -0.22,
+    "first_half_usd_day": -0.088,
+    "second_half_usd_day": 0.039,
+    "last10_usd": 1.39
    },
    "most_chosen": [
     [
+     "XRP YES min 8-14 ask 85-95c if hour=23",
+     24
+    ],
+    [
+     "XRP YES min 6-10 ask 85-95c if hour=23",
+     19
+    ],
+    [
      "ETH NO min 8-14 ask 85-95c if hour=22",
      15
+    ],
+    [
+     "SOL NO min 10-14 ask 85-95c if hour=1",
+     14
     ],
     [
      "ETH NO min 10-14 ask 85-95c if hour=22",
@@ -1127,56 +1143,52 @@
      9
     ],
     [
-     "XRP YES min 8-14 ask 85-95c if hour=23",
-     9
-    ],
-    [
      "NEAR NO min 6-10 ask 85-95c if hour=14",
-     8
+     9
     ],
     [
      "BNB YES min 1-14 ask 85-95c if hour=19",
      7
-    ],
-    [
-     "BTC NO min 10-14 ask 85-95c if hour=22",
-     6
-    ],
-    [
-     "ZEC YES min 8-14 ask 85-95c if hour=23",
-     6
     ]
    ],
-   "distinct_configs_chosen": 34
+   "distinct_configs_chosen": 40
   },
   "fam:edge:top5": {
-   "days": 26,
-   "bets": 181,
-   "bets_per_day": 6.96,
-   "cents_per_bet": 3.52,
-   "usd_per_day": 0.245,
-   "pnl": 6.38,
-   "t": 1.11,
-   "days_up": 15,
-   "first_half_usd_day": 0.356,
-   "second_half_usd_day": 0.135,
-   "first_half_t": 1.21,
-   "second_half_t": 0.4,
-   "last10_usd": -2.66,
-   "last10_bets": 63,
-   "max_drawdown": 3.08,
+   "days": 41,
+   "bets": 424,
+   "bets_per_day": 10.34,
+   "cents_per_bet": 2.48,
+   "usd_per_day": 0.257,
+   "pnl": 10.53,
+   "t": 1.23,
+   "days_up": 23,
+   "first_half_usd_day": 0.38,
+   "second_half_usd_day": 0.139,
+   "first_half_t": 1.43,
+   "second_half_t": 0.43,
+   "last10_usd": 7.23,
+   "last10_bets": 193,
+   "max_drawdown": 6.02,
    "with_1c_extra_cost": {
-    "cents_per_bet": 2.52,
-    "usd_per_day": 0.176,
-    "t": 0.8,
-    "first_half_usd_day": 0.285,
-    "second_half_usd_day": 0.067,
-    "last10_usd": -3.29
+    "cents_per_bet": 1.48,
+    "usd_per_day": 0.154,
+    "t": 0.73,
+    "first_half_usd_day": 0.304,
+    "second_half_usd_day": 0.01,
+    "last10_usd": 5.3
    },
    "most_chosen": [
     [
+     "XRP YES min 1-7 ask 85-95c if edge>=0.01",
+     22
+    ],
+    [
+     "XRP YES min 4-6 ask 85-95c if edge>=0.01",
+     19
+    ],
+    [
      "XRP YES min 6-10 ask 85-95c if edge>=0.01",
-     14
+     15
     ],
     [
      "XRP YES min 7-9 ask 85-95c if edge>=0.00",
@@ -1191,83 +1203,75 @@
      12
     ],
     [
+     "BNB NO min 10-14 ask 50-69c if edge>=0.01",
+     12
+    ],
+    [
      "XRP YES min 8-14 ask 85-95c if edge>=0.01",
      11
-    ],
-    [
-     "SOL NO min 10-12 ask 70-95c if edge>=0.01",
-     7
-    ],
-    [
-     "NEAR YES min 10-14 ask 85-95c if edge>=0.00",
-     7
-    ],
-    [
-     "NEAR YES min 10-12 ask 85-95c if edge>=0.00",
-     7
     ]
    ],
-   "distinct_configs_chosen": 23
+   "distinct_configs_chosen": 32
   },
   "fam:pair:top5": {
-   "days": 26,
-   "bets": 183,
-   "bets_per_day": 7.04,
-   "cents_per_bet": 2.62,
-   "usd_per_day": 0.184,
-   "pnl": 4.79,
-   "t": 1.47,
-   "days_up": 19,
-   "first_half_usd_day": 0.248,
-   "second_half_usd_day": 0.12,
-   "first_half_t": 1.14,
-   "second_half_t": 0.91,
-   "last10_usd": 1.17,
-   "last10_bets": 51,
+   "days": 41,
+   "bets": 245,
+   "bets_per_day": 5.98,
+   "cents_per_bet": 1.85,
+   "usd_per_day": 0.111,
+   "pnl": 4.54,
+   "t": 1.12,
+   "days_up": 30,
+   "first_half_usd_day": 0.207,
+   "second_half_usd_day": 0.019,
+   "first_half_t": 1.33,
+   "second_half_t": 0.15,
+   "last10_usd": -0.69,
+   "last10_bets": 33,
    "max_drawdown": 1.78,
    "with_1c_extra_cost": {
-    "cents_per_bet": 1.62,
-    "usd_per_day": 0.114,
-    "t": 0.91,
-    "first_half_usd_day": 0.162,
-    "second_half_usd_day": 0.066,
-    "last10_usd": 0.66
+    "cents_per_bet": 0.85,
+    "usd_per_day": 0.051,
+    "t": 0.52,
+    "first_half_usd_day": 0.128,
+    "second_half_usd_day": -0.022,
+    "last10_usd": -1.02
    },
    "most_chosen": [
     [
-     "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
-     19
-    ],
-    [
-     "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
-     19
-    ],
-    [
      "NEAR YES min 8-14 ask 5-95c if dist>=1 & gapq<-0.08",
-     16
+     27
     ],
     [
      "NEAR YES min 8-14 ask 70-95c if dist>=1 & gapq<-0.08",
-     16
+     27
+    ],
+    [
+     "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
+     25
+    ],
+    [
+     "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
+     25
     ],
     [
      "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
      13
     ],
     [
+     "SOL YES min 8-14 ask 5-95c if zown>=1 & hour20-23",
+     11
+    ],
+    [
+     "SOL YES min 8-14 ask 70-95c if zown>=1 & hour20-23",
+     8
+    ],
+    [
      "XRP NO min 8-14 ask 5-95c if zown<-1 & hour8-11",
      7
-    ],
-    [
-     "XRP NO min 8-14 ask 70-95c if zown<-1 & hour8-11",
-     7
-    ],
-    [
-     "NEAR YES min 8-14 ask 70-95c if lag1<-1 & dist>=1",
-     6
     ]
    ],
-   "distinct_configs_chosen": 22
+   "distinct_configs_chosen": 30
   }
  },
  "daily_oos": {
@@ -1297,7 +1301,22 @@
    -0.844,
    0.0,
    0.0,
-   0.096
+   0.096,
+   0.119,
+   0.106,
+   0.057,
+   0.057,
+   0.0,
+   0.105,
+   0.06,
+   0.109,
+   0.0,
+   0.065,
+   -0.954,
+   0.065,
+   0.082,
+   0.043,
+   0.263
   ],
   "top3": [
    1.579,
@@ -1325,7 +1344,22 @@
    -0.744,
    0.051,
    0.0,
-   0.284
+   0.284,
+   -0.74,
+   0.106,
+   0.182,
+   0.246,
+   0.0,
+   -0.59,
+   0.06,
+   0.344,
+   0.0,
+   0.136,
+   -0.862,
+   0.141,
+   0.14,
+   0.086,
+   0.214
   ],
   "top5": [
    0.789,
@@ -1353,7 +1387,22 @@
    -0.744,
    0.051,
    0.303,
-   0.284
+   0.284,
+   -0.589,
+   0.381,
+   0.239,
+   0.296,
+   0.206,
+   -0.462,
+   0.172,
+   0.335,
+   0.192,
+   -0.715,
+   -0.804,
+   0.617,
+   0.254,
+   0.198,
+   0.355
   ],
   "top10": [
    0.409,
@@ -1381,7 +1430,22 @@
    -1.241,
    0.301,
    0.519,
-   0.639
+   0.639,
+   -0.185,
+   0.557,
+   -0.509,
+   0.651,
+   0.515,
+   0.165,
+   0.395,
+   0.528,
+   0.356,
+   -0.224,
+   -0.457,
+   0.69,
+   0.455,
+   -0.539,
+   -0.563
   ],
   "t>=3": [
    -9.247,
@@ -1409,7 +1473,22 @@
    -13.026,
    -24.036,
    -22.177,
-   0.262
+   0.262,
+   -5.919,
+   3.498,
+   -2.07,
+   12.303,
+   -0.46,
+   29.486,
+   6.058,
+   -8.987,
+   13.839,
+   -9.009,
+   12.44,
+   -0.316,
+   11.509,
+   -34.801,
+   -13.128
   ],
   "fam:base:top5": [
    -3.697,
@@ -1437,7 +1516,22 @@
    -0.268,
    -3.322,
    3.531,
-   2.358
+   2.358,
+   2.884,
+   5.105,
+   0.89,
+   4.35,
+   -1.16,
+   1.078,
+   3.915,
+   -2.791,
+   -0.974,
+   1.124,
+   -3.823,
+   -0.648,
+   -3.937,
+   -2.786,
+   1.125
   ],
   "fam:momentum:top5": [
    0.218,
@@ -1465,7 +1559,22 @@
    0.184,
    0.518,
    0.318,
-   0.387
+   0.387,
+   0.22,
+   0.0,
+   0.106,
+   0.105,
+   0.403,
+   0.339,
+   0.267,
+   0.0,
+   0.103,
+   0.443,
+   0.193,
+   0.475,
+   0.178,
+   0.167,
+   -0.918
   ],
   "fam:leadlag:top5": [
    0.848,
@@ -1493,7 +1602,22 @@
    0.073,
    -1.035,
    0.332,
-   -0.196
+   -0.196,
+   0.056,
+   0.119,
+   0.493,
+   0.583,
+   0.338,
+   0.523,
+   0.412,
+   -0.541,
+   0.549,
+   -0.831,
+   0.235,
+   -0.536,
+   0.0,
+   -1.518,
+   -1.746
   ],
   "fam:distance:top5": [
    0.612,
@@ -1521,7 +1645,22 @@
    0.0,
    0.0,
    0.0,
-   -0.87
+   -0.87,
+   0.05,
+   0.065,
+   0.148,
+   0.188,
+   0.196,
+   -0.112,
+   -0.466,
+   0.0,
+   0.0,
+   0.106,
+   0.784,
+   0.343,
+   0.0,
+   0.0,
+   0.0
   ],
   "fam:micro:top5": [
    -0.978,
@@ -1549,7 +1688,22 @@
    0.113,
    0.0,
    0.225,
-   0.225
+   0.225,
+   -0.756,
+   0.0,
+   0.0,
+   1.674,
+   -1.751,
+   -1.514,
+   0.698,
+   -3.277,
+   0.247,
+   -0.651,
+   0.16,
+   0.276,
+   0.0,
+   0.0,
+   0.0
   ],
   "fam:volreg:top5": [
    -1.458,
@@ -1577,7 +1731,22 @@
    -0.677,
    0.145,
    0.055,
-   -0.897
+   -0.897,
+   -2.11,
+   -0.688,
+   0.0,
+   0.0,
+   0.0,
+   0.527,
+   0.822,
+   0.261,
+   0.682,
+   0.0,
+   0.206,
+   -0.354,
+   0.498,
+   -1.579,
+   0.0
   ],
   "fam:time:top5": [
    1.406,
@@ -1605,7 +1774,22 @@
    -0.438,
    0.301,
    0.425,
-   0.267
+   0.267,
+   -0.632,
+   0.289,
+   -0.691,
+   0.132,
+   0.469,
+   -0.277,
+   0.231,
+   0.394,
+   0.061,
+   0.414,
+   0.58,
+   -0.686,
+   0.34,
+   0.361,
+   0.355
   ],
   "fam:edge:top5": [
    1.091,
@@ -1633,7 +1817,22 @@
    -0.533,
    -0.537,
    -0.887,
-   -0.937
+   -0.937,
+   -1.448,
+   -0.631,
+   -0.07,
+   0.434,
+   -1.357,
+   1.924,
+   1.599,
+   -1.755,
+   0.037,
+   -1.271,
+   3.299,
+   0.842,
+   2.399,
+   -1.865,
+   2.016
   ],
   "fam:pair:top5": [
    1.499,
@@ -1661,130 +1860,47 @@
    -0.754,
    0.207,
    0.187,
-   0.237
+   0.237,
+   0.367,
+   -1.506,
+   0.557,
+   0.862,
+   0.171,
+   -0.541,
+   0.139,
+   0.262,
+   0.099,
+   0.12,
+   -0.821,
+   0.288,
+   0.28,
+   -0.81,
+   0.29
   ]
  },
- "n_ever_chosen": 6465,
- "n_chosen_on_most_days": 680,
- "luck_benchmark_for_most_chosen": 3.61,
- "n_passing_configs": 20,
- "n_passing_distinct_bet_streams": 20,
- "passing_distinct_mean_abs_corr": 0.25,
+ "n_ever_chosen": 7809,
+ "n_chosen_on_most_days": 704,
+ "luck_benchmark_for_most_chosen": 3.62,
+ "n_passing_configs": 19,
+ "n_passing_distinct_bet_streams": 19,
+ "passing_distinct_mean_abs_corr": 0.258,
  "candidates_chosen_most": [
   {
-   "days": 26,
-   "bets": 61,
-   "bets_per_day": 2.35,
-   "cents_per_bet": 8.09,
-   "usd_per_day": 0.19,
-   "pnl": 4.94,
-   "t": 5.45,
-   "days_up": 19,
-   "first_half_usd_day": 0.309,
-   "second_half_usd_day": 0.071,
-   "first_half_t": 6.67,
-   "second_half_t": 3.03,
-   "last10_usd": 0.79,
-   "last10_bets": 12,
-   "max_drawdown": 0.0,
-   "id": 1124001,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "pair",
-    "cond": [
-     "dist<-1",
-     "volreg>=1.25"
-    ],
-    "family": "pair",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 61,
-    "cents_per_bet": 8.09,
-    "usd_per_day": 0.19,
-    "t": 5.45,
-    "first_half_usd_day": 0.309,
-    "second_half_usd_day": 0.071,
-    "last10_usd": 0.79
-   },
-   "overlap_with_live_set": 0.11,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 61,
-   "bets_per_day": 2.35,
-   "cents_per_bet": 8.09,
-   "usd_per_day": 0.19,
-   "pnl": 4.94,
-   "t": 5.45,
-   "days_up": 19,
-   "first_half_usd_day": 0.309,
-   "second_half_usd_day": 0.071,
-   "first_half_t": 6.67,
-   "second_half_t": 3.03,
-   "last10_usd": 0.79,
-   "last10_bets": 12,
-   "max_drawdown": 0.0,
-   "id": 1124005,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "pair",
-    "cond": [
-     "dist<-1",
-     "volreg>=1.25"
-    ],
-    "family": "pair",
-    "side": "NO",
-    "band_c": [
-     5,
-     96
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 61,
-    "cents_per_bet": 8.09,
-    "usd_per_day": 0.19,
-    "t": 5.45,
-    "first_half_usd_day": 0.309,
-    "second_half_usd_day": 0.071,
-    "last10_usd": 0.79
-   },
-   "overlap_with_live_set": 0.11,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 148,
-   "bets_per_day": 5.69,
-   "cents_per_bet": 7.41,
-   "usd_per_day": 0.422,
-   "pnl": 10.96,
-   "t": 4.71,
-   "days_up": 20,
-   "first_half_usd_day": 0.479,
-   "second_half_usd_day": 0.364,
-   "first_half_t": 4.01,
-   "second_half_t": 2.67,
-   "last10_usd": 4.55,
-   "last10_bets": 45,
-   "max_drawdown": 0.63,
+   "days": 41,
+   "bets": 222,
+   "bets_per_day": 5.41,
+   "cents_per_bet": 7.47,
+   "usd_per_day": 0.404,
+   "pnl": 16.58,
+   "t": 4.91,
+   "days_up": 31,
+   "first_half_usd_day": 0.445,
+   "second_half_usd_day": 0.366,
+   "first_half_t": 4.14,
+   "second_half_t": 2.9,
+   "last10_usd": 5.15,
+   "last10_bets": 39,
+   "max_drawdown": 0.98,
    "id": 1110083,
    "rule": {
     "coin": "KXNEAR15M",
@@ -1805,844 +1921,53 @@
     ]
    },
    "rule_text": "NEAR NO min 1-14 ask 70-95c if btc3<-1 & edge>=0.00",
-   "days_chosen": 26,
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 148,
-    "cents_per_bet": 7.41,
-    "usd_per_day": 0.422,
-    "t": 4.71,
-    "first_half_usd_day": 0.479,
-    "second_half_usd_day": 0.364,
-    "last10_usd": 4.55
+    "bets": 222,
+    "cents_per_bet": 7.47,
+    "usd_per_day": 0.404,
+    "t": 4.91,
+    "first_half_usd_day": 0.445,
+    "second_half_usd_day": 0.366,
+    "last10_usd": 5.15
    },
-   "overlap_with_live_set": 0.28,
+   "overlap_with_live_set": 0.25,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 6.41,
-    "usd_per_day": 0.365,
-    "t": 4.07,
-    "first_half_usd_day": 0.418,
-    "second_half_usd_day": 0.312,
-    "last10_usd": 4.1,
-    "bets": 148,
-    "passes": true
-   },
-   "early_period": "n/a (needs edge-model predictions)",
-   "same_cell_without_condition_oos": {
-    "bets": 1337,
-    "cents_per_bet": -0.2,
-    "usd_per_day": -0.102,
-    "t": -0.18,
-    "first_half_usd_day": 0.241,
-    "second_half_usd_day": -0.445
-   }
-  },
-  {
-   "days": 26,
-   "bets": 60,
-   "bets_per_day": 2.31,
-   "cents_per_bet": 14.37,
-   "usd_per_day": 0.332,
-   "pnl": 8.62,
-   "t": 3.71,
-   "days_up": 21,
-   "first_half_usd_day": 0.32,
-   "second_half_usd_day": 0.343,
-   "first_half_t": 2.34,
-   "second_half_t": 2.84,
-   "last10_usd": 4.17,
-   "last10_bets": 18,
-   "max_drawdown": 1.03,
-   "id": 437754,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     70,
-     85
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "SOL NO min 8-14 ask 70-84c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 60,
-    "cents_per_bet": 14.37,
-    "usd_per_day": 0.332,
-    "t": 3.71,
-    "first_half_usd_day": 0.32,
-    "second_half_usd_day": 0.343,
-    "last10_usd": 4.17
-   },
-   "overlap_with_live_set": 0.49,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 65,
-   "bets_per_day": 2.5,
-   "cents_per_bet": 8.12,
-   "usd_per_day": 0.203,
-   "pnl": 5.28,
-   "t": 3.46,
-   "days_up": 21,
-   "first_half_usd_day": 0.205,
-   "second_half_usd_day": 0.201,
-   "first_half_t": 2.82,
-   "second_half_t": 2.11,
-   "last10_usd": 2.9,
-   "last10_bets": 26,
-   "max_drawdown": 0.84,
-   "id": 182153,
-   "rule": {
-    "coin": "KXETH15M",
-    "kind": "single",
-    "cond": [
-     "prevz[-2,-1)"
-    ],
-    "family": "momentum",
-    "side": "YES",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "ETH YES min 1-7 ask 85-95c if prevz[-2,-1)",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 65,
-    "cents_per_bet": 8.12,
-    "usd_per_day": 0.203,
-    "t": 3.46,
-    "first_half_usd_day": 0.205,
-    "second_half_usd_day": 0.201,
-    "last10_usd": 2.9
-   },
-   "overlap_with_live_set": 0.0,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 88,
-   "bets_per_day": 3.38,
-   "cents_per_bet": 18.22,
-   "usd_per_day": 0.617,
-   "pnl": 16.03,
-   "t": 3.37,
-   "days_up": 21,
-   "first_half_usd_day": 0.893,
-   "second_half_usd_day": 0.341,
-   "first_half_t": 4.76,
-   "second_half_t": 1.12,
-   "last10_usd": 0.86,
-   "last10_bets": 29,
-   "max_drawdown": 1.32,
-   "id": 1084257,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.03"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     50,
-     70
-    ],
-    "minutes": [
-     2,
-     5
-    ]
-   },
-   "rule_text": "NEAR NO min 2-5 ask 50-69c if edge>=0.03",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 88,
-    "cents_per_bet": 18.22,
-    "usd_per_day": 0.617,
-    "t": 3.37,
-    "first_half_usd_day": 0.893,
-    "second_half_usd_day": 0.341,
-    "last10_usd": 0.86
-   },
-   "overlap_with_live_set": 0.61,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 127,
-   "bets_per_day": 4.88,
-   "cents_per_bet": 5.34,
-   "usd_per_day": 0.261,
-   "pnl": 6.78,
-   "t": 3.13,
-   "days_up": 19,
-   "first_half_usd_day": 0.286,
-   "second_half_usd_day": 0.235,
-   "first_half_t": 2.51,
-   "second_half_t": 1.87,
-   "last10_usd": 2.91,
-   "last10_bets": 55,
-   "max_drawdown": 0.6,
-   "id": 364369,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "btc3[-0.5,0.5)"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     4,
-     6
-    ]
-   },
-   "rule_text": "SOL NO min 4-6 ask 85-95c if btc3[-0.5,0.5)",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 127,
-    "cents_per_bet": 5.34,
-    "usd_per_day": 0.261,
-    "t": 3.13,
-    "first_half_usd_day": 0.286,
-    "second_half_usd_day": 0.235,
-    "last10_usd": 2.91
-   },
-   "overlap_with_live_set": 0.09,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 4.34,
-    "usd_per_day": 0.212,
-    "t": 2.56,
-    "first_half_usd_day": 0.239,
-    "second_half_usd_day": 0.185,
-    "last10_usd": 2.36,
-    "bets": 127,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 159,
-    "cents_per_bet": 2.62,
-    "usd_per_day": 0.149,
-    "t": 1.16,
-    "first_half_usd_day": 0.278,
-    "second_half_usd_day": 0.019,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 353,
-    "cents_per_bet": 1.76,
-    "usd_per_day": 0.239,
-    "t": 1.32,
-    "first_half_usd_day": -0.059,
-    "second_half_usd_day": 0.537
-   }
-  },
-  {
-   "days": 26,
-   "bets": 172,
-   "bets_per_day": 6.62,
-   "cents_per_bet": 6.72,
-   "usd_per_day": 0.445,
-   "pnl": 11.56,
-   "t": 3.12,
-   "days_up": 20,
-   "first_half_usd_day": 0.493,
-   "second_half_usd_day": 0.396,
-   "first_half_t": 2.64,
-   "second_half_t": 1.79,
-   "last10_usd": 3.66,
-   "last10_bets": 51,
-   "max_drawdown": 1.17,
-   "id": 437756,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     70,
-     85
-    ],
-    "minutes": [
-     1,
-     14
-    ]
-   },
-   "rule_text": "SOL NO min 1-14 ask 70-84c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 172,
-    "cents_per_bet": 6.72,
-    "usd_per_day": 0.445,
-    "t": 3.12,
-    "first_half_usd_day": 0.493,
-    "second_half_usd_day": 0.396,
-    "last10_usd": 3.66
-   },
-   "overlap_with_live_set": 0.36,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 5.72,
-    "usd_per_day": 0.378,
-    "t": 2.66,
-    "first_half_usd_day": 0.421,
-    "second_half_usd_day": 0.336,
-    "last10_usd": 3.15,
-    "bets": 172,
-    "passes": true
-   },
-   "early_period": "n/a (needs edge-model predictions)",
-   "same_cell_without_condition_oos": {
-    "bets": 1251,
-    "cents_per_bet": -0.41,
-    "usd_per_day": -0.198,
-    "t": -0.32,
-    "first_half_usd_day": -0.696,
-    "second_half_usd_day": 0.299
-   }
-  },
-  {
-   "days": 26,
-   "bets": 95,
-   "bets_per_day": 3.65,
-   "cents_per_bet": 9.4,
-   "usd_per_day": 0.343,
-   "pnl": 8.93,
-   "t": 3.09,
-   "days_up": 23,
-   "first_half_usd_day": 0.3,
-   "second_half_usd_day": 0.387,
-   "first_half_t": 3.33,
-   "second_half_t": 1.86,
-   "last10_usd": 2.3,
-   "last10_bets": 47,
-   "max_drawdown": 1.45,
-   "id": 1352393,
-   "rule": {
-    "coin": "KXZEC15M",
-    "kind": "single",
-    "cond": [
-     "lag1>=2"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "ZEC NO min 1-7 ask 70-95c if lag1>=2",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 95,
-    "cents_per_bet": 9.4,
-    "usd_per_day": 0.343,
-    "t": 3.09,
-    "first_half_usd_day": 0.3,
-    "second_half_usd_day": 0.387,
-    "last10_usd": 2.3
-   },
-   "overlap_with_live_set": 0.02,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 95,
-   "bets_per_day": 3.65,
-   "cents_per_bet": 9.4,
-   "usd_per_day": 0.343,
-   "pnl": 8.93,
-   "t": 3.09,
-   "days_up": 23,
-   "first_half_usd_day": 0.3,
-   "second_half_usd_day": 0.387,
-   "first_half_t": 3.33,
-   "second_half_t": 1.86,
-   "last10_usd": 2.3,
-   "last10_bets": 47,
-   "max_drawdown": 1.45,
-   "id": 1349225,
-   "rule": {
-    "coin": "KXZEC15M",
-    "kind": "single",
-    "cond": [
-     "lag1[2,inf)"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "ZEC NO min 1-7 ask 70-95c if lag1[2,inf)",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 95,
-    "cents_per_bet": 9.4,
-    "usd_per_day": 0.343,
-    "t": 3.09,
-    "first_half_usd_day": 0.3,
-    "second_half_usd_day": 0.387,
-    "last10_usd": 2.3
-   },
-   "overlap_with_live_set": 0.02,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 85,
-   "bets_per_day": 3.27,
-   "cents_per_bet": 8.03,
-   "usd_per_day": 0.263,
-   "pnl": 6.83,
-   "t": 3.01,
-   "days_up": 21,
-   "first_half_usd_day": 0.351,
-   "second_half_usd_day": 0.174,
-   "first_half_t": 3.27,
-   "second_half_t": 1.27,
-   "last10_usd": 1.14,
-   "last10_bets": 32,
-   "max_drawdown": 0.7,
-   "id": 642074,
-   "rule": {
-    "coin": "KXXRP15M",
-    "kind": "pair",
-    "cond": [
-     "fvlag1<-0.02",
-     "hour12-15"
-    ],
-    "family": "pair",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     4,
-     13
-    ]
-   },
-   "rule_text": "XRP NO min 4-13 ask 70-95c if fvlag1<-0.02 & hour12-15",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 85,
-    "cents_per_bet": 8.03,
-    "usd_per_day": 0.263,
-    "t": 3.01,
-    "first_half_usd_day": 0.351,
-    "second_half_usd_day": 0.174,
-    "last10_usd": 1.14
-   },
-   "overlap_with_live_set": 0.12,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 69,
-   "bets_per_day": 2.65,
-   "cents_per_bet": 6.21,
-   "usd_per_day": 0.165,
-   "pnl": 4.28,
-   "t": 2.95,
-   "days_up": 20,
-   "first_half_usd_day": 0.166,
-   "second_half_usd_day": 0.164,
-   "first_half_t": 2.12,
-   "second_half_t": 1.98,
-   "last10_usd": 1.42,
-   "last10_bets": 23,
-   "max_drawdown": 0.73,
-   "id": 1002169,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "dmid3>=-0.05"
-    ],
-    "family": "momentum",
-    "side": "NO",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     4,
-     6
-    ]
-   },
-   "rule_text": "NEAR NO min 4-6 ask 85-95c if dmid3>=-0.05",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 69,
-    "cents_per_bet": 6.21,
-    "usd_per_day": 0.165,
-    "t": 2.95,
-    "first_half_usd_day": 0.166,
-    "second_half_usd_day": 0.164,
-    "last10_usd": 1.42
-   },
-   "overlap_with_live_set": 0.07,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 154,
-   "bets_per_day": 5.92,
-   "cents_per_bet": 8.26,
-   "usd_per_day": 0.489,
-   "pnl": 12.73,
-   "t": 2.88,
-   "days_up": 19,
-   "first_half_usd_day": 0.452,
-   "second_half_usd_day": 0.527,
-   "first_half_t": 2.51,
-   "second_half_t": 1.79,
-   "last10_usd": 4.17,
-   "last10_bets": 55,
-   "max_drawdown": 1.33,
-   "id": 437346,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.00"
-    ],
-    "family": "edge",
-    "side": "YES",
-    "band_c": [
-     50,
-     70
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "SOL YES min 8-14 ask 50-69c if edge>=0.00",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 154,
-    "cents_per_bet": 8.26,
-    "usd_per_day": 0.489,
-    "t": 2.88,
-    "first_half_usd_day": 0.452,
-    "second_half_usd_day": 0.527,
-    "last10_usd": 4.17
-   },
-   "overlap_with_live_set": 0.32,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 7.26,
-    "usd_per_day": 0.43,
-    "t": 2.55,
+    "cents_per_bet": 6.47,
+    "usd_per_day": 0.35,
+    "t": 4.29,
     "first_half_usd_day": 0.385,
-    "second_half_usd_day": 0.476,
-    "last10_usd": 3.62,
-    "bets": 154,
+    "second_half_usd_day": 0.318,
+    "last10_usd": 4.76,
+    "bets": 222,
     "passes": true
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 676,
-    "cents_per_bet": -2.59,
-    "usd_per_day": -0.673,
-    "t": -1.28,
-    "first_half_usd_day": -0.741,
-    "second_half_usd_day": -0.605
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
    }
   },
   {
-   "days": 26,
-   "bets": 68,
-   "bets_per_day": 2.62,
-   "cents_per_bet": 6.8,
-   "usd_per_day": 0.178,
-   "pnl": 4.62,
-   "t": 2.84,
-   "days_up": 21,
-   "first_half_usd_day": 0.239,
-   "second_half_usd_day": 0.117,
-   "first_half_t": 2.81,
-   "second_half_t": 1.27,
-   "last10_usd": 1.77,
-   "last10_bets": 25,
-   "max_drawdown": 0.69,
-   "id": 364377,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "btc3[-0.5,0.5)"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     2,
-     5
-    ]
-   },
-   "rule_text": "SOL NO min 2-5 ask 85-95c if btc3[-0.5,0.5)",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 68,
-    "cents_per_bet": 6.8,
-    "usd_per_day": 0.178,
-    "t": 2.84,
-    "first_half_usd_day": 0.239,
-    "second_half_usd_day": 0.117,
-    "last10_usd": 1.77
-   },
-   "overlap_with_live_set": 0.09,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 216,
-   "bets_per_day": 8.31,
-   "cents_per_bet": 5.8,
-   "usd_per_day": 0.482,
-   "pnl": 12.52,
-   "t": 2.6,
-   "days_up": 19,
-   "first_half_usd_day": 0.803,
-   "second_half_usd_day": 0.16,
-   "first_half_t": 3.84,
-   "second_half_t": 0.56,
-   "last10_usd": -0.64,
-   "last10_bets": 77,
-   "max_drawdown": 2.77,
-   "id": 1126751,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "pair",
-    "cond": [
-     "fvlag1<-0.02",
-     "edge>=0.03"
-    ],
-    "family": "pair",
-    "side": "NO",
-    "band_c": [
-     30,
-     70
-    ],
-    "minutes": [
-     1,
-     14
-    ]
-   },
-   "rule_text": "NEAR NO min 1-14 ask 30-69c if fvlag1<-0.02 & edge>=0.03",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 216,
-    "cents_per_bet": 5.8,
-    "usd_per_day": 0.482,
-    "t": 2.6,
-    "first_half_usd_day": 0.803,
-    "second_half_usd_day": 0.16,
-    "last10_usd": -0.64
-   },
-   "overlap_with_live_set": 0.61,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 59,
-   "bets_per_day": 2.27,
-   "cents_per_bet": 6.86,
-   "usd_per_day": 0.156,
-   "pnl": 4.05,
-   "t": 2.5,
-   "days_up": 19,
-   "first_half_usd_day": 0.111,
-   "second_half_usd_day": 0.201,
-   "first_half_t": 1.12,
-   "second_half_t": 2.58,
-   "last10_usd": 2.17,
-   "last10_bets": 26,
-   "max_drawdown": 0.81,
-   "id": 494622,
-   "rule": {
-    "coin": "KXXRP15M",
-    "kind": "single",
-    "cond": [
-     "own3>=2"
-    ],
-    "family": "momentum",
-    "side": "YES",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "XRP YES min 8-14 ask 70-95c if own3>=2",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 59,
-    "cents_per_bet": 6.86,
-    "usd_per_day": 0.156,
-    "t": 2.5,
-    "first_half_usd_day": 0.111,
-    "second_half_usd_day": 0.201,
-    "last10_usd": 2.17
-   },
-   "overlap_with_live_set": 0.17,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 59,
-   "bets_per_day": 2.27,
-   "cents_per_bet": 6.86,
-   "usd_per_day": 0.156,
-   "pnl": 4.05,
-   "t": 2.5,
-   "days_up": 19,
-   "first_half_usd_day": 0.111,
-   "second_half_usd_day": 0.201,
-   "first_half_t": 1.12,
-   "second_half_t": 2.58,
-   "last10_usd": 2.17,
-   "last10_bets": 26,
-   "max_drawdown": 0.81,
-   "id": 491454,
-   "rule": {
-    "coin": "KXXRP15M",
-    "kind": "single",
-    "cond": [
-     "own3[2,inf)"
-    ],
-    "family": "momentum",
-    "side": "YES",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     8,
-     14
-    ]
-   },
-   "rule_text": "XRP YES min 8-14 ask 70-95c if own3[2,inf)",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 59,
-    "cents_per_bet": 6.86,
-    "usd_per_day": 0.156,
-    "t": 2.5,
-    "first_half_usd_day": 0.111,
-    "second_half_usd_day": 0.201,
-    "last10_usd": 2.17
-   },
-   "overlap_with_live_set": 0.17,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 213,
-   "bets_per_day": 8.19,
-   "cents_per_bet": 4.38,
-   "usd_per_day": 0.359,
-   "pnl": 9.32,
-   "t": 2.43,
-   "days_up": 18,
-   "first_half_usd_day": 0.304,
-   "second_half_usd_day": 0.413,
-   "first_half_t": 1.49,
-   "second_half_t": 1.87,
-   "last10_usd": 3.63,
-   "last10_bets": 61,
-   "max_drawdown": 1.13,
-   "id": 437804,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     14
-    ]
-   },
-   "rule_text": "SOL NO min 1-14 ask 70-95c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 213,
-    "cents_per_bet": 4.38,
-    "usd_per_day": 0.359,
-    "t": 2.43,
-    "first_half_usd_day": 0.304,
-    "second_half_usd_day": 0.413,
-    "last10_usd": 3.63
-   },
-   "overlap_with_live_set": 0.33,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 441,
-   "bets_per_day": 16.96,
-   "cents_per_bet": 4.39,
-   "usd_per_day": 0.744,
-   "pnl": 19.34,
-   "t": 2.27,
-   "days_up": 17,
-   "first_half_usd_day": 0.511,
-   "second_half_usd_day": 0.977,
-   "first_half_t": 1.56,
-   "second_half_t": 1.7,
-   "last10_usd": 7.24,
-   "last10_bets": 164,
+   "days": 41,
+   "bets": 698,
+   "bets_per_day": 17.02,
+   "cents_per_bet": 6.73,
+   "usd_per_day": 1.146,
+   "pnl": 46.98,
+   "t": 4.15,
+   "days_up": 30,
+   "first_half_usd_day": 0.863,
+   "second_half_usd_day": 1.415,
+   "first_half_t": 2.21,
+   "second_half_t": 3.62,
+   "last10_usd": 11.91,
+   "last10_bets": 137,
    "max_drawdown": 2.46,
    "id": 1084041,
    "rule": {
@@ -2663,282 +1988,109 @@
     ]
    },
    "rule_text": "NEAR NO min 2-5 ask 30-69c if edge>=0.02",
-   "days_chosen": 26,
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 441,
-    "cents_per_bet": 4.39,
-    "usd_per_day": 0.744,
-    "t": 2.27,
-    "first_half_usd_day": 0.511,
-    "second_half_usd_day": 0.977,
-    "last10_usd": 7.24
+    "bets": 698,
+    "cents_per_bet": 6.73,
+    "usd_per_day": 1.146,
+    "t": 4.15,
+    "first_half_usd_day": 0.863,
+    "second_half_usd_day": 1.415,
+    "last10_usd": 11.91
    },
-   "overlap_with_live_set": 0.43,
-   "passes": false
+   "overlap_with_live_set": 0.4,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 5.73,
+    "usd_per_day": 0.976,
+    "t": 3.57,
+    "first_half_usd_day": 0.684,
+    "second_half_usd_day": 1.254,
+    "last10_usd": 10.54,
+    "bets": 698,
+    "passes": true
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2661,
+    "cents_per_bet": 1.24,
+    "usd_per_day": 0.808,
+    "t": 1.56,
+    "first_half_usd_day": 0.284,
+    "second_half_usd_day": 1.306
+   }
   },
   {
-   "days": 26,
-   "bets": 215,
-   "bets_per_day": 8.27,
-   "cents_per_bet": 5.83,
-   "usd_per_day": 0.482,
-   "pnl": 12.54,
-   "t": 2.23,
-   "days_up": 18,
-   "first_half_usd_day": 0.585,
-   "second_half_usd_day": 0.38,
-   "first_half_t": 2.07,
-   "second_half_t": 1.12,
-   "last10_usd": 2.69,
-   "last10_bets": 77,
-   "max_drawdown": 2.44,
-   "id": 1042869,
+   "days": 41,
+   "bets": 91,
+   "bets_per_day": 2.22,
+   "cents_per_bet": 6.22,
+   "usd_per_day": 0.138,
+   "pnl": 5.66,
+   "t": 3.44,
+   "days_up": 31,
+   "first_half_usd_day": 0.2,
+   "second_half_usd_day": 0.079,
+   "first_half_t": 3.72,
+   "second_half_t": 1.37,
+   "last10_usd": 1.33,
+   "last10_bets": 13,
+   "max_drawdown": 0.73,
+   "id": 1002169,
    "rule": {
     "coin": "KXNEAR15M",
     "kind": "single",
     "cond": [
-     "kl3>=-0.02"
+     "dmid3>=-0.05"
     ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     2,
-     5
-    ]
-   },
-   "rule_text": "NEAR NO min 2-5 ask 70-95c if kl3>=-0.02",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 215,
-    "cents_per_bet": 5.83,
-    "usd_per_day": 0.482,
-    "t": 2.23,
-    "first_half_usd_day": 0.585,
-    "second_half_usd_day": 0.38,
-    "last10_usd": 2.69
-   },
-   "overlap_with_live_set": 0.17,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 161,
-   "bets_per_day": 6.19,
-   "cents_per_bet": 3.92,
-   "usd_per_day": 0.242,
-   "pnl": 6.3,
-   "t": 2.22,
-   "days_up": 19,
-   "first_half_usd_day": 0.379,
-   "second_half_usd_day": 0.105,
-   "first_half_t": 3.23,
-   "second_half_t": 0.58,
-   "last10_usd": 1.29,
-   "last10_bets": 65,
-   "max_drawdown": 1.08,
-   "id": 1062626,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "fvlag1<-0.02"
-    ],
-    "family": "distance",
+    "family": "momentum",
     "side": "NO",
     "band_c": [
      85,
      96
     ],
     "minutes": [
-     7,
-     9
-    ]
-   },
-   "rule_text": "NEAR NO min 7-9 ask 85-95c if fvlag1<-0.02",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 161,
-    "cents_per_bet": 3.92,
-    "usd_per_day": 0.242,
-    "t": 2.22,
-    "first_half_usd_day": 0.379,
-    "second_half_usd_day": 0.105,
-    "last10_usd": 1.29
-   },
-   "overlap_with_live_set": 0.11,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 31,
-   "bets_per_day": 1.19,
-   "cents_per_bet": 10.44,
-   "usd_per_day": 0.124,
-   "pnl": 3.24,
-   "t": 2.2,
-   "days_up": 10,
-   "first_half_usd_day": 0.023,
-   "second_half_usd_day": 0.226,
-   "first_half_t": 1.32,
-   "second_half_t": 2.13,
-   "last10_usd": 2.36,
-   "last10_bets": 26,
-   "max_drawdown": 0.33,
-   "id": 760664,
-   "rule": {
-    "coin": "KXHYPE15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "YES",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     14
-    ]
-   },
-   "rule_text": "HYPE YES min 1-14 ask 70-95c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 31,
-    "cents_per_bet": 10.44,
-    "usd_per_day": 0.124,
-    "t": 2.2,
-    "first_half_usd_day": 0.023,
-    "second_half_usd_day": 0.226,
-    "last10_usd": 2.36
-   },
-   "overlap_with_live_set": 0.0,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 128,
-   "bets_per_day": 4.92,
-   "cents_per_bet": 5.87,
-   "usd_per_day": 0.289,
-   "pnl": 7.52,
-   "t": 2.2,
-   "days_up": 16,
-   "first_half_usd_day": 0.343,
-   "second_half_usd_day": 0.235,
-   "first_half_t": 1.81,
-   "second_half_t": 1.25,
-   "last10_usd": 2.02,
-   "last10_bets": 36,
-   "max_drawdown": 1.16,
-   "id": 437755,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     70,
-     85
-    ],
-    "minutes": [
      4,
-     13
+     6
     ]
    },
-   "rule_text": "SOL NO min 4-13 ask 70-84c if edge>=0.01",
-   "days_chosen": 26,
+   "rule_text": "NEAR NO min 4-6 ask 85-95c if dmid3>=-0.05",
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 128,
-    "cents_per_bet": 5.87,
-    "usd_per_day": 0.289,
-    "t": 2.2,
-    "first_half_usd_day": 0.343,
-    "second_half_usd_day": 0.235,
-    "last10_usd": 2.02
+    "bets": 91,
+    "cents_per_bet": 6.22,
+    "usd_per_day": 0.138,
+    "t": 3.44,
+    "first_half_usd_day": 0.2,
+    "second_half_usd_day": 0.079,
+    "last10_usd": 1.33
    },
-   "overlap_with_live_set": 0.4,
+   "overlap_with_live_set": 0.07,
    "passes": false
   },
   {
-   "days": 26,
-   "bets": 80,
-   "bets_per_day": 3.08,
-   "cents_per_bet": 8.52,
-   "usd_per_day": 0.262,
-   "pnl": 6.81,
-   "t": 2.18,
-   "days_up": 18,
-   "first_half_usd_day": 0.308,
-   "second_half_usd_day": 0.216,
-   "first_half_t": 1.87,
-   "second_half_t": 1.2,
-   "last10_usd": 0.61,
-   "last10_bets": 25,
-   "max_drawdown": 1.37,
-   "id": 437759,
+   "days": 41,
+   "bets": 85,
+   "bets_per_day": 2.07,
+   "cents_per_bet": 6.11,
+   "usd_per_day": 0.127,
+   "pnl": 5.2,
+   "t": 3.11,
+   "days_up": 29,
+   "first_half_usd_day": 0.234,
+   "second_half_usd_day": 0.024,
+   "first_half_t": 5.96,
+   "second_half_t": 0.38,
+   "last10_usd": -0.58,
+   "last10_bets": 15,
+   "max_drawdown": 0.92,
+   "id": 1124001,
    "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.01"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     70,
-     85
-    ],
-    "minutes": [
-     6,
-     10
-    ]
-   },
-   "rule_text": "SOL NO min 6-10 ask 70-84c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 80,
-    "cents_per_bet": 8.52,
-    "usd_per_day": 0.262,
-    "t": 2.18,
-    "first_half_usd_day": 0.308,
-    "second_half_usd_day": 0.216,
-    "last10_usd": 0.61
-   },
-   "overlap_with_live_set": 0.43,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 113,
-   "bets_per_day": 4.35,
-   "cents_per_bet": 4.71,
-   "usd_per_day": 0.205,
-   "pnl": 5.32,
-   "t": 2.1,
-   "days_up": 17,
-   "first_half_usd_day": 0.345,
-   "second_half_usd_day": 0.064,
-   "first_half_t": 3.0,
-   "second_half_t": 0.42,
-   "last10_usd": 1.16,
-   "last10_bets": 40,
-   "max_drawdown": 1.58,
-   "id": 120466,
-   "rule": {
-    "coin": "KXBTC15M",
+    "coin": "KXNEAR15M",
     "kind": "pair",
     "cond": [
-     "own3<-1",
-     "prevz>=1"
+     "dist<-1",
+     "volreg>=1.25"
     ],
     "family": "pair",
     "side": "NO",
@@ -2947,38 +2099,87 @@
      96
     ],
     "minutes": [
-     4,
-     13
+     8,
+     14
     ]
    },
-   "rule_text": "BTC NO min 4-13 ask 70-95c if own3<-1 & prevz>=1",
-   "days_chosen": 26,
+   "rule_text": "NEAR NO min 8-14 ask 70-95c if dist<-1 & volreg>=1.25",
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 113,
-    "cents_per_bet": 4.71,
-    "usd_per_day": 0.205,
-    "t": 2.1,
-    "first_half_usd_day": 0.345,
-    "second_half_usd_day": 0.064,
-    "last10_usd": 1.16
+    "bets": 85,
+    "cents_per_bet": 6.11,
+    "usd_per_day": 0.127,
+    "t": 3.11,
+    "first_half_usd_day": 0.234,
+    "second_half_usd_day": 0.024,
+    "last10_usd": -0.58
    },
-   "overlap_with_live_set": 0.0,
+   "overlap_with_live_set": 0.12,
    "passes": false
   },
   {
-   "days": 26,
-   "bets": 109,
-   "bets_per_day": 4.19,
-   "cents_per_bet": 4.56,
-   "usd_per_day": 0.191,
-   "pnl": 4.97,
-   "t": 2.01,
-   "days_up": 20,
-   "first_half_usd_day": 0.265,
-   "second_half_usd_day": 0.118,
-   "first_half_t": 2.12,
-   "second_half_t": 0.81,
-   "last10_usd": 2.38,
+   "days": 41,
+   "bets": 85,
+   "bets_per_day": 2.07,
+   "cents_per_bet": 6.11,
+   "usd_per_day": 0.127,
+   "pnl": 5.2,
+   "t": 3.11,
+   "days_up": 29,
+   "first_half_usd_day": 0.234,
+   "second_half_usd_day": 0.024,
+   "first_half_t": 5.96,
+   "second_half_t": 0.38,
+   "last10_usd": -0.58,
+   "last10_bets": 15,
+   "max_drawdown": 0.92,
+   "id": 1124005,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "dist<-1",
+     "volreg>=1.25"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     5,
+     96
+    ],
+    "minutes": [
+     8,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 85,
+    "cents_per_bet": 6.11,
+    "usd_per_day": 0.127,
+    "t": 3.11,
+    "first_half_usd_day": 0.234,
+    "second_half_usd_day": 0.024,
+    "last10_usd": -0.58
+   },
+   "overlap_with_live_set": 0.12,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 161,
+   "bets_per_day": 3.93,
+   "cents_per_bet": 5.36,
+   "usd_per_day": 0.21,
+   "pnl": 8.63,
+   "t": 3.05,
+   "days_up": 32,
+   "first_half_usd_day": 0.179,
+   "second_half_usd_day": 0.241,
+   "first_half_t": 1.58,
+   "second_half_t": 2.87,
+   "last10_usd": 2.83,
    "last10_bets": 28,
    "max_drawdown": 1.66,
    "id": 1110082,
@@ -3001,180 +2202,200 @@
     ]
    },
    "rule_text": "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
-   "days_chosen": 26,
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 109,
-    "cents_per_bet": 4.56,
-    "usd_per_day": 0.191,
-    "t": 2.01,
-    "first_half_usd_day": 0.265,
-    "second_half_usd_day": 0.118,
-    "last10_usd": 2.38
+    "bets": 161,
+    "cents_per_bet": 5.36,
+    "usd_per_day": 0.21,
+    "t": 3.05,
+    "first_half_usd_day": 0.179,
+    "second_half_usd_day": 0.241,
+    "last10_usd": 2.83
    },
-   "overlap_with_live_set": 0.28,
-   "passes": false
+   "overlap_with_live_set": 0.26,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 4.36,
+    "usd_per_day": 0.171,
+    "t": 2.48,
+    "first_half_usd_day": 0.134,
+    "second_half_usd_day": 0.206,
+    "last10_usd": 2.55,
+    "bets": 161,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2005,
+    "cents_per_bet": 0.42,
+    "usd_per_day": 0.203,
+    "t": 0.5,
+    "first_half_usd_day": 0.083,
+    "second_half_usd_day": 0.317
+   }
   },
   {
-   "days": 26,
-   "bets": 91,
-   "bets_per_day": 3.5,
-   "cents_per_bet": 8.86,
-   "usd_per_day": 0.31,
-   "pnl": 8.06,
-   "t": 2.01,
-   "days_up": 17,
-   "first_half_usd_day": 0.367,
-   "second_half_usd_day": 0.253,
-   "first_half_t": 1.86,
-   "second_half_t": 1.03,
-   "last10_usd": 1.63,
-   "last10_bets": 33,
-   "max_drawdown": 1.49,
-   "id": 437610,
+   "days": 41,
+   "bets": 154,
+   "bets_per_day": 3.76,
+   "cents_per_bet": 12.21,
+   "usd_per_day": 0.458,
+   "pnl": 18.8,
+   "t": 3.05,
+   "days_up": 29,
+   "first_half_usd_day": 0.799,
+   "second_half_usd_day": 0.134,
+   "first_half_t": 3.96,
+   "second_half_t": 0.67,
+   "last10_usd": 0.21,
+   "last10_bets": 30,
+   "max_drawdown": 2.8,
+   "id": 1084257,
    "rule": {
-    "coin": "KXSOL15M",
+    "coin": "KXNEAR15M",
     "kind": "single",
     "cond": [
-     "edge>=0.01"
+     "edge>=0.03"
     ],
     "family": "edge",
-    "side": "YES",
+    "side": "NO",
     "band_c": [
      50,
      70
     ],
     "minutes": [
-     8,
-     14
+     2,
+     5
     ]
    },
-   "rule_text": "SOL YES min 8-14 ask 50-69c if edge>=0.01",
-   "days_chosen": 26,
+   "rule_text": "NEAR NO min 2-5 ask 50-69c if edge>=0.03",
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 91,
-    "cents_per_bet": 8.86,
-    "usd_per_day": 0.31,
-    "t": 2.01,
-    "first_half_usd_day": 0.367,
-    "second_half_usd_day": 0.253,
-    "last10_usd": 1.63
+    "bets": 154,
+    "cents_per_bet": 12.21,
+    "usd_per_day": 0.458,
+    "t": 3.05,
+    "first_half_usd_day": 0.799,
+    "second_half_usd_day": 0.134,
+    "last10_usd": 0.21
    },
-   "overlap_with_live_set": 0.41,
+   "overlap_with_live_set": 0.57,
    "passes": false
   },
   {
-   "days": 26,
-   "bets": 50,
-   "bets_per_day": 1.92,
-   "cents_per_bet": 7.57,
-   "usd_per_day": 0.146,
-   "pnl": 3.79,
-   "t": 1.99,
-   "days_up": 21,
-   "first_half_usd_day": 0.263,
-   "second_half_usd_day": 0.029,
-   "first_half_t": 5.42,
-   "second_half_t": 0.21,
-   "last10_usd": 0.38,
-   "last10_bets": 18,
-   "max_drawdown": 1.36,
-   "id": 1251130,
+   "days": 41,
+   "bets": 340,
+   "bets_per_day": 8.29,
+   "cents_per_bet": 7.25,
+   "usd_per_day": 0.601,
+   "pnl": 24.65,
+   "t": 3.0,
+   "days_up": 27,
+   "first_half_usd_day": 0.615,
+   "second_half_usd_day": 0.588,
+   "first_half_t": 2.82,
+   "second_half_t": 1.74,
+   "last10_usd": 1.86,
+   "last10_bets": 59,
+   "max_drawdown": 2.77,
+   "id": 1126751,
    "rule": {
-    "coin": "KXDOGE15M",
+    "coin": "KXNEAR15M",
     "kind": "pair",
     "cond": [
-     "own3<-1",
-     "btc1>=1"
+     "fvlag1<-0.02",
+     "edge>=0.03"
     ],
     "family": "pair",
     "side": "NO",
     "band_c": [
-     70,
+     30,
+     70
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 30-69c if fvlag1<-0.02 & edge>=0.03",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 340,
+    "cents_per_bet": 7.25,
+    "usd_per_day": 0.601,
+    "t": 3.0,
+    "first_half_usd_day": 0.615,
+    "second_half_usd_day": 0.588,
+    "last10_usd": 1.86
+   },
+   "overlap_with_live_set": 0.58,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 166,
+   "bets_per_day": 4.05,
+   "cents_per_bet": 9.52,
+   "usd_per_day": 0.386,
+   "pnl": 15.81,
+   "t": 2.83,
+   "days_up": 27,
+   "first_half_usd_day": 0.422,
+   "second_half_usd_day": 0.35,
+   "first_half_t": 2.38,
+   "second_half_t": 1.67,
+   "last10_usd": 1.73,
+   "last10_bets": 24,
+   "max_drawdown": 2.22,
+   "id": 1120039,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "kl1<-0.02",
+     "edge>=0.03"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     5,
      96
     ],
     "minutes": [
-     4,
-     13
+     1,
+     14
     ]
    },
-   "rule_text": "DOGE NO min 4-13 ask 70-95c if own3<-1 & btc1>=1",
-   "days_chosen": 26,
+   "rule_text": "NEAR NO min 1-14 ask 5-95c if kl1<-0.02 & edge>=0.03",
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 50,
-    "cents_per_bet": 7.57,
-    "usd_per_day": 0.146,
-    "t": 1.99,
-    "first_half_usd_day": 0.263,
-    "second_half_usd_day": 0.029,
-    "last10_usd": 0.38
+    "bets": 166,
+    "cents_per_bet": 9.52,
+    "usd_per_day": 0.386,
+    "t": 2.83,
+    "first_half_usd_day": 0.422,
+    "second_half_usd_day": 0.35,
+    "last10_usd": 1.73
    },
-   "overlap_with_live_set": 0.0,
+   "overlap_with_live_set": 0.61,
    "passes": false
   },
   {
-   "days": 26,
-   "bets": 323,
-   "bets_per_day": 12.42,
-   "cents_per_bet": 4.57,
-   "usd_per_day": 0.568,
-   "pnl": 14.77,
-   "t": 1.91,
-   "days_up": 18,
-   "first_half_usd_day": 0.484,
-   "second_half_usd_day": 0.652,
-   "first_half_t": 1.28,
-   "second_half_t": 1.38,
-   "last10_usd": 8.84,
-   "last10_bets": 132,
-   "max_drawdown": 2.85,
-   "id": 1244929,
-   "rule": {
-    "coin": "KXDOGE15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.00"
-    ],
-    "family": "edge",
-    "side": "NO",
-    "band_c": [
-     15,
-     30
-    ],
-    "minutes": [
-     4,
-     6
-    ]
-   },
-   "rule_text": "DOGE NO min 4-6 ask 15-29c if edge>=0.00",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 323,
-    "cents_per_bet": 4.57,
-    "usd_per_day": 0.568,
-    "t": 1.91,
-    "first_half_usd_day": 0.484,
-    "second_half_usd_day": 0.652,
-    "last10_usd": 8.84
-   },
-   "overlap_with_live_set": 0.0,
-   "passes": false
-  },
-  {
-   "days": 26,
-   "bets": 21,
-   "bets_per_day": 0.81,
-   "cents_per_bet": 8.44,
-   "usd_per_day": 0.068,
-   "pnl": 1.77,
-   "t": 1.9,
-   "days_up": 13,
-   "first_half_usd_day": 0.078,
-   "second_half_usd_day": 0.058,
-   "first_half_t": 2.08,
-   "second_half_t": 0.93,
-   "last10_usd": 0.45,
-   "last10_bets": 9,
-   "max_drawdown": 0.59,
+   "days": 41,
+   "bets": 46,
+   "bets_per_day": 1.12,
+   "cents_per_bet": 10.8,
+   "usd_per_day": 0.121,
+   "pnl": 4.97,
+   "t": 2.77,
+   "days_up": 22,
+   "first_half_usd_day": 0.095,
+   "second_half_usd_day": 0.147,
+   "first_half_t": 3.4,
+   "second_half_t": 1.79,
+   "last10_usd": 1.51,
+   "last10_bets": 17,
+   "max_drawdown": 0.71,
    "id": 931721,
    "rule": {
     "coin": "KXBNB15M",
@@ -3195,37 +2416,999 @@
     ]
    },
    "rule_text": "BNB NO min 8-14 ask 70-95c if own5<-1 & kl3>=0.05",
-   "days_chosen": 26,
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 21,
-    "cents_per_bet": 8.44,
-    "usd_per_day": 0.068,
-    "t": 1.9,
-    "first_half_usd_day": 0.078,
-    "second_half_usd_day": 0.058,
-    "last10_usd": 0.45
+    "bets": 46,
+    "cents_per_bet": 10.8,
+    "usd_per_day": 0.121,
+    "t": 2.77,
+    "first_half_usd_day": 0.095,
+    "second_half_usd_day": 0.147,
+    "last10_usd": 1.51
    },
    "overlap_with_live_set": 0.0,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 93,
+   "bets_per_day": 2.27,
+   "cents_per_bet": 5.82,
+   "usd_per_day": 0.132,
+   "pnl": 5.41,
+   "t": 2.61,
+   "days_up": 30,
+   "first_half_usd_day": 0.183,
+   "second_half_usd_day": 0.084,
+   "first_half_t": 2.5,
+   "second_half_t": 1.19,
+   "last10_usd": 1.4,
+   "last10_bets": 22,
+   "max_drawdown": 1.43,
+   "id": 182153,
+   "rule": {
+    "coin": "KXETH15M",
+    "kind": "single",
+    "cond": [
+     "prevz[-2,-1)"
+    ],
+    "family": "momentum",
+    "side": "YES",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     1,
+     7
+    ]
+   },
+   "rule_text": "ETH YES min 1-7 ask 85-95c if prevz[-2,-1)",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 93,
+    "cents_per_bet": 5.82,
+    "usd_per_day": 0.132,
+    "t": 2.61,
+    "first_half_usd_day": 0.183,
+    "second_half_usd_day": 0.084,
+    "last10_usd": 1.4
+   },
+   "overlap_with_live_set": 0.0,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 77,
+   "bets_per_day": 1.88,
+   "cents_per_bet": 5.44,
+   "usd_per_day": 0.102,
+   "pnl": 4.19,
+   "t": 2.55,
+   "days_up": 32,
+   "first_half_usd_day": 0.087,
+   "second_half_usd_day": 0.117,
+   "first_half_t": 1.4,
+   "second_half_t": 2.23,
+   "last10_usd": 1.68,
+   "last10_bets": 18,
+   "max_drawdown": 0.78,
+   "id": 327674,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "own1>=1"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     7,
+     9
+    ]
+   },
+   "rule_text": "SOL NO min 7-9 ask 85-95c if own1>=1",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 77,
+    "cents_per_bet": 5.44,
+    "usd_per_day": 0.102,
+    "t": 2.55,
+    "first_half_usd_day": 0.087,
+    "second_half_usd_day": 0.117,
+    "last10_usd": 1.68
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 101,
+   "bets_per_day": 2.46,
+   "cents_per_bet": 5.18,
+   "usd_per_day": 0.128,
+   "pnl": 5.23,
+   "t": 2.48,
+   "days_up": 32,
+   "first_half_usd_day": 0.151,
+   "second_half_usd_day": 0.105,
+   "first_half_t": 1.92,
+   "second_half_t": 1.54,
+   "last10_usd": -0.23,
+   "last10_bets": 25,
+   "max_drawdown": 1.45,
+   "id": 364377,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "btc3[-0.5,0.5)"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     2,
+     5
+    ]
+   },
+   "rule_text": "SOL NO min 2-5 ask 85-95c if btc3[-0.5,0.5)",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 101,
+    "cents_per_bet": 5.18,
+    "usd_per_day": 0.128,
+    "t": 2.48,
+    "first_half_usd_day": 0.151,
+    "second_half_usd_day": 0.105,
+    "last10_usd": -0.23
+   },
+   "overlap_with_live_set": 0.09,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 143,
+   "bets_per_day": 3.49,
+   "cents_per_bet": 8.53,
+   "usd_per_day": 0.298,
+   "pnl": 12.2,
+   "t": 2.36,
+   "days_up": 27,
+   "first_half_usd_day": 0.191,
+   "second_half_usd_day": 0.398,
+   "first_half_t": 1.26,
+   "second_half_t": 1.99,
+   "last10_usd": 3.07,
+   "last10_bets": 23,
+   "max_drawdown": 1.79,
+   "id": 1126750,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "fvlag1<-0.02",
+     "edge>=0.03"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     30,
+     70
+    ],
+    "minutes": [
+     4,
+     13
+    ]
+   },
+   "rule_text": "NEAR NO min 4-13 ask 30-69c if fvlag1<-0.02 & edge>=0.03",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 143,
+    "cents_per_bet": 8.53,
+    "usd_per_day": 0.298,
+    "t": 2.36,
+    "first_half_usd_day": 0.191,
+    "second_half_usd_day": 0.398,
+    "last10_usd": 3.07
+   },
+   "overlap_with_live_set": 0.72,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 225,
+   "bets_per_day": 5.49,
+   "cents_per_bet": 6.25,
+   "usd_per_day": 0.343,
+   "pnl": 14.06,
+   "t": 2.36,
+   "days_up": 27,
+   "first_half_usd_day": 0.456,
+   "second_half_usd_day": 0.235,
+   "first_half_t": 2.89,
+   "second_half_t": 0.97,
+   "last10_usd": 1.04,
+   "last10_bets": 45,
+   "max_drawdown": 2.65,
+   "id": 437346,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "edge>=0.00"
+    ],
+    "family": "edge",
+    "side": "YES",
+    "band_c": [
+     50,
+     70
+    ],
+    "minutes": [
+     8,
+     14
+    ]
+   },
+   "rule_text": "SOL YES min 8-14 ask 50-69c if edge>=0.00",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 225,
+    "cents_per_bet": 6.25,
+    "usd_per_day": 0.343,
+    "t": 2.36,
+    "first_half_usd_day": 0.456,
+    "second_half_usd_day": 0.235,
+    "last10_usd": 1.04
+   },
+   "overlap_with_live_set": 0.29,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 120,
+   "bets_per_day": 2.93,
+   "cents_per_bet": 7.97,
+   "usd_per_day": 0.233,
+   "pnl": 9.56,
+   "t": 2.21,
+   "days_up": 24,
+   "first_half_usd_day": 0.259,
+   "second_half_usd_day": 0.208,
+   "first_half_t": 1.8,
+   "second_half_t": 1.33,
+   "last10_usd": 1.41,
+   "last10_bets": 20,
+   "max_drawdown": 1.9,
+   "id": 1120031,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "kl1<-0.02",
+     "edge>=0.03"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     30,
+     70
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 30-69c if kl1<-0.02 & edge>=0.03",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 120,
+    "cents_per_bet": 7.97,
+    "usd_per_day": 0.233,
+    "t": 2.21,
+    "first_half_usd_day": 0.259,
+    "second_half_usd_day": 0.208,
+    "last10_usd": 1.41
+   },
+   "overlap_with_live_set": 0.63,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 164,
+   "bets_per_day": 4.0,
+   "cents_per_bet": 5.31,
+   "usd_per_day": 0.212,
+   "pnl": 8.71,
+   "t": 2.11,
+   "days_up": 32,
+   "first_half_usd_day": 0.295,
+   "second_half_usd_day": 0.134,
+   "first_half_t": 2.37,
+   "second_half_t": 0.85,
+   "last10_usd": -2.05,
+   "last10_bets": 48,
+   "max_drawdown": 3.38,
+   "id": 1352393,
+   "rule": {
+    "coin": "KXZEC15M",
+    "kind": "single",
+    "cond": [
+     "lag1>=2"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     7
+    ]
+   },
+   "rule_text": "ZEC NO min 1-7 ask 70-95c if lag1>=2",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 164,
+    "cents_per_bet": 5.31,
+    "usd_per_day": 0.212,
+    "t": 2.11,
+    "first_half_usd_day": 0.295,
+    "second_half_usd_day": 0.134,
+    "last10_usd": -2.05
+   },
+   "overlap_with_live_set": 0.02,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 164,
+   "bets_per_day": 4.0,
+   "cents_per_bet": 5.31,
+   "usd_per_day": 0.212,
+   "pnl": 8.71,
+   "t": 2.11,
+   "days_up": 32,
+   "first_half_usd_day": 0.295,
+   "second_half_usd_day": 0.134,
+   "first_half_t": 2.37,
+   "second_half_t": 0.85,
+   "last10_usd": -2.05,
+   "last10_bets": 48,
+   "max_drawdown": 3.38,
+   "id": 1349225,
+   "rule": {
+    "coin": "KXZEC15M",
+    "kind": "single",
+    "cond": [
+     "lag1[2,inf)"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     7
+    ]
+   },
+   "rule_text": "ZEC NO min 1-7 ask 70-95c if lag1[2,inf)",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 164,
+    "cents_per_bet": 5.31,
+    "usd_per_day": 0.212,
+    "t": 2.11,
+    "first_half_usd_day": 0.295,
+    "second_half_usd_day": 0.134,
+    "last10_usd": -2.05
+   },
+   "overlap_with_live_set": 0.02,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 185,
+   "bets_per_day": 4.51,
+   "cents_per_bet": 3.28,
+   "usd_per_day": 0.148,
+   "pnl": 6.07,
+   "t": 1.94,
+   "days_up": 28,
+   "first_half_usd_day": 0.243,
+   "second_half_usd_day": 0.057,
+   "first_half_t": 2.61,
+   "second_half_t": 0.48,
+   "last10_usd": -1.14,
+   "last10_bets": 44,
+   "max_drawdown": 2.49,
+   "id": 364369,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "btc3[-0.5,0.5)"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     4,
+     6
+    ]
+   },
+   "rule_text": "SOL NO min 4-6 ask 85-95c if btc3[-0.5,0.5)",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 185,
+    "cents_per_bet": 3.28,
+    "usd_per_day": 0.148,
+    "t": 1.94,
+    "first_half_usd_day": 0.243,
+    "second_half_usd_day": 0.057,
+    "last10_usd": -1.14
+   },
+   "overlap_with_live_set": 0.09,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 328,
+   "bets_per_day": 8.0,
+   "cents_per_bet": 3.68,
+   "usd_per_day": 0.295,
+   "pnl": 12.08,
+   "t": 1.58,
+   "days_up": 27,
+   "first_half_usd_day": 0.613,
+   "second_half_usd_day": -0.008,
+   "first_half_t": 2.66,
+   "second_half_t": -0.03,
+   "last10_usd": 0.2,
+   "last10_bets": 76,
+   "max_drawdown": 3.57,
+   "id": 1042869,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "single",
+    "cond": [
+     "kl3>=-0.02"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     2,
+     5
+    ]
+   },
+   "rule_text": "NEAR NO min 2-5 ask 70-95c if kl3>=-0.02",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 328,
+    "cents_per_bet": 3.68,
+    "usd_per_day": 0.295,
+    "t": 1.58,
+    "first_half_usd_day": 0.613,
+    "second_half_usd_day": -0.008,
+    "last10_usd": 0.2
+   },
+   "overlap_with_live_set": 0.16,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 123,
+   "bets_per_day": 3.0,
+   "cents_per_bet": 6.26,
+   "usd_per_day": 0.188,
+   "pnl": 7.7,
+   "t": 1.58,
+   "days_up": 22,
+   "first_half_usd_day": 0.364,
+   "second_half_usd_day": 0.02,
+   "first_half_t": 2.24,
+   "second_half_t": 0.12,
+   "last10_usd": 0.0,
+   "last10_bets": 20,
+   "max_drawdown": 2.11,
+   "id": 437610,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "edge>=0.01"
+    ],
+    "family": "edge",
+    "side": "YES",
+    "band_c": [
+     50,
+     70
+    ],
+    "minutes": [
+     8,
+     14
+    ]
+   },
+   "rule_text": "SOL YES min 8-14 ask 50-69c if edge>=0.01",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 123,
+    "cents_per_bet": 6.26,
+    "usd_per_day": 0.188,
+    "t": 1.58,
+    "first_half_usd_day": 0.364,
+    "second_half_usd_day": 0.02,
+    "last10_usd": 0.0
+   },
+   "overlap_with_live_set": 0.39,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 225,
+   "bets_per_day": 5.49,
+   "cents_per_bet": 3.72,
+   "usd_per_day": 0.204,
+   "pnl": 8.37,
+   "t": 1.49,
+   "days_up": 31,
+   "first_half_usd_day": 0.26,
+   "second_half_usd_day": 0.151,
+   "first_half_t": 1.46,
+   "second_half_t": 0.72,
+   "last10_usd": -1.82,
+   "last10_bets": 67,
+   "max_drawdown": 4.49,
+   "id": 1352396,
+   "rule": {
+    "coin": "KXZEC15M",
+    "kind": "single",
+    "cond": [
+     "lag1>=2"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "ZEC NO min 1-14 ask 70-95c if lag1>=2",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 225,
+    "cents_per_bet": 3.72,
+    "usd_per_day": 0.204,
+    "t": 1.49,
+    "first_half_usd_day": 0.26,
+    "second_half_usd_day": 0.151,
+    "last10_usd": -1.82
+   },
+   "overlap_with_live_set": 0.05,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 225,
+   "bets_per_day": 5.49,
+   "cents_per_bet": 3.72,
+   "usd_per_day": 0.204,
+   "pnl": 8.37,
+   "t": 1.49,
+   "days_up": 31,
+   "first_half_usd_day": 0.26,
+   "second_half_usd_day": 0.151,
+   "first_half_t": 1.46,
+   "second_half_t": 0.72,
+   "last10_usd": -1.82,
+   "last10_bets": 67,
+   "max_drawdown": 4.49,
+   "id": 1349228,
+   "rule": {
+    "coin": "KXZEC15M",
+    "kind": "single",
+    "cond": [
+     "lag1[2,inf)"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "ZEC NO min 1-14 ask 70-95c if lag1[2,inf)",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 225,
+    "cents_per_bet": 3.72,
+    "usd_per_day": 0.204,
+    "t": 1.49,
+    "first_half_usd_day": 0.26,
+    "second_half_usd_day": 0.151,
+    "last10_usd": -1.82
+   },
+   "overlap_with_live_set": 0.05,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 202,
+   "bets_per_day": 4.93,
+   "cents_per_bet": 2.37,
+   "usd_per_day": 0.117,
+   "pnl": 4.79,
+   "t": 0.9,
+   "days_up": 23,
+   "first_half_usd_day": 0.469,
+   "second_half_usd_day": -0.219,
+   "first_half_t": 2.89,
+   "second_half_t": -1.26,
+   "last10_usd": -4.29,
+   "last10_bets": 18,
+   "max_drawdown": 6.77,
+   "id": 437756,
+   "rule": {
+    "coin": "KXSOL15M",
+    "kind": "single",
+    "cond": [
+     "edge>=0.01"
+    ],
+    "family": "edge",
+    "side": "NO",
+    "band_c": [
+     70,
+     85
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "SOL NO min 1-14 ask 70-84c if edge>=0.01",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 202,
+    "cents_per_bet": 2.37,
+    "usd_per_day": 0.117,
+    "t": 0.9,
+    "first_half_usd_day": 0.469,
+    "second_half_usd_day": -0.219,
+    "last10_usd": -4.29
+   },
+   "overlap_with_live_set": 0.35,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 56,
+   "bets_per_day": 1.37,
+   "cents_per_bet": 6.17,
+   "usd_per_day": 0.084,
+   "pnl": 3.45,
+   "t": 6.88,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.09,
+   "first_half_t": 5.1,
+   "second_half_t": 4.67,
+   "last10_usd": 1.03,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 500003,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown[-inf,-2)"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 85-95c if zown[-inf,-2)",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 60,
+    "cents_per_bet": 6.17,
+    "usd_per_day": 0.09,
+    "t": 7.12,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.09,
+    "last10_usd": 1.03
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 56,
+   "bets_per_day": 1.37,
+   "cents_per_bet": 6.17,
+   "usd_per_day": 0.084,
+   "pnl": 3.45,
+   "t": 6.88,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.09,
+   "first_half_t": 5.1,
+   "second_half_t": 4.67,
+   "last10_usd": 1.03,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 501851,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown<-2"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     85,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 85-95c if zown<-2",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 60,
+    "cents_per_bet": 6.17,
+    "usd_per_day": 0.09,
+    "t": 7.12,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.09,
+    "last10_usd": 1.03
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 57,
+   "bets_per_day": 1.39,
+   "cents_per_bet": 6.36,
+   "usd_per_day": 0.088,
+   "pnl": 3.62,
+   "t": 6.41,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.098,
+   "first_half_t": 5.1,
+   "second_half_t": 4.29,
+   "last10_usd": 1.03,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 500039,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown[-inf,-2)"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 70-95c if zown[-inf,-2)",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 61,
+    "cents_per_bet": 6.34,
+    "usd_per_day": 0.094,
+    "t": 6.68,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.098,
+    "last10_usd": 1.03
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 57,
+   "bets_per_day": 1.39,
+   "cents_per_bet": 6.36,
+   "usd_per_day": 0.088,
+   "pnl": 3.62,
+   "t": 6.41,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.098,
+   "first_half_t": 5.1,
+   "second_half_t": 4.29,
+   "last10_usd": 1.03,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 501887,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown<-2"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 70-95c if zown<-2",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 61,
+    "cents_per_bet": 6.34,
+    "usd_per_day": 0.094,
+    "t": 6.68,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.098,
+    "last10_usd": 1.03
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 57,
+   "bets_per_day": 1.39,
+   "cents_per_bet": 6.89,
+   "usd_per_day": 0.096,
+   "pnl": 3.93,
+   "t": 5.91,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.112,
+   "first_half_t": 5.1,
+   "second_half_t": 4.01,
+   "last10_usd": 1.33,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 500051,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown[-inf,-2)"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     5,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 5-95c if zown[-inf,-2)",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 61,
+    "cents_per_bet": 6.85,
+    "usd_per_day": 0.102,
+    "t": 6.2,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.112,
+    "last10_usd": 1.33
+   },
+   "overlap_with_live_set": 0.14,
+   "passes": false
+  },
+  {
+   "days": 41,
+   "bets": 57,
+   "bets_per_day": 1.39,
+   "cents_per_bet": 6.89,
+   "usd_per_day": 0.096,
+   "pnl": 3.93,
+   "t": 5.91,
+   "days_up": 28,
+   "first_half_usd_day": 0.079,
+   "second_half_usd_day": 0.112,
+   "first_half_t": 5.1,
+   "second_half_t": 4.01,
+   "last10_usd": 1.33,
+   "last10_bets": 15,
+   "max_drawdown": 0.0,
+   "id": 501899,
+   "rule": {
+    "coin": "KXXRP15M",
+    "kind": "single",
+    "cond": [
+     "zown<-2"
+    ],
+    "family": "momentum",
+    "side": "NO",
+    "band_c": [
+     5,
+     96
+    ],
+    "minutes": [
+     6,
+     10
+    ]
+   },
+   "rule_text": "XRP NO min 6-10 ask 5-95c if zown<-2",
+   "days_chosen": 40,
+   "full_oos_unconditional": {
+    "bets": 61,
+    "cents_per_bet": 6.85,
+    "usd_per_day": 0.102,
+    "t": 6.2,
+    "first_half_usd_day": 0.091,
+    "second_half_usd_day": 0.112,
+    "last10_usd": 1.33
+   },
+   "overlap_with_live_set": 0.14,
    "passes": false
   }
  ],
  "passing": [
   {
-   "days": 26,
-   "bets": 148,
-   "bets_per_day": 5.69,
-   "cents_per_bet": 7.41,
-   "usd_per_day": 0.422,
-   "pnl": 10.96,
-   "t": 4.71,
-   "days_up": 20,
-   "first_half_usd_day": 0.479,
-   "second_half_usd_day": 0.364,
-   "first_half_t": 4.01,
-   "second_half_t": 2.67,
-   "last10_usd": 4.55,
-   "last10_bets": 45,
-   "max_drawdown": 0.63,
+   "days": 41,
+   "bets": 222,
+   "bets_per_day": 5.41,
+   "cents_per_bet": 7.47,
+   "usd_per_day": 0.404,
+   "pnl": 16.58,
+   "t": 4.91,
+   "days_up": 31,
+   "first_half_usd_day": 0.445,
+   "second_half_usd_day": 0.366,
+   "first_half_t": 4.14,
+   "second_half_t": 2.9,
+   "last10_usd": 5.15,
+   "last10_bets": 39,
+   "max_drawdown": 0.98,
    "id": 1110083,
    "rule": {
     "coin": "KXNEAR15M",
@@ -3246,209 +3429,198 @@
     ]
    },
    "rule_text": "NEAR NO min 1-14 ask 70-95c if btc3<-1 & edge>=0.00",
-   "days_chosen": 26,
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 148,
-    "cents_per_bet": 7.41,
-    "usd_per_day": 0.422,
-    "t": 4.71,
-    "first_half_usd_day": 0.479,
-    "second_half_usd_day": 0.364,
-    "last10_usd": 4.55
+    "bets": 222,
+    "cents_per_bet": 7.47,
+    "usd_per_day": 0.404,
+    "t": 4.91,
+    "first_half_usd_day": 0.445,
+    "second_half_usd_day": 0.366,
+    "last10_usd": 5.15
    },
-   "overlap_with_live_set": 0.28,
+   "overlap_with_live_set": 0.25,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 6.41,
-    "usd_per_day": 0.365,
-    "t": 4.07,
-    "first_half_usd_day": 0.418,
-    "second_half_usd_day": 0.312,
-    "last10_usd": 4.1,
-    "bets": 148,
+    "cents_per_bet": 6.47,
+    "usd_per_day": 0.35,
+    "t": 4.29,
+    "first_half_usd_day": 0.385,
+    "second_half_usd_day": 0.318,
+    "last10_usd": 4.76,
+    "bets": 222,
     "passes": true
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 1337,
-    "cents_per_bet": -0.2,
-    "usd_per_day": -0.102,
-    "t": -0.18,
-    "first_half_usd_day": 0.241,
-    "second_half_usd_day": -0.445
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
    }
   },
   {
-   "days": 26,
-   "bets": 127,
-   "bets_per_day": 4.88,
-   "cents_per_bet": 5.34,
-   "usd_per_day": 0.261,
-   "pnl": 6.78,
-   "t": 3.13,
-   "days_up": 19,
-   "first_half_usd_day": 0.286,
-   "second_half_usd_day": 0.235,
-   "first_half_t": 2.51,
-   "second_half_t": 1.87,
-   "last10_usd": 2.91,
-   "last10_bets": 55,
-   "max_drawdown": 0.6,
-   "id": 364369,
+   "days": 41,
+   "bets": 698,
+   "bets_per_day": 17.02,
+   "cents_per_bet": 6.73,
+   "usd_per_day": 1.146,
+   "pnl": 46.98,
+   "t": 4.15,
+   "days_up": 30,
+   "first_half_usd_day": 0.863,
+   "second_half_usd_day": 1.415,
+   "first_half_t": 2.21,
+   "second_half_t": 3.62,
+   "last10_usd": 11.91,
+   "last10_bets": 137,
+   "max_drawdown": 2.46,
+   "id": 1084041,
    "rule": {
-    "coin": "KXSOL15M",
+    "coin": "KXNEAR15M",
     "kind": "single",
     "cond": [
-     "btc3[-0.5,0.5)"
+     "edge>=0.02"
     ],
-    "family": "leadlag",
+    "family": "edge",
     "side": "NO",
     "band_c": [
-     85,
+     30,
+     70
+    ],
+    "minutes": [
+     2,
+     5
+    ]
+   },
+   "rule_text": "NEAR NO min 2-5 ask 30-69c if edge>=0.02",
+   "days_chosen": 41,
+   "full_oos_unconditional": {
+    "bets": 698,
+    "cents_per_bet": 6.73,
+    "usd_per_day": 1.146,
+    "t": 4.15,
+    "first_half_usd_day": 0.863,
+    "second_half_usd_day": 1.415,
+    "last10_usd": 11.91
+   },
+   "overlap_with_live_set": 0.4,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 5.73,
+    "usd_per_day": 0.976,
+    "t": 3.57,
+    "first_half_usd_day": 0.684,
+    "second_half_usd_day": 1.254,
+    "last10_usd": 10.54,
+    "bets": 698,
+    "passes": true
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2661,
+    "cents_per_bet": 1.24,
+    "usd_per_day": 0.808,
+    "t": 1.56,
+    "first_half_usd_day": 0.284,
+    "second_half_usd_day": 1.306
+   }
+  },
+  {
+   "days": 41,
+   "bets": 161,
+   "bets_per_day": 3.93,
+   "cents_per_bet": 5.36,
+   "usd_per_day": 0.21,
+   "pnl": 8.63,
+   "t": 3.05,
+   "days_up": 32,
+   "first_half_usd_day": 0.179,
+   "second_half_usd_day": 0.241,
+   "first_half_t": 1.58,
+   "second_half_t": 2.87,
+   "last10_usd": 2.83,
+   "last10_bets": 28,
+   "max_drawdown": 1.66,
+   "id": 1110082,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "btc3<-1",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     70,
      96
     ],
     "minutes": [
      4,
-     6
+     13
     ]
    },
-   "rule_text": "SOL NO min 4-6 ask 85-95c if btc3[-0.5,0.5)",
-   "days_chosen": 26,
+   "rule_text": "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
+   "days_chosen": 41,
    "full_oos_unconditional": {
-    "bets": 127,
-    "cents_per_bet": 5.34,
-    "usd_per_day": 0.261,
-    "t": 3.13,
-    "first_half_usd_day": 0.286,
-    "second_half_usd_day": 0.235,
-    "last10_usd": 2.91
+    "bets": 161,
+    "cents_per_bet": 5.36,
+    "usd_per_day": 0.21,
+    "t": 3.05,
+    "first_half_usd_day": 0.179,
+    "second_half_usd_day": 0.241,
+    "last10_usd": 2.83
    },
-   "overlap_with_live_set": 0.09,
+   "overlap_with_live_set": 0.26,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 4.34,
-    "usd_per_day": 0.212,
-    "t": 2.56,
-    "first_half_usd_day": 0.239,
-    "second_half_usd_day": 0.185,
-    "last10_usd": 2.36,
-    "bets": 127,
-    "passes": true
+    "cents_per_bet": 4.36,
+    "usd_per_day": 0.171,
+    "t": 2.48,
+    "first_half_usd_day": 0.134,
+    "second_half_usd_day": 0.206,
+    "last10_usd": 2.55,
+    "bets": 161,
+    "passes": false
    },
-   "early_period": {
-    "days": 28,
-    "bets": 159,
-    "cents_per_bet": 2.62,
-    "usd_per_day": 0.149,
-    "t": 1.16,
-    "first_half_usd_day": 0.278,
-    "second_half_usd_day": 0.019,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
+   "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 353,
-    "cents_per_bet": 1.76,
-    "usd_per_day": 0.239,
-    "t": 1.32,
-    "first_half_usd_day": -0.059,
-    "second_half_usd_day": 0.537
+    "bets": 2005,
+    "cents_per_bet": 0.42,
+    "usd_per_day": 0.203,
+    "t": 0.5,
+    "first_half_usd_day": 0.083,
+    "second_half_usd_day": 0.317
    }
   },
   {
-   "days": 26,
+   "days": 41,
    "bets": 172,
-   "bets_per_day": 6.62,
-   "cents_per_bet": 6.72,
-   "usd_per_day": 0.445,
-   "pnl": 11.56,
-   "t": 3.12,
-   "days_up": 20,
-   "first_half_usd_day": 0.493,
-   "second_half_usd_day": 0.396,
-   "first_half_t": 2.64,
-   "second_half_t": 1.79,
-   "last10_usd": 3.66,
-   "last10_bets": 51,
-   "max_drawdown": 1.17,
-   "id": 437756,
+   "bets_per_day": 4.2,
+   "cents_per_bet": 8.33,
+   "usd_per_day": 0.349,
+   "pnl": 14.32,
+   "t": 2.83,
+   "days_up": 28,
+   "first_half_usd_day": 0.36,
+   "second_half_usd_day": 0.34,
+   "first_half_t": 1.94,
+   "second_half_t": 2.02,
+   "last10_usd": 1.92,
+   "last10_bets": 20,
+   "max_drawdown": 1.56,
+   "id": 922230,
    "rule": {
-    "coin": "KXSOL15M",
+    "coin": "KXBNB15M",
     "kind": "single",
     "cond": [
      "edge>=0.01"
     ],
     "family": "edge",
     "side": "NO",
-    "band_c": [
-     70,
-     85
-    ],
-    "minutes": [
-     1,
-     14
-    ]
-   },
-   "rule_text": "SOL NO min 1-14 ask 70-84c if edge>=0.01",
-   "days_chosen": 26,
-   "full_oos_unconditional": {
-    "bets": 172,
-    "cents_per_bet": 6.72,
-    "usd_per_day": 0.445,
-    "t": 3.12,
-    "first_half_usd_day": 0.493,
-    "second_half_usd_day": 0.396,
-    "last10_usd": 3.66
-   },
-   "overlap_with_live_set": 0.36,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 5.72,
-    "usd_per_day": 0.378,
-    "t": 2.66,
-    "first_half_usd_day": 0.421,
-    "second_half_usd_day": 0.336,
-    "last10_usd": 3.15,
-    "bets": 172,
-    "passes": true
-   },
-   "early_period": "n/a (needs edge-model predictions)",
-   "same_cell_without_condition_oos": {
-    "bets": 1251,
-    "cents_per_bet": -0.41,
-    "usd_per_day": -0.198,
-    "t": -0.32,
-    "first_half_usd_day": -0.696,
-    "second_half_usd_day": 0.299
-   }
-  },
-  {
-   "days": 26,
-   "bets": 154,
-   "bets_per_day": 5.92,
-   "cents_per_bet": 8.26,
-   "usd_per_day": 0.489,
-   "pnl": 12.73,
-   "t": 2.88,
-   "days_up": 19,
-   "first_half_usd_day": 0.452,
-   "second_half_usd_day": 0.527,
-   "first_half_t": 2.51,
-   "second_half_t": 1.79,
-   "last10_usd": 4.17,
-   "last10_bets": 55,
-   "max_drawdown": 1.33,
-   "id": 437346,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "edge>=0.00"
-    ],
-    "family": "edge",
-    "side": "YES",
     "band_c": [
      50,
      70
@@ -3458,370 +3630,54 @@
      14
     ]
    },
-   "rule_text": "SOL YES min 8-14 ask 50-69c if edge>=0.00",
-   "days_chosen": 26,
+   "rule_text": "BNB NO min 8-14 ask 50-69c if edge>=0.01",
+   "days_chosen": 40,
    "full_oos_unconditional": {
-    "bets": 154,
-    "cents_per_bet": 8.26,
-    "usd_per_day": 0.489,
-    "t": 2.88,
-    "first_half_usd_day": 0.452,
-    "second_half_usd_day": 0.527,
-    "last10_usd": 4.17
+    "bets": 180,
+    "cents_per_bet": 8.19,
+    "usd_per_day": 0.36,
+    "t": 2.92,
+    "first_half_usd_day": 0.381,
+    "second_half_usd_day": 0.34,
+    "last10_usd": 1.92
    },
-   "overlap_with_live_set": 0.32,
+   "overlap_with_live_set": 0.0,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 7.26,
-    "usd_per_day": 0.43,
-    "t": 2.55,
-    "first_half_usd_day": 0.385,
-    "second_half_usd_day": 0.476,
-    "last10_usd": 3.62,
-    "bets": 154,
+    "cents_per_bet": 7.33,
+    "usd_per_day": 0.307,
+    "t": 2.5,
+    "first_half_usd_day": 0.315,
+    "second_half_usd_day": 0.3,
+    "last10_usd": 1.72,
+    "bets": 172,
     "passes": true
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 676,
-    "cents_per_bet": -2.59,
-    "usd_per_day": -0.673,
-    "t": -1.28,
-    "first_half_usd_day": -0.741,
-    "second_half_usd_day": -0.605
+    "bets": 1419,
+    "cents_per_bet": -1.49,
+    "usd_per_day": -0.515,
+    "t": -1.1,
+    "first_half_usd_day": -0.753,
+    "second_half_usd_day": -0.288
    }
   },
   {
-   "days": 26,
-   "bets": 118,
-   "bets_per_day": 4.54,
-   "cents_per_bet": 6.86,
-   "usd_per_day": 0.311,
-   "pnl": 8.09,
-   "t": 4.29,
-   "days_up": 22,
-   "first_half_usd_day": 0.286,
-   "second_half_usd_day": 0.337,
-   "first_half_t": 2.63,
-   "second_half_t": 3.36,
-   "last10_usd": 3.58,
-   "last10_bets": 52,
-   "max_drawdown": 0.78,
-   "id": 334671,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "own5[1,2)"
-    ],
-    "family": "momentum",
-    "side": "YES",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     10,
-     12
-    ]
-   },
-   "rule_text": "SOL YES min 10-12 ask 85-95c if own5[1,2)",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 130,
-    "cents_per_bet": 6.98,
-    "usd_per_day": 0.349,
-    "t": 4.89,
-    "first_half_usd_day": 0.361,
-    "second_half_usd_day": 0.337,
-    "last10_usd": 3.58
-   },
-   "overlap_with_live_set": 0.2,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 5.86,
-    "usd_per_day": 0.266,
-    "t": 3.81,
-    "first_half_usd_day": 0.243,
-    "second_half_usd_day": 0.289,
-    "last10_usd": 3.06,
-    "bets": 118,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 127,
-    "cents_per_bet": -0.48,
-    "usd_per_day": -0.022,
-    "t": -0.23,
-    "first_half_usd_day": -0.022,
-    "second_half_usd_day": -0.022,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 484,
-    "cents_per_bet": 1.47,
-    "usd_per_day": 0.274,
-    "t": 1.35,
-    "first_half_usd_day": -0.04,
-    "second_half_usd_day": 0.588
-   }
-  },
-  {
-   "days": 26,
-   "bets": 126,
-   "bets_per_day": 4.85,
-   "cents_per_bet": 6.11,
-   "usd_per_day": 0.296,
-   "pnl": 7.7,
-   "t": 3.43,
-   "days_up": 21,
-   "first_half_usd_day": 0.254,
-   "second_half_usd_day": 0.339,
-   "first_half_t": 1.76,
-   "second_half_t": 3.37,
-   "last10_usd": 3.6,
-   "last10_bets": 52,
-   "max_drawdown": 0.8,
-   "id": 337575,
-   "rule": {
-    "coin": "KXSOL15M",
-    "kind": "single",
-    "cond": [
-     "own5>=1"
-    ],
-    "family": "momentum",
-    "side": "YES",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     10,
-     12
-    ]
-   },
-   "rule_text": "SOL YES min 10-12 ask 85-95c if own5>=1",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 135,
-    "cents_per_bet": 6.29,
-    "usd_per_day": 0.327,
-    "t": 3.83,
-    "first_half_usd_day": 0.315,
-    "second_half_usd_day": 0.339,
-    "last10_usd": 3.6
-   },
-   "overlap_with_live_set": 0.21,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 5.11,
-    "usd_per_day": 0.248,
-    "t": 2.97,
-    "first_half_usd_day": 0.204,
-    "second_half_usd_day": 0.291,
-    "last10_usd": 3.08,
-    "bets": 126,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 135,
-    "cents_per_bet": -1.58,
-    "usd_per_day": -0.076,
-    "t": -0.7,
-    "first_half_usd_day": -0.018,
-    "second_half_usd_day": -0.134,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 484,
-    "cents_per_bet": 1.47,
-    "usd_per_day": 0.274,
-    "t": 1.35,
-    "first_half_usd_day": -0.04,
-    "second_half_usd_day": 0.588
-   }
-  },
-  {
-   "days": 26,
-   "bets": 357,
-   "bets_per_day": 13.73,
-   "cents_per_bet": 4.69,
-   "usd_per_day": 0.644,
-   "pnl": 16.74,
-   "t": 3.26,
-   "days_up": 19,
-   "first_half_usd_day": 0.805,
-   "second_half_usd_day": 0.483,
-   "first_half_t": 2.57,
-   "second_half_t": 1.97,
-   "last10_usd": 5.6,
-   "last10_bets": 137,
-   "max_drawdown": 1.35,
-   "id": 1042865,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "kl3>=-0.02"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "NEAR NO min 1-7 ask 70-95c if kl3>=-0.02",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 391,
-    "cents_per_bet": 4.73,
-    "usd_per_day": 0.711,
-    "t": 3.66,
-    "first_half_usd_day": 0.939,
-    "second_half_usd_day": 0.483,
-    "last10_usd": 5.6
-   },
-   "overlap_with_live_set": 0.16,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 3.69,
-    "usd_per_day": 0.507,
-    "t": 2.59,
-    "first_half_usd_day": 0.675,
-    "second_half_usd_day": 0.338,
-    "last10_usd": 4.23,
-    "bets": 357,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 542,
-    "cents_per_bet": -2.57,
-    "usd_per_day": -0.498,
-    "t": -1.6,
-    "first_half_usd_day": -0.729,
-    "second_half_usd_day": -0.267,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 998,
-    "cents_per_bet": 0.65,
-    "usd_per_day": 0.251,
-    "t": 0.5,
-    "first_half_usd_day": 0.548,
-    "second_half_usd_day": -0.046
-   }
-  },
-  {
-   "days": 26,
-   "bets": 268,
-   "bets_per_day": 10.31,
-   "cents_per_bet": 6.2,
-   "usd_per_day": 0.639,
-   "pnl": 16.61,
-   "t": 3.19,
-   "days_up": 17,
-   "first_half_usd_day": 0.8,
-   "second_half_usd_day": 0.478,
-   "first_half_t": 2.63,
-   "second_half_t": 1.8,
-   "last10_usd": 4.43,
-   "last10_bets": 101,
-   "max_drawdown": 1.56,
-   "id": 1042861,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "kl3>=-0.02"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     4,
-     6
-    ]
-   },
-   "rule_text": "NEAR NO min 4-6 ask 70-95c if kl3>=-0.02",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 295,
-    "cents_per_bet": 6.36,
-    "usd_per_day": 0.722,
-    "t": 3.64,
-    "first_half_usd_day": 0.965,
-    "second_half_usd_day": 0.478,
-    "last10_usd": 4.43
-   },
-   "overlap_with_live_set": 0.18,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 5.2,
-    "usd_per_day": 0.536,
-    "t": 2.69,
-    "first_half_usd_day": 0.699,
-    "second_half_usd_day": 0.373,
-    "last10_usd": 3.42,
-    "bets": 268,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 430,
-    "cents_per_bet": -3.24,
-    "usd_per_day": -0.497,
-    "t": -1.82,
-    "first_half_usd_day": -0.755,
-    "second_half_usd_day": -0.24,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 817,
-    "cents_per_bet": 1.46,
-    "usd_per_day": 0.459,
-    "t": 1.21,
-    "first_half_usd_day": 0.401,
-    "second_half_usd_day": 0.516
-   }
-  },
-  {
-   "days": 26,
-   "bets": 127,
-   "bets_per_day": 4.88,
-   "cents_per_bet": 6.8,
-   "usd_per_day": 0.332,
-   "pnl": 8.63,
-   "t": 2.64,
-   "days_up": 18,
-   "first_half_usd_day": 0.503,
-   "second_half_usd_day": 0.162,
-   "first_half_t": 2.96,
-   "second_half_t": 0.9,
-   "last10_usd": 0.91,
-   "last10_bets": 45,
+   "days": 41,
+   "bets": 196,
+   "bets_per_day": 4.78,
+   "cents_per_bet": 6.09,
+   "usd_per_day": 0.291,
+   "pnl": 11.93,
+   "t": 2.78,
+   "days_up": 29,
+   "first_half_usd_day": 0.416,
+   "second_half_usd_day": 0.172,
+   "first_half_t": 3.23,
+   "second_half_t": 1.06,
+   "last10_usd": 2.82,
+   "last10_bets": 32,
    "max_drawdown": 1.54,
    "id": 1114432,
    "rule": {
@@ -3843,200 +3699,53 @@
     ]
    },
    "rule_text": "NEAR NO min 1-7 ask 70-95c if eth3<-1 & edge>=0.00",
-   "days_chosen": 24,
+   "days_chosen": 39,
    "full_oos_unconditional": {
-    "bets": 134,
-    "cents_per_bet": 6.81,
-    "usd_per_day": 0.351,
-    "t": 2.82,
-    "first_half_usd_day": 0.54,
-    "second_half_usd_day": 0.162,
-    "last10_usd": 0.91
+    "bets": 203,
+    "cents_per_bet": 6.12,
+    "usd_per_day": 0.303,
+    "t": 2.91,
+    "first_half_usd_day": 0.441,
+    "second_half_usd_day": 0.172,
+    "last10_usd": 2.82
    },
-   "overlap_with_live_set": 0.24,
+   "overlap_with_live_set": 0.2,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 5.8,
-    "usd_per_day": 0.283,
-    "t": 2.27,
-    "first_half_usd_day": 0.45,
-    "second_half_usd_day": 0.116,
-    "last10_usd": 0.46,
-    "bets": 127,
+    "cents_per_bet": 5.09,
+    "usd_per_day": 0.243,
+    "t": 2.34,
+    "first_half_usd_day": 0.368,
+    "second_half_usd_day": 0.125,
+    "last10_usd": 2.5,
+    "bets": 196,
     "passes": false
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 998,
-    "cents_per_bet": 0.65,
-    "usd_per_day": 0.251,
-    "t": 0.5,
-    "first_half_usd_day": 0.548,
-    "second_half_usd_day": -0.046
+    "bets": 1531,
+    "cents_per_bet": 1.21,
+    "usd_per_day": 0.454,
+    "t": 1.2,
+    "first_half_usd_day": 0.276,
+    "second_half_usd_day": 0.623
    }
   },
   {
-   "days": 26,
-   "bets": 116,
-   "bets_per_day": 4.46,
-   "cents_per_bet": 5.55,
-   "usd_per_day": 0.248,
-   "pnl": 6.44,
-   "t": 2.63,
-   "days_up": 19,
-   "first_half_usd_day": 0.345,
-   "second_half_usd_day": 0.15,
-   "first_half_t": 2.7,
-   "second_half_t": 1.09,
-   "last10_usd": 2.7,
-   "last10_bets": 40,
-   "max_drawdown": 1.53,
-   "id": 1114434,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "pair",
-    "cond": [
-     "eth3<-1",
-     "edge>=0.00"
-    ],
-    "family": "pair",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     4,
-     13
-    ]
-   },
-   "rule_text": "NEAR NO min 4-13 ask 70-95c if eth3<-1 & edge>=0.00",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 124,
-    "cents_per_bet": 5.64,
-    "usd_per_day": 0.269,
-    "t": 2.89,
-    "first_half_usd_day": 0.387,
-    "second_half_usd_day": 0.15,
-    "last10_usd": 2.7
-   },
-   "overlap_with_live_set": 0.3,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 4.55,
-    "usd_per_day": 0.203,
-    "t": 2.18,
-    "first_half_usd_day": 0.296,
-    "second_half_usd_day": 0.11,
-    "last10_usd": 2.3,
-    "bets": 116,
-    "passes": false
-   },
-   "early_period": "n/a (needs edge-model predictions)",
-   "same_cell_without_condition_oos": {
-    "bets": 1258,
-    "cents_per_bet": -0.02,
-    "usd_per_day": -0.011,
-    "t": -0.02,
-    "first_half_usd_day": -0.029,
-    "second_half_usd_day": 0.007
-   }
-  },
-  {
-   "days": 26,
-   "bets": 338,
-   "bets_per_day": 13.0,
-   "cents_per_bet": 4.76,
-   "usd_per_day": 0.619,
-   "pnl": 16.1,
-   "t": 2.59,
-   "days_up": 19,
-   "first_half_usd_day": 0.775,
-   "second_half_usd_day": 0.464,
-   "first_half_t": 2.46,
-   "second_half_t": 1.27,
-   "last10_usd": 4.37,
-   "last10_bets": 126,
-   "max_drawdown": 2.76,
-   "id": 1042333,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "kl3>=-0.05"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     4,
-     6
-    ]
-   },
-   "rule_text": "NEAR NO min 4-6 ask 70-95c if kl3>=-0.05",
-   "days_chosen": 24,
-   "full_oos_unconditional": {
-    "bets": 371,
-    "cents_per_bet": 5.18,
-    "usd_per_day": 0.739,
-    "t": 3.06,
-    "first_half_usd_day": 1.013,
-    "second_half_usd_day": 0.464,
-    "last10_usd": 4.37
-   },
-   "overlap_with_live_set": 0.18,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 3.76,
-    "usd_per_day": 0.489,
-    "t": 2.06,
-    "first_half_usd_day": 0.646,
-    "second_half_usd_day": 0.332,
-    "last10_usd": 3.11,
-    "bets": 338,
-    "passes": false
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 538,
-    "cents_per_bet": -2.34,
-    "usd_per_day": -0.45,
-    "t": -1.31,
-    "first_half_usd_day": -0.801,
-    "second_half_usd_day": -0.099,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 817,
-    "cents_per_bet": 1.46,
-    "usd_per_day": 0.459,
-    "t": 1.21,
-    "first_half_usd_day": 0.401,
-    "second_half_usd_day": 0.516
-   }
-  },
-  {
-   "days": 26,
-   "bets": 161,
-   "bets_per_day": 6.19,
-   "cents_per_bet": 5.9,
-   "usd_per_day": 0.366,
-   "pnl": 9.5,
-   "t": 2.89,
-   "days_up": 17,
-   "first_half_usd_day": 0.522,
-   "second_half_usd_day": 0.209,
-   "first_half_t": 3.37,
-   "second_half_t": 1.06,
-   "last10_usd": 2.2,
-   "last10_bets": 62,
+   "days": 41,
+   "bets": 253,
+   "bets_per_day": 6.17,
+   "cents_per_bet": 5.49,
+   "usd_per_day": 0.339,
+   "pnl": 13.9,
+   "t": 3.31,
+   "days_up": 27,
+   "first_half_usd_day": 0.434,
+   "second_half_usd_day": 0.249,
+   "first_half_t": 3.25,
+   "second_half_t": 1.6,
+   "last10_usd": 3.51,
+   "last10_bets": 45,
    "max_drawdown": 1.48,
    "id": 1114435,
    "rule": {
@@ -4058,54 +3767,121 @@
     ]
    },
    "rule_text": "NEAR NO min 1-14 ask 70-95c if eth3<-1 & edge>=0.00",
-   "days_chosen": 23,
+   "days_chosen": 38,
    "full_oos_unconditional": {
-    "bets": 174,
-    "cents_per_bet": 6.32,
-    "usd_per_day": 0.423,
-    "t": 3.36,
-    "first_half_usd_day": 0.638,
-    "second_half_usd_day": 0.209,
-    "last10_usd": 2.2
+    "bets": 266,
+    "cents_per_bet": 5.79,
+    "usd_per_day": 0.376,
+    "t": 3.67,
+    "first_half_usd_day": 0.509,
+    "second_half_usd_day": 0.249,
+    "last10_usd": 3.51
    },
-   "overlap_with_live_set": 0.28,
+   "overlap_with_live_set": 0.25,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 4.9,
-    "usd_per_day": 0.304,
-    "t": 2.43,
-    "first_half_usd_day": 0.459,
-    "second_half_usd_day": 0.148,
-    "last10_usd": 1.58,
-    "bets": 161,
-    "passes": false
+    "cents_per_bet": 4.49,
+    "usd_per_day": 0.277,
+    "t": 2.74,
+    "first_half_usd_day": 0.374,
+    "second_half_usd_day": 0.185,
+    "last10_usd": 3.06,
+    "bets": 253,
+    "passes": true
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 1337,
-    "cents_per_bet": -0.2,
-    "usd_per_day": -0.102,
-    "t": -0.18,
-    "first_half_usd_day": 0.241,
-    "second_half_usd_day": -0.445
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
    }
   },
   {
-   "days": 26,
-   "bets": 103,
-   "bets_per_day": 3.96,
-   "cents_per_bet": 7.59,
-   "usd_per_day": 0.301,
-   "pnl": 7.82,
-   "t": 3.43,
-   "days_up": 17,
-   "first_half_usd_day": 0.263,
-   "second_half_usd_day": 0.338,
-   "first_half_t": 2.32,
-   "second_half_t": 2.46,
-   "last10_usd": 3.85,
-   "last10_bets": 37,
-   "max_drawdown": 0.74,
+   "days": 41,
+   "bets": 108,
+   "bets_per_day": 2.63,
+   "cents_per_bet": 11.7,
+   "usd_per_day": 0.308,
+   "pnl": 12.64,
+   "t": 3.3,
+   "days_up": 25,
+   "first_half_usd_day": 0.326,
+   "second_half_usd_day": 0.291,
+   "first_half_t": 2.11,
+   "second_half_t": 2.6,
+   "last10_usd": 1.13,
+   "last10_bets": 13,
+   "max_drawdown": 0.94,
+   "id": 922234,
+   "rule": {
+    "coin": "KXBNB15M",
+    "kind": "single",
+    "cond": [
+     "edge>=0.01"
+    ],
+    "family": "edge",
+    "side": "NO",
+    "band_c": [
+     50,
+     70
+    ],
+    "minutes": [
+     10,
+     14
+    ]
+   },
+   "rule_text": "BNB NO min 10-14 ask 50-69c if edge>=0.01",
+   "days_chosen": 38,
+   "full_oos_unconditional": {
+    "bets": 119,
+    "cents_per_bet": 11.9,
+    "usd_per_day": 0.345,
+    "t": 3.62,
+    "first_half_usd_day": 0.402,
+    "second_half_usd_day": 0.291,
+    "last10_usd": 1.13
+   },
+   "overlap_with_live_set": 0.0,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 10.7,
+    "usd_per_day": 0.282,
+    "t": 3.06,
+    "first_half_usd_day": 0.301,
+    "second_half_usd_day": 0.264,
+    "last10_usd": 1.0,
+    "bets": 108,
+    "passes": true
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 995,
+    "cents_per_bet": -2.57,
+    "usd_per_day": -0.623,
+    "t": -1.58,
+    "first_half_usd_day": -0.599,
+    "second_half_usd_day": -0.645
+   }
+  },
+  {
+   "days": 41,
+   "bets": 163,
+   "bets_per_day": 3.98,
+   "cents_per_bet": 7.09,
+   "usd_per_day": 0.282,
+   "pnl": 11.56,
+   "t": 3.54,
+   "days_up": 28,
+   "first_half_usd_day": 0.314,
+   "second_half_usd_day": 0.251,
+   "first_half_t": 2.94,
+   "second_half_t": 2.1,
+   "last10_usd": 3.95,
+   "last10_bets": 31,
+   "max_drawdown": 1.04,
    "id": 1110080,
    "rule": {
     "coin": "KXNEAR15M",
@@ -4126,213 +3902,134 @@
     ]
    },
    "rule_text": "NEAR NO min 1-7 ask 70-95c if btc3<-1 & edge>=0.00",
-   "days_chosen": 22,
+   "days_chosen": 37,
    "full_oos_unconditional": {
-    "bets": 119,
-    "cents_per_bet": 8.44,
-    "usd_per_day": 0.386,
-    "t": 4.43,
-    "first_half_usd_day": 0.434,
-    "second_half_usd_day": 0.338,
-    "last10_usd": 3.85
+    "bets": 179,
+    "cents_per_bet": 7.7,
+    "usd_per_day": 0.336,
+    "t": 4.21,
+    "first_half_usd_day": 0.425,
+    "second_half_usd_day": 0.251,
+    "last10_usd": 3.95
    },
-   "overlap_with_live_set": 0.23,
+   "overlap_with_live_set": 0.19,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 6.59,
-    "usd_per_day": 0.261,
-    "t": 3.01,
-    "first_half_usd_day": 0.227,
-    "second_half_usd_day": 0.296,
-    "last10_usd": 3.48,
-    "bets": 103,
+    "cents_per_bet": 6.09,
+    "usd_per_day": 0.242,
+    "t": 3.08,
+    "first_half_usd_day": 0.274,
+    "second_half_usd_day": 0.212,
+    "last10_usd": 3.64,
+    "bets": 163,
     "passes": true
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 998,
-    "cents_per_bet": 0.65,
-    "usd_per_day": 0.251,
-    "t": 0.5,
-    "first_half_usd_day": 0.548,
-    "second_half_usd_day": -0.046
+    "bets": 1531,
+    "cents_per_bet": 1.21,
+    "usd_per_day": 0.454,
+    "t": 1.2,
+    "first_half_usd_day": 0.276,
+    "second_half_usd_day": 0.623
    }
   },
   {
-   "days": 26,
-   "bets": 433,
-   "bets_per_day": 16.65,
-   "cents_per_bet": 4.92,
-   "usd_per_day": 0.82,
-   "pnl": 21.32,
-   "t": 3.17,
-   "days_up": 16,
-   "first_half_usd_day": 0.474,
-   "second_half_usd_day": 1.166,
-   "first_half_t": 1.29,
-   "second_half_t": 3.31,
-   "last10_usd": 10.51,
-   "last10_bets": 181,
-   "max_drawdown": 3.48,
-   "id": 1022797,
+   "days": 41,
+   "bets": 223,
+   "bets_per_day": 5.44,
+   "cents_per_bet": 5.56,
+   "usd_per_day": 0.302,
+   "pnl": 12.39,
+   "t": 2.93,
+   "days_up": 26,
+   "first_half_usd_day": 0.357,
+   "second_half_usd_day": 0.25,
+   "first_half_t": 2.65,
+   "second_half_t": 1.59,
+   "last10_usd": 3.5,
+   "last10_bets": 71,
+   "max_drawdown": 1.29,
+   "id": 1035157,
    "rule": {
     "coin": "KXNEAR15M",
     "kind": "single",
     "cond": [
-     "eth3>=-0.5"
+     "kl1[-0.05,-0.02)"
     ],
     "family": "leadlag",
     "side": "NO",
     "band_c": [
      70,
-     96
+     85
     ],
     "minutes": [
      4,
      6
     ]
    },
-   "rule_text": "NEAR NO min 4-6 ask 70-95c if eth3>=-0.5",
-   "days_chosen": 22,
+   "rule_text": "NEAR NO min 4-6 ask 70-84c if kl1[-0.05,-0.02)",
+   "days_chosen": 37,
    "full_oos_unconditional": {
-    "bets": 516,
-    "cents_per_bet": 5.22,
-    "usd_per_day": 1.035,
-    "t": 4.1,
-    "first_half_usd_day": 0.904,
-    "second_half_usd_day": 1.166,
-    "last10_usd": 10.51
+    "bets": 251,
+    "cents_per_bet": 6.08,
+    "usd_per_day": 0.372,
+    "t": 3.52,
+    "first_half_usd_day": 0.5,
+    "second_half_usd_day": 0.25,
+    "last10_usd": 3.5
    },
-   "overlap_with_live_set": 0.14,
+   "overlap_with_live_set": 0.13,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 3.92,
-    "usd_per_day": 0.653,
-    "t": 2.55,
-    "first_half_usd_day": 0.328,
-    "second_half_usd_day": 0.979,
-    "last10_usd": 8.7,
-    "bets": 433,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 653,
-    "cents_per_bet": -2.16,
-    "usd_per_day": -0.504,
-    "t": -1.57,
-    "first_half_usd_day": -0.946,
-    "second_half_usd_day": -0.061,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 817,
-    "cents_per_bet": 1.46,
-    "usd_per_day": 0.459,
-    "t": 1.21,
-    "first_half_usd_day": 0.401,
-    "second_half_usd_day": 0.516
-   }
-  },
-  {
-   "days": 26,
-   "bets": 396,
-   "bets_per_day": 15.23,
-   "cents_per_bet": 4.31,
-   "usd_per_day": 0.656,
-   "pnl": 17.06,
-   "t": 2.84,
-   "days_up": 17,
-   "first_half_usd_day": 0.728,
-   "second_half_usd_day": 0.584,
-   "first_half_t": 2.54,
-   "second_half_t": 1.57,
-   "last10_usd": 7.43,
-   "last10_bets": 167,
-   "max_drawdown": 2.06,
-   "id": 1042337,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "kl3>=-0.05"
-    ],
-    "family": "leadlag",
-    "side": "NO",
-    "band_c": [
-     70,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "NEAR NO min 1-7 ask 70-95c if kl3>=-0.05",
-   "days_chosen": 22,
-   "full_oos_unconditional": {
-    "bets": 474,
-    "cents_per_bet": 4.22,
-    "usd_per_day": 0.769,
-    "t": 3.18,
-    "first_half_usd_day": 0.954,
-    "second_half_usd_day": 0.584,
-    "last10_usd": 7.43
-   },
-   "overlap_with_live_set": 0.16,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 3.31,
-    "usd_per_day": 0.504,
-    "t": 2.21,
-    "first_half_usd_day": 0.597,
-    "second_half_usd_day": 0.411,
-    "last10_usd": 5.76,
-    "bets": 396,
+    "cents_per_bet": 4.56,
+    "usd_per_day": 0.248,
+    "t": 2.42,
+    "first_half_usd_day": 0.31,
+    "second_half_usd_day": 0.188,
+    "last10_usd": 2.79,
+    "bets": 223,
     "passes": false
    },
    "early_period": {
     "days": 28,
-    "bets": 652,
-    "cents_per_bet": -1.86,
-    "usd_per_day": -0.432,
-    "t": -1.18,
-    "first_half_usd_day": -0.84,
-    "second_half_usd_day": -0.024,
+    "bets": 184,
+    "cents_per_bet": -0.31,
+    "usd_per_day": -0.02,
+    "t": -0.1,
+    "first_half_usd_day": -0.058,
+    "second_half_usd_day": 0.018,
     "span": [
      "2026-10-02",
      "2026-10-29"
     ]
    },
    "same_cell_without_condition_oos": {
-    "bets": 998,
-    "cents_per_bet": 0.65,
-    "usd_per_day": 0.251,
-    "t": 0.5,
-    "first_half_usd_day": 0.548,
-    "second_half_usd_day": -0.046
+    "bets": 1062,
+    "cents_per_bet": 1.33,
+    "usd_per_day": 0.346,
+    "t": 1.18,
+    "first_half_usd_day": 0.267,
+    "second_half_usd_day": 0.421
    }
   },
   {
-   "days": 26,
-   "bets": 146,
-   "bets_per_day": 5.62,
-   "cents_per_bet": 8.12,
-   "usd_per_day": 0.456,
-   "pnl": 11.85,
-   "t": 2.72,
-   "days_up": 17,
-   "first_half_usd_day": 0.454,
-   "second_half_usd_day": 0.458,
-   "first_half_t": 2.54,
-   "second_half_t": 1.57,
-   "last10_usd": 5.47,
-   "last10_bets": 80,
-   "max_drawdown": 2.11,
-   "id": 922496,
+   "days": 41,
+   "bets": 125,
+   "bets_per_day": 3.05,
+   "cents_per_bet": 10.32,
+   "usd_per_day": 0.315,
+   "pnl": 12.9,
+   "t": 2.54,
+   "days_up": 20,
+   "first_half_usd_day": 0.38,
+   "second_half_usd_day": 0.253,
+   "first_half_t": 2.35,
+   "second_half_t": 1.33,
+   "last10_usd": 0.17,
+   "last10_bets": 10,
+   "max_drawdown": 2.37,
+   "id": 922495,
    "rule": {
     "coin": "KXBNB15M",
     "kind": "single",
@@ -4346,138 +4043,59 @@
      70
     ],
     "minutes": [
-     1,
-     14
+     4,
+     13
     ]
    },
-   "rule_text": "BNB NO min 1-14 ask 50-69c if edge>=0.02",
-   "days_chosen": 22,
+   "rule_text": "BNB NO min 4-13 ask 50-69c if edge>=0.02",
+   "days_chosen": 36,
    "full_oos_unconditional": {
-    "bets": 159,
-    "cents_per_bet": 9.09,
-    "usd_per_day": 0.556,
-    "t": 3.21,
-    "first_half_usd_day": 0.654,
-    "second_half_usd_day": 0.458,
-    "last10_usd": 5.47
+    "bets": 140,
+    "cents_per_bet": 11.6,
+    "usd_per_day": 0.396,
+    "t": 3.07,
+    "first_half_usd_day": 0.547,
+    "second_half_usd_day": 0.253,
+    "last10_usd": 0.17
    },
    "overlap_with_live_set": 0.0,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 7.12,
-    "usd_per_day": 0.4,
-    "t": 2.38,
-    "first_half_usd_day": 0.424,
-    "second_half_usd_day": 0.375,
-    "last10_usd": 4.67,
-    "bets": 146,
+    "cents_per_bet": 9.32,
+    "usd_per_day": 0.284,
+    "t": 2.33,
+    "first_half_usd_day": 0.347,
+    "second_half_usd_day": 0.224,
+    "last10_usd": 0.07,
+    "bets": 125,
     "passes": false
    },
    "early_period": "n/a (needs edge-model predictions)",
    "same_cell_without_condition_oos": {
-    "bets": 1948,
-    "cents_per_bet": -1.52,
-    "usd_per_day": -1.142,
-    "t": -1.1,
-    "first_half_usd_day": -1.273,
-    "second_half_usd_day": -1.01
+    "bets": 2308,
+    "cents_per_bet": -0.94,
+    "usd_per_day": -0.53,
+    "t": -0.84,
+    "first_half_usd_day": -0.834,
+    "second_half_usd_day": -0.241
    }
   },
   {
-   "days": 26,
-   "bets": 105,
-   "bets_per_day": 4.04,
-   "cents_per_bet": 5.17,
-   "usd_per_day": 0.209,
-   "pnl": 5.42,
-   "t": 3.5,
-   "days_up": 17,
-   "first_half_usd_day": 0.148,
-   "second_half_usd_day": 0.269,
-   "first_half_t": 1.89,
-   "second_half_t": 3.0,
-   "last10_usd": 2.86,
-   "last10_bets": 46,
-   "max_drawdown": 0.36,
-   "id": 982637,
-   "rule": {
-    "coin": "KXNEAR15M",
-    "kind": "single",
-    "cond": [
-     "own5>=-0.5"
-    ],
-    "family": "momentum",
-    "side": "NO",
-    "band_c": [
-     85,
-     96
-    ],
-    "minutes": [
-     1,
-     7
-    ]
-   },
-   "rule_text": "NEAR NO min 1-7 ask 85-95c if own5>=-0.5",
-   "days_chosen": 21,
-   "full_oos_unconditional": {
-    "bets": 137,
-    "cents_per_bet": 5.75,
-    "usd_per_day": 0.303,
-    "t": 4.82,
-    "first_half_usd_day": 0.337,
-    "second_half_usd_day": 0.269,
-    "last10_usd": 2.86
-   },
-   "overlap_with_live_set": 0.07,
-   "passes": true,
-   "with_1c_extra_cost": {
-    "cents_per_bet": 4.17,
-    "usd_per_day": 0.168,
-    "t": 2.83,
-    "first_half_usd_day": 0.114,
-    "second_half_usd_day": 0.222,
-    "last10_usd": 2.4,
-    "bets": 105,
-    "passes": true
-   },
-   "early_period": {
-    "days": 28,
-    "bets": 137,
-    "cents_per_bet": -2.63,
-    "usd_per_day": -0.129,
-    "t": -0.85,
-    "first_half_usd_day": -0.158,
-    "second_half_usd_day": -0.1,
-    "span": [
-     "2026-10-02",
-     "2026-10-29"
-    ]
-   },
-   "same_cell_without_condition_oos": {
-    "bets": 528,
-    "cents_per_bet": 2.11,
-    "usd_per_day": 0.429,
-    "t": 2.31,
-    "first_half_usd_day": 0.561,
-    "second_half_usd_day": 0.296
-   }
-  },
-  {
-   "days": 26,
-   "bets": 300,
-   "bets_per_day": 11.54,
-   "cents_per_bet": 6.1,
-   "usd_per_day": 0.704,
-   "pnl": 18.31,
-   "t": 4.09,
-   "days_up": 17,
-   "first_half_usd_day": 0.725,
-   "second_half_usd_day": 0.683,
-   "first_half_t": 2.73,
-   "second_half_t": 2.98,
-   "last10_usd": 6.7,
-   "last10_bets": 151,
-   "max_drawdown": 0.59,
+   "days": 41,
+   "bets": 503,
+   "bets_per_day": 12.27,
+   "cents_per_bet": 5.14,
+   "usd_per_day": 0.63,
+   "pnl": 25.83,
+   "t": 3.84,
+   "days_up": 26,
+   "first_half_usd_day": 0.748,
+   "second_half_usd_day": 0.518,
+   "first_half_t": 3.63,
+   "second_half_t": 2.03,
+   "last10_usd": 8.85,
+   "last10_bets": 144,
+   "max_drawdown": 2.2,
    "id": 1035209,
    "rule": {
     "coin": "KXNEAR15M",
@@ -4497,26 +4115,26 @@
     ]
    },
    "rule_text": "NEAR NO min 1-7 ask 70-95c if kl1[-0.05,-0.02)",
-   "days_chosen": 20,
+   "days_chosen": 35,
    "full_oos_unconditional": {
-    "bets": 398,
-    "cents_per_bet": 6.12,
-    "usd_per_day": 0.937,
-    "t": 5.45,
-    "first_half_usd_day": 1.191,
-    "second_half_usd_day": 0.683,
-    "last10_usd": 6.7
+    "bets": 601,
+    "cents_per_bet": 5.31,
+    "usd_per_day": 0.778,
+    "t": 4.67,
+    "first_half_usd_day": 1.051,
+    "second_half_usd_day": 0.518,
+    "last10_usd": 8.85
    },
-   "overlap_with_live_set": 0.12,
+   "overlap_with_live_set": 0.11,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 5.1,
-    "usd_per_day": 0.589,
-    "t": 3.49,
+    "cents_per_bet": 4.14,
+    "usd_per_day": 0.507,
+    "t": 3.13,
     "first_half_usd_day": 0.644,
-    "second_half_usd_day": 0.534,
-    "last10_usd": 5.19,
-    "bets": 300,
+    "second_half_usd_day": 0.378,
+    "last10_usd": 7.41,
+    "bets": 503,
     "passes": true
    },
    "early_period": {
@@ -4533,29 +4151,29 @@
     ]
    },
    "same_cell_without_condition_oos": {
-    "bets": 998,
-    "cents_per_bet": 0.65,
-    "usd_per_day": 0.251,
-    "t": 0.5,
-    "first_half_usd_day": 0.548,
-    "second_half_usd_day": -0.046
+    "bets": 1531,
+    "cents_per_bet": 1.21,
+    "usd_per_day": 0.454,
+    "t": 1.2,
+    "first_half_usd_day": 0.276,
+    "second_half_usd_day": 0.623
    }
   },
   {
-   "days": 26,
-   "bets": 196,
-   "bets_per_day": 7.54,
-   "cents_per_bet": 5.57,
-   "usd_per_day": 0.42,
-   "pnl": 10.93,
-   "t": 2.63,
-   "days_up": 15,
-   "first_half_usd_day": 0.339,
-   "second_half_usd_day": 0.501,
-   "first_half_t": 1.63,
-   "second_half_t": 2.01,
-   "last10_usd": 5.67,
-   "last10_bets": 93,
+   "days": 41,
+   "bets": 320,
+   "bets_per_day": 7.8,
+   "cents_per_bet": 5.26,
+   "usd_per_day": 0.41,
+   "pnl": 16.82,
+   "t": 3.44,
+   "days_up": 26,
+   "first_half_usd_day": 0.449,
+   "second_half_usd_day": 0.374,
+   "first_half_t": 2.56,
+   "second_half_t": 2.26,
+   "last10_usd": 4.24,
+   "last10_bets": 89,
    "max_drawdown": 1.4,
    "id": 1035205,
    "rule": {
@@ -4576,27 +4194,27 @@
     ]
    },
    "rule_text": "NEAR NO min 4-6 ask 70-95c if kl1[-0.05,-0.02)",
-   "days_chosen": 20,
+   "days_chosen": 35,
    "full_oos_unconditional": {
-    "bets": 263,
-    "cents_per_bet": 6.0,
-    "usd_per_day": 0.607,
-    "t": 3.54,
-    "first_half_usd_day": 0.712,
-    "second_half_usd_day": 0.501,
-    "last10_usd": 5.67
+    "bets": 387,
+    "cents_per_bet": 5.6,
+    "usd_per_day": 0.529,
+    "t": 4.18,
+    "first_half_usd_day": 0.691,
+    "second_half_usd_day": 0.374,
+    "last10_usd": 4.24
    },
-   "overlap_with_live_set": 0.11,
+   "overlap_with_live_set": 0.1,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 4.57,
-    "usd_per_day": 0.345,
-    "t": 2.21,
-    "first_half_usd_day": 0.277,
-    "second_half_usd_day": 0.412,
-    "last10_usd": 4.74,
-    "bets": 196,
-    "passes": false
+    "cents_per_bet": 4.26,
+    "usd_per_day": 0.332,
+    "t": 2.84,
+    "first_half_usd_day": 0.378,
+    "second_half_usd_day": 0.288,
+    "last10_usd": 3.35,
+    "bets": 320,
+    "passes": true
    },
    "early_period": {
     "days": 28,
@@ -4612,36 +4230,36 @@
     ]
    },
    "same_cell_without_condition_oos": {
-    "bets": 817,
-    "cents_per_bet": 1.46,
-    "usd_per_day": 0.459,
-    "t": 1.21,
-    "first_half_usd_day": 0.401,
-    "second_half_usd_day": 0.516
+    "bets": 1256,
+    "cents_per_bet": 1.58,
+    "usd_per_day": 0.483,
+    "t": 1.65,
+    "first_half_usd_day": 0.385,
+    "second_half_usd_day": 0.576
    }
   },
   {
-   "days": 26,
-   "bets": 249,
-   "bets_per_day": 9.58,
-   "cents_per_bet": 7.83,
-   "usd_per_day": 0.75,
-   "pnl": 19.49,
-   "t": 3.59,
-   "days_up": 13,
-   "first_half_usd_day": 0.193,
-   "second_half_usd_day": 1.306,
-   "first_half_t": 1.34,
-   "second_half_t": 3.96,
-   "last10_usd": 13.54,
-   "last10_bets": 159,
-   "max_drawdown": 1.69,
-   "id": 1020421,
+   "days": 41,
+   "bets": 134,
+   "bets_per_day": 3.27,
+   "cents_per_bet": 7.46,
+   "usd_per_day": 0.244,
+   "pnl": 10.0,
+   "t": 3.42,
+   "days_up": 23,
+   "first_half_usd_day": 0.208,
+   "second_half_usd_day": 0.278,
+   "first_half_t": 1.9,
+   "second_half_t": 2.95,
+   "last10_usd": 3.02,
+   "last10_bets": 40,
+   "max_drawdown": 1.11,
+   "id": 1013822,
    "rule": {
     "coin": "KXNEAR15M",
     "kind": "single",
     "cond": [
-     "eth3[-0.5,0.5)"
+     "btc3>=1"
     ],
     "family": "leadlag",
     "side": "NO",
@@ -4650,166 +4268,584 @@
      96
     ],
     "minutes": [
-     4,
-     6
+     7,
+     9
     ]
    },
-   "rule_text": "NEAR NO min 4-6 ask 70-95c if eth3[-0.5,0.5)",
-   "days_chosen": 15,
+   "rule_text": "NEAR NO min 7-9 ask 70-95c if btc3>=1",
+   "days_chosen": 35,
    "full_oos_unconditional": {
-    "bets": 453,
-    "cents_per_bet": 5.99,
-    "usd_per_day": 1.043,
-    "t": 4.08,
-    "first_half_usd_day": 0.78,
-    "second_half_usd_day": 1.306,
-    "last10_usd": 13.54
+    "bets": 152,
+    "cents_per_bet": 8.08,
+    "usd_per_day": 0.299,
+    "t": 4.23,
+    "first_half_usd_day": 0.322,
+    "second_half_usd_day": 0.278,
+    "last10_usd": 3.02
    },
-   "overlap_with_live_set": 0.13,
+   "overlap_with_live_set": 0.14,
    "passes": true,
    "with_1c_extra_cost": {
-    "cents_per_bet": 6.83,
-    "usd_per_day": 0.654,
-    "t": 3.28,
-    "first_half_usd_day": 0.165,
-    "second_half_usd_day": 1.142,
-    "last10_usd": 11.95,
-    "bets": 249,
+    "cents_per_bet": 6.46,
+    "usd_per_day": 0.211,
+    "t": 3.0,
+    "first_half_usd_day": 0.18,
+    "second_half_usd_day": 0.241,
+    "last10_usd": 2.62,
+    "bets": 134,
     "passes": true
    },
    "early_period": {
     "days": 28,
-    "bets": 561,
-    "cents_per_bet": -2.68,
-    "usd_per_day": -0.537,
-    "t": -1.94,
-    "first_half_usd_day": -0.938,
-    "second_half_usd_day": -0.136,
+    "bets": 130,
+    "cents_per_bet": 4.1,
+    "usd_per_day": 0.191,
+    "t": 1.64,
+    "first_half_usd_day": 0.337,
+    "second_half_usd_day": 0.044,
     "span": [
      "2026-10-02",
      "2026-10-29"
     ]
    },
    "same_cell_without_condition_oos": {
-    "bets": 817,
-    "cents_per_bet": 1.46,
-    "usd_per_day": 0.459,
-    "t": 1.21,
-    "first_half_usd_day": 0.401,
-    "second_half_usd_day": 0.516
+    "bets": 1419,
+    "cents_per_bet": -0.65,
+    "usd_per_day": -0.226,
+    "t": -0.85,
+    "first_half_usd_day": -0.188,
+    "second_half_usd_day": -0.262
+   }
+  },
+  {
+   "days": 41,
+   "bets": 118,
+   "bets_per_day": 2.88,
+   "cents_per_bet": 6.49,
+   "usd_per_day": 0.187,
+   "pnl": 7.66,
+   "t": 2.7,
+   "days_up": 20,
+   "first_half_usd_day": 0.155,
+   "second_half_usd_day": 0.217,
+   "first_half_t": 1.53,
+   "second_half_t": 2.26,
+   "last10_usd": 2.58,
+   "last10_bets": 38,
+   "max_drawdown": 1.11,
+   "id": 1010918,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "single",
+    "cond": [
+     "btc3[1,2)"
+    ],
+    "family": "leadlag",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     7,
+     9
+    ]
+   },
+   "rule_text": "NEAR NO min 7-9 ask 70-95c if btc3[1,2)",
+   "days_chosen": 33,
+   "full_oos_unconditional": {
+    "bets": 142,
+    "cents_per_bet": 7.6,
+    "usd_per_day": 0.263,
+    "t": 3.75,
+    "first_half_usd_day": 0.287,
+    "second_half_usd_day": 0.241,
+    "last10_usd": 2.58
+   },
+   "overlap_with_live_set": 0.13,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 5.49,
+    "usd_per_day": 0.158,
+    "t": 2.31,
+    "first_half_usd_day": 0.13,
+    "second_half_usd_day": 0.184,
+    "last10_usd": 2.2,
+    "bets": 118,
+    "passes": false
+   },
+   "early_period": {
+    "days": 28,
+    "bets": 122,
+    "cents_per_bet": 4.82,
+    "usd_per_day": 0.21,
+    "t": 1.84,
+    "first_half_usd_day": 0.343,
+    "second_half_usd_day": 0.077,
+    "span": [
+     "2026-10-02",
+     "2026-10-29"
+    ]
+   },
+   "same_cell_without_condition_oos": {
+    "bets": 1419,
+    "cents_per_bet": -0.65,
+    "usd_per_day": -0.226,
+    "t": -0.85,
+    "first_half_usd_day": -0.188,
+    "second_half_usd_day": -0.262
+   }
+  },
+  {
+   "days": 41,
+   "bets": 743,
+   "bets_per_day": 18.12,
+   "cents_per_bet": 3.5,
+   "usd_per_day": 0.635,
+   "pnl": 26.02,
+   "t": 2.91,
+   "days_up": 23,
+   "first_half_usd_day": 0.468,
+   "second_half_usd_day": 0.794,
+   "first_half_t": 2.5,
+   "second_half_t": 2.04,
+   "last10_usd": 3.84,
+   "last10_bets": 204,
+   "max_drawdown": 2.8,
+   "id": 1083524,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "single",
+    "cond": [
+     "edge>=0.00"
+    ],
+    "family": "edge",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 70-95c if edge>=0.00",
+   "days_chosen": 32,
+   "full_oos_unconditional": {
+    "bets": 945,
+    "cents_per_bet": 3.96,
+    "usd_per_day": 0.914,
+    "t": 3.92,
+    "first_half_usd_day": 1.04,
+    "second_half_usd_day": 0.794,
+    "last10_usd": 3.84
+   },
+   "overlap_with_live_set": 0.24,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 2.5,
+    "usd_per_day": 0.453,
+    "t": 2.14,
+    "first_half_usd_day": 0.345,
+    "second_half_usd_day": 0.557,
+    "last10_usd": 1.8,
+    "bets": 743,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
+   }
+  },
+  {
+   "days": 41,
+   "bets": 606,
+   "bets_per_day": 14.78,
+   "cents_per_bet": 3.58,
+   "usd_per_day": 0.528,
+   "pnl": 21.67,
+   "t": 2.64,
+   "days_up": 26,
+   "first_half_usd_day": 0.294,
+   "second_half_usd_day": 0.751,
+   "first_half_t": 1.22,
+   "second_half_t": 2.38,
+   "last10_usd": 5.38,
+   "last10_bets": 161,
+   "max_drawdown": 2.82,
+   "id": 1102595,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "dmid1<-0.02",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 70-95c if dmid1<-0.02 & edge>=0.00",
+   "days_chosen": 32,
+   "full_oos_unconditional": {
+    "bets": 759,
+    "cents_per_bet": 4.0,
+    "usd_per_day": 0.741,
+    "t": 3.68,
+    "first_half_usd_day": 0.73,
+    "second_half_usd_day": 0.751,
+    "last10_usd": 5.38
+   },
+   "overlap_with_live_set": 0.26,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 2.58,
+    "usd_per_day": 0.381,
+    "t": 1.94,
+    "first_half_usd_day": 0.194,
+    "second_half_usd_day": 0.558,
+    "last10_usd": 3.77,
+    "bets": 606,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
+   }
+  },
+  {
+   "days": 41,
+   "bets": 699,
+   "bets_per_day": 17.05,
+   "cents_per_bet": 3.44,
+   "usd_per_day": 0.586,
+   "pnl": 24.03,
+   "t": 2.77,
+   "days_up": 23,
+   "first_half_usd_day": 0.37,
+   "second_half_usd_day": 0.792,
+   "first_half_t": 2.32,
+   "second_half_t": 2.06,
+   "last10_usd": 4.42,
+   "last10_bets": 203,
+   "max_drawdown": 2.8,
+   "id": 1129219,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "stale=0",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 70-95c if stale=0 & edge>=0.00",
+   "days_chosen": 30,
+   "full_oos_unconditional": {
+    "bets": 936,
+    "cents_per_bet": 3.88,
+    "usd_per_day": 0.886,
+    "t": 3.85,
+    "first_half_usd_day": 0.985,
+    "second_half_usd_day": 0.792,
+    "last10_usd": 4.42
+   },
+   "overlap_with_live_set": 0.24,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 2.44,
+    "usd_per_day": 0.416,
+    "t": 2.03,
+    "first_half_usd_day": 0.267,
+    "second_half_usd_day": 0.557,
+    "last10_usd": 2.39,
+    "bets": 699,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
+   }
+  },
+  {
+   "days": 41,
+   "bets": 651,
+   "bets_per_day": 15.88,
+   "cents_per_bet": 3.57,
+   "usd_per_day": 0.567,
+   "pnl": 23.26,
+   "t": 2.66,
+   "days_up": 20,
+   "first_half_usd_day": 0.316,
+   "second_half_usd_day": 0.807,
+   "first_half_t": 1.54,
+   "second_half_t": 2.21,
+   "last10_usd": 2.88,
+   "last10_bets": 201,
+   "max_drawdown": 2.69,
+   "id": 1128515,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "spread<1.5c",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 70-95c if spread<1.5c & edge>=0.00",
+   "days_chosen": 29,
+   "full_oos_unconditional": {
+    "bets": 885,
+    "cents_per_bet": 4.19,
+    "usd_per_day": 0.904,
+    "t": 3.95,
+    "first_half_usd_day": 1.005,
+    "second_half_usd_day": 0.807,
+    "last10_usd": 2.88
+   },
+   "overlap_with_live_set": 0.23,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 2.57,
+    "usd_per_day": 0.409,
+    "t": 1.98,
+    "first_half_usd_day": 0.234,
+    "second_half_usd_day": 0.575,
+    "last10_usd": 0.87,
+    "bets": 651,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 2122,
+    "cents_per_bet": 0.52,
+    "usd_per_day": 0.269,
+    "t": 0.63,
+    "first_half_usd_day": -0.015,
+    "second_half_usd_day": 0.54
+   }
+  },
+  {
+   "days": 41,
+   "bets": 146,
+   "bets_per_day": 3.56,
+   "cents_per_bet": 10.32,
+   "usd_per_day": 0.367,
+   "pnl": 15.07,
+   "t": 2.57,
+   "days_up": 17,
+   "first_half_usd_day": 0.137,
+   "second_half_usd_day": 0.587,
+   "first_half_t": 1.53,
+   "second_half_t": 2.26,
+   "last10_usd": 9.91,
+   "last10_bets": 65,
+   "max_drawdown": 2.01,
+   "id": 1110084,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "btc3<-1",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     5,
+     96
+    ],
+    "minutes": [
+     1,
+     7
+    ]
+   },
+   "rule_text": "NEAR NO min 1-7 ask 5-95c if btc3<-1 & edge>=0.00",
+   "days_chosen": 22,
+   "full_oos_unconditional": {
+    "bets": 297,
+    "cents_per_bet": 8.95,
+    "usd_per_day": 0.648,
+    "t": 4.12,
+    "first_half_usd_day": 0.656,
+    "second_half_usd_day": 0.64,
+    "last10_usd": 9.91
+   },
+   "overlap_with_live_set": 0.27,
+   "passes": true,
+   "with_1c_extra_cost": {
+    "cents_per_bet": 9.32,
+    "usd_per_day": 0.332,
+    "t": 2.37,
+    "first_half_usd_day": 0.13,
+    "second_half_usd_day": 0.524,
+    "last10_usd": 9.26,
+    "bets": 146,
+    "passes": false
+   },
+   "early_period": "n/a (needs edge-model predictions)",
+   "same_cell_without_condition_oos": {
+    "bets": 3251,
+    "cents_per_bet": 0.69,
+    "usd_per_day": 0.546,
+    "t": 0.86,
+    "first_half_usd_day": -0.095,
+    "second_half_usd_day": 1.156
    }
   }
  ],
  "null_calibration_pass_counts": {
   "sign_flip": [
-   30,
-   30,
-   36,
-   31,
-   2317,
+   2,
+   15,
    14,
-   109,
-   20,
-   17,
-   27
+   11,
+   13,
+   12,
+   33,
+   21,
+   21,
+   96
   ],
   "demeaned_bootstrap": [
-   0,
-   25,
-   0,
-   0,
+   7,
    29,
-   10,
-   146,
-   149,
    6,
-   355
+   4,
+   41,
+   164,
+   145,
+   302,
+   6,
+   32
   ]
  },
  "null_calibration_note": "number of configs passing the single-candidate test in each null run (compare n_passing_configs)",
  "in_sample_best_t_not_a_result": [
   [
-   "SOL NO min 7-9 ask 85-95c if btc1[1,2)",
-   6.36,
-   101
+   "SOL NO min 7-9 ask 85-95c if btc1>=1",
+   6.04,
+   139
   ],
   [
-   "SOL NO min 7-9 ask 85-95c if btc1>=1",
-   6.09,
-   115
+   "SOL NO min 7-9 ask 85-95c if btc1[1,2)",
+   6.03,
+   121
   ],
   [
    "NEAR NO min 1-14 ask 70-95c if btc3<-1 & edge>=0.00",
-   5.97,
-   209
+   5.98,
+   283
   ],
   [
-   "NEAR NO min 4-6 ask 70-95c if eth3>=-0.5",
-   5.69,
-   797
+   "NEAR NO min 8-14 ask 70-95c if dist<-1 & hour12-15",
+   5.44,
+   280
   ],
   [
-   "SOL YES min 10-12 ask 85-95c if own5[1,2)",
-   5.63,
-   172
+   "NEAR NO min 8-14 ask 5-95c if dist<-1 & hour12-15",
+   5.42,
+   281
   ],
   [
    "NEAR NO min 1-7 ask 70-95c if kl1[-0.05,-0.02)",
-   5.52,
-   619
+   5.15,
+   822
   ],
   [
-   "NEAR NO min 4-6 ask 70-95c if eth3[-0.5,0.5)",
+   "NEAR NO min 2-5 ask 30-69c if edge>=0.02",
    5.09,
-   707
+   907
   ],
   [
-   "XRP NO min 4-13 ask 70-95c if fvlag1<-0.02 & hour12-15",
-   5.05,
-   132
+   "NEAR NO min 4-13 ask 70-95c if btc3<-1 & edge>=0.00",
+   4.91,
+   211
   ],
   [
-   "NEAR NO min 1-7 ask 85-95c if own5>=-0.5",
-   5.04,
-   213
+   "NEAR NO min 4-6 ask 70-95c if kl1[-0.05,-0.02)",
+   4.83,
+   529
   ],
   [
-   "NEAR NO min 1-7 ask 70-95c if kl3>=-0.02",
-   5.01,
-   609
+   "BNB NO min 10-14 ask 50-69c if edge>=0.01",
+   4.82,
+   139
   ],
   [
-   "NEAR NO min 4-6 ask 70-95c if kl3>=-0.02",
-   4.97,
-   468
+   "NEAR NO min 1-14 ask 5-95c if btc3<-1 & edge>=0.00",
+   4.76,
+   515
   ],
   [
-   "SOL NO min 1-14 ask 70-84c if edge>=0.01",
-   4.96,
-   285
+   "NEAR NO min 4-6 ask 85-95c if dmid3>=-0.05",
+   4.76,
+   134
   ],
   [
    "NEAR NO min 1-7 ask 70-95c if btc3<-1 & edge>=0.00",
-   4.86,
-   167
+   4.75,
+   227
   ],
   [
-   "BTC NO min 4-6 ask 20-79c if lag1[-2,-1)",
-   4.78,
-   167
+   "NEAR NO min 7-9 ask 70-95c if btc3>=1",
+   4.75,
+   203
   ],
   [
-   "SOL YES min 10-12 ask 85-95c if own5>=1",
-   4.77,
-   179
+   "NEAR NO min 8-14 ask 5-95c if dist<-1 & volreg>=1.25",
+   4.72,
+   123
   ]
  ],
  "in_sample_t_quantiles_configs_with_100_bets": {
-  "0.5": -1.15,
-  "0.9": 0.39,
-  "0.99": 1.69,
-  "0.999": 2.71,
-  "1.0": 6.36
+  "0.5": -1.23,
+  "0.9": 0.42,
+  "0.99": 1.74,
+  "0.999": 2.8,
+  "1.0": 6.04
  },
- "runtime_s": 208
+ "runtime_s": 215
 }

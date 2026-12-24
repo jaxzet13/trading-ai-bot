@@ -1,0 +1,34 @@
+{
+ "note": "Frozen Dec 24 2026, paper only, one rule. Score with old_passers_forward.py on days after test_days[1]. Bar fixed now, never loosened: >= 60 forward bets, >= +3c a bet, both halves positive. Picked as the best of 20 on Dec 9-23, so only days from Dec 24 on count.",
+ "test_days": [
+  "2026-10-30",
+  "2026-12-23",
+  55
+ ],
+ "passing": [
+  {
+   "id": 1110083,
+   "rule": {
+    "coin": "KXNEAR15M",
+    "kind": "pair",
+    "cond": [
+     "btc3<-1",
+     "edge>=0.00"
+    ],
+    "family": "pair",
+    "side": "NO",
+    "band_c": [
+     70,
+     96
+    ],
+    "minutes": [
+     1,
+     14
+    ]
+   },
+   "rule_text": "NEAR NO min 1-14 ask 70-95c if btc3<-1 & edge>=0.00",
+   "cents_per_bet": 7.41,
+   "bets": 148
+  }
+ ]
+}
