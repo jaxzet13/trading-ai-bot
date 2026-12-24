@@ -5,7 +5,19 @@ import math, sys, time
 import pandas as pd
 sys.path.insert(0, ".")
 from kalshi15m import data as D
+import requests
+from kalshi15m import fwdscore
 from kalshi15m.fwdscore import FWD_DIR, fetch_spot
+_get0 = fwdscore._get
+def _get_retry(url, params, tries=30):            # Coinbase returns a one-off 5xx now and then on a long trade crawl
+    for a in range(8):
+        try:
+            return _get0(url, params, tries)
+        except requests.HTTPError as e:
+            if a == 7 or e.response is None or e.response.status_code < 500:
+                raise
+            time.sleep(min(60, 2 ** a))
+fwdscore._get = _get_retry
 S = sys.argv[1] if len(sys.argv) > 1 else "KXSOL15M"
 mp, cp = FWD_DIR / f"{S}_markets.csv", FWD_DIR / f"{S}_candles.csv"
 old_m, old_c = pd.read_csv(mp), pd.read_csv(cp)
